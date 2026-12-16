@@ -59,6 +59,7 @@
         <i class="fa-solid fa-expand"></i>
       </button>
     </div>`;
+  header.style.paddingTop = 'max(0.625rem, env(safe-area-inset-top))';
   main.before(header);
 
   /* ---------- Barra inferior ---------- */

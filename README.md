@@ -111,6 +111,7 @@ Enlace en el HTML:
 - `body.modo-slides` usa `100dvh`: la barra del navegador móvil no tapa los botones de abajo.
 - Las diapositivas no usan centrado vertical rígido: si el contenido es más alto que la pantalla, empieza arriba y se desplaza.
 - En pantallas chicas los botones del pie son solo ícono (mínimo 44 px) y el pie respeta el área segura del teléfono.
+- Las páginas de tema llevan `viewport-fit=cover` y `theme-color` oscuro; la barra superior respeta el área segura y el fondo de `html` es oscuro, para que en pantalla completa no aparezca una franja blanca arriba. Copia ese `<meta>` al crear temas nuevos (la plantilla ya lo trae).
 - Al crear diapositivas nuevas, revisa que se vean bien en ancho de 360 px.
 
 ## Probar en local

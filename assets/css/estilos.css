@@ -85,7 +85,15 @@ a.verse-link-dark:focus {
 }
 
 /* ---------- Modo diapositivas (páginas de tema) ---------- */
+/* El fondo de la página (html) es oscuro como la barra superior: así, si el navegador
+   deja una franja arriba (pantalla completa en tablet), no se ve blanca. */
+html:has(body.modo-slides) {
+  background-color: #0F172A;
+}
+
 body.modo-slides {
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
   overflow: hidden;
   height: 100vh;
   height: 100dvh;           /* altura real visible en móvil */
