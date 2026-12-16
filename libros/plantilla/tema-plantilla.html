@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plantilla de tema</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../../assets/css/estilos.css">
+</head>
+<!--
+  PLANTILLA DE TEMA. Pasos (detalle en README.md):
+  1. Copia este archivo a libros/<id-del-libro>/tema-NN.html
+  2. Cambia <title>, data-libro y data-tema (deben coincidir con assets/js/catalog.js)
+  3. Reemplaza las diapositivas de ejemplo. Cada <section class="slide"> es una diapositiva;
+     la primera lleva además la clase "active".
+  4. Registra el tema en assets/js/catalog.js
+-->
+<body class="modo-slides select-text" data-root="../../" data-libro="plantilla" data-tema="tema-00">
+
+  <main id="slides-wrapper" class="flex-1 flex flex-col overflow-hidden relative">
+
+    <!-- DIAPOSITIVA 1: Portada -->
+    <section class="slide active bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 text-amber-50 justify-center px-6 sm:px-16 py-10" data-slide="1">
+      <div class="max-w-5xl mx-auto w-full">
+        <div class="inline-flex items-center gap-2 bg-amber-500/15 border border-amber-400/30 text-amber-300 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold tracking-wide uppercase mb-6">
+          <i class="fa-solid fa-book-open"></i>
+          <span>Nombre del libro • Subtítulo</span>
+        </div>
+        <h1 class="font-serif-title text-4xl sm:text-6xl lg:text-7xl font-bold text-white leading-tight mb-6">
+          Tema N: <span class="text-amber-400">Título</span>
+        </h1>
+        <div class="w-20 h-1.5 bg-amber-500 rounded-full mb-8"></div>
+        <div class="bg-slate-800/80 border border-slate-700/80 rounded-2xl p-6 sm:p-8 max-w-3xl shadow-xl">
+          <p class="text-lg sm:text-xl text-slate-200 leading-relaxed">Idea central del tema en una o dos frases.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIAPOSITIVA 2: Contenido con versículos -->
+    <section class="slide justify-center px-6 sm:px-14 py-6" data-slide="2">
+      <div class="max-w-6xl mx-auto w-full">
+        <p class="text-xs font-bold uppercase tracking-widest text-amber-700 mb-1">Sección</p>
+        <h2 class="font-serif-title text-3xl sm:text-4xl font-bold text-slate-900 mb-6">Título de la diapositiva</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <div class="bg-white rounded-2xl p-6 border border-amber-900/15 shadow-sm">
+            <h3 class="font-serif-title text-xl font-bold text-slate-900 mb-2">1. Punto</h3>
+            <p class="text-slate-700 text-sm sm:text-base mb-3">Explicación breve del punto.</p>
+            <div class="flex flex-wrap gap-1.5">
+              <!-- Formato del enlace: https://www.bible.com/es/bible/149/<LIBRO>.<capítulo>.<versículos>.RVR1960 -->
+              <a class="verse-link" href="https://www.bible.com/es/bible/149/JHN.3.16.RVR1960" target="_blank" rel="noopener noreferrer">Jn 3:16 <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i></a>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 border border-amber-900/15 shadow-sm flex flex-col justify-between">
+            <blockquote class="bg-amber-50 border-l-4 border-amber-600 p-4 rounded-r-xl">
+              <p class="font-serif-title italic text-slate-800 text-sm sm:text-base">«Texto del versículo.»</p>
+              <footer class="mt-2">
+                <a class="verse-link" href="https://www.bible.com/es/bible/149/PSA.19.1-2.RVR1960" target="_blank" rel="noopener noreferrer">Sal 19:1-2 <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i></a>
+              </footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="../../assets/js/catalog.js"></script>
+  <script src="../../assets/js/slides.js"></script>
+</body>
+</html>
