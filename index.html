@@ -28,7 +28,8 @@
       padding: 0;
       overflow: hidden;
       height: 100vh;
-      width: 100vw;
+      height: 100dvh;
+      width: 100%;
       display: flex;
       flex-direction: column;
     }
@@ -118,6 +119,10 @@
       to { opacity: 1; transform: translateY(0); }
     }
 
+    /* Móvil: centrado seguro (si el contenido es más alto que la pantalla, empieza arriba y se desplaza) */
+    .slide.active { justify-content: flex-start; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
+    .slide.active > div { margin-top: auto; margin-bottom: auto; }
+
     /* Scrollbar sutil */
     .slide::-webkit-scrollbar {
       width: 6px;
@@ -131,7 +136,7 @@
 <body class="select-text">
 
   <!-- Barra Superior de Navegación y Herramientas -->
-  <header class="bg-slate-900 text-amber-50 px-4 sm:px-8 py-3 flex items-center justify-between border-b border-slate-800 shrink-0 z-40">
+  <header class="bg-slate-900 text-amber-50 px-3 sm:px-8 py-2.5 sm:py-3 flex items-center justify-between border-b border-slate-800 shrink-0 z-40">
     <div class="flex items-center gap-3">
       <span class="bg-amber-600 text-white text-xs font-bold px-2.5 py-1 rounded-md tracking-wider uppercase">Tema 3</span>
       <span class="font-serif-title text-base sm:text-lg font-semibold text-amber-100 hidden sm:inline">¿Quién es Dios?</span>
@@ -141,7 +146,7 @@
     <div class="flex items-center gap-2 sm:gap-3">
       <button type="button" onclick="toggleIndexModal()" class="text-xs sm:text-sm bg-slate-800 hover:bg-slate-700 text-amber-200 border border-slate-700 px-3 py-1.5 rounded-lg flex items-center gap-1.5 transition cursor-pointer" title="Abrir índice de todas las citas bíblicas">
         <i class="fa-solid fa-book-bible text-amber-400"></i>
-        <span>Índice de Citas</span>
+        <span class="hidden xs:inline sm:inline max-[380px]:hidden">Índice de Citas</span>
       </button>
       <button type="button" id="btn-fullscreen" onclick="toggleFullscreen()" class="text-xs sm:text-sm bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 px-3 py-1.5 rounded-lg transition cursor-pointer" title="Alternar pantalla completa">
         <i class="fa-solid fa-expand"></i>
@@ -779,19 +784,19 @@
   </main>
 
   <!-- Barra Inferior de Controles de Diapositiva -->
-  <footer class="bg-white border-t border-amber-900/15 px-4 sm:px-8 py-3 flex items-center justify-between shrink-0 z-40">
-    <button type="button" id="btn-prev" onclick="changeSlide(-1)" class="flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 disabled:opacity-40 disabled:pointer-events-none text-slate-800 font-semibold text-sm transition cursor-pointer">
+  <footer class="bg-white border-t border-amber-900/15 px-3 sm:px-8 py-2.5 sm:py-3 flex items-center justify-between gap-2 shrink-0 z-40" style="padding-bottom: max(0.625rem, env(safe-area-inset-bottom));">
+    <button type="button" id="btn-prev" onclick="changeSlide(-1)" aria-label="Diapositiva anterior" class="flex items-center justify-center gap-2 min-w-[44px] min-h-[44px] px-3 sm:px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 disabled:opacity-40 disabled:pointer-events-none text-slate-800 font-semibold text-sm transition cursor-pointer shrink-0">
       <i class="fa-solid fa-chevron-left"></i>
-      <span>Anterior</span>
+      <span class="hidden sm:inline">Anterior</span>
     </button>
 
     <div class="flex flex-col items-center gap-1.5">
-      <div id="dots-container" class="flex items-center gap-1.5"></div>
+      <div id="dots-container" class="flex items-center gap-1 sm:gap-1.5 flex-wrap justify-center"></div>
       <span id="slide-counter" class="text-xs font-medium text-slate-500">Diapositiva 1 de 11</span>
     </div>
 
-    <button type="button" id="btn-next" onclick="changeSlide(1)" class="flex items-center gap-2 px-4 py-2 rounded-xl bg-amber-700 hover:bg-amber-800 disabled:opacity-40 disabled:pointer-events-none text-white font-semibold text-sm transition cursor-pointer shadow-sm">
-      <span>Siguiente</span>
+    <button type="button" id="btn-next" onclick="changeSlide(1)" aria-label="Diapositiva siguiente" class="flex items-center justify-center gap-2 min-w-[44px] min-h-[44px] px-3 sm:px-4 py-2 rounded-xl bg-amber-700 hover:bg-amber-800 disabled:opacity-40 disabled:pointer-events-none text-white font-semibold text-sm transition cursor-pointer shadow-sm shrink-0">
+      <span class="hidden sm:inline">Siguiente</span>
       <i class="fa-solid fa-chevron-right"></i>
     </button>
   </footer>
@@ -874,6 +879,21 @@
         indexModal.classList.add('hidden');
       }
     });
+
+    // Deslizar con el dedo (izquierda/derecha) para cambiar de diapositiva
+    let touchX = 0, touchY = 0;
+    const wrapper = document.getElementById('slides-wrapper');
+    wrapper.addEventListener('touchstart', (e) => {
+      touchX = e.changedTouches[0].clientX;
+      touchY = e.changedTouches[0].clientY;
+    }, { passive: true });
+    wrapper.addEventListener('touchend', (e) => {
+      const dx = e.changedTouches[0].clientX - touchX;
+      const dy = e.changedTouches[0].clientY - touchY;
+      if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+        changeSlide(dx < 0 ? 1 : -1);
+      }
+    }, { passive: true });
 
     // Alternar pantalla completa
     function toggleFullscreen() {
