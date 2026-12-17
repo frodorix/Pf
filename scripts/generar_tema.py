@@ -324,7 +324,31 @@ def d_cierre(s, ctx):
     </section>'''
 
 
-TIPOS = {"portada": d_portada, "tarjetas": d_tarjetas, "columnas": d_columnas,
+def d_tabla(s, ctx):
+    cab = "".join(f'<th class="text-left font-semibold px-3 py-2.5">{t(c, True)}</th>' for c in s["encabezados"])
+    filas = []
+    for i, f in enumerate(s["filas"]):
+        fondo = "bg-white" if i % 2 == 0 else "bg-amber-50/40"
+        celdas = "".join(
+            f'<td class="px-3 py-2 align-top{" font-semibold text-slate-900" if j == 0 else ""}">{t(c)}</td>'
+            for j, c in enumerate(f))
+        filas.append(f'<tr class="{fondo} border-t border-amber-900/10">{celdas}</tr>')
+    nota = f'<p class="text-sm text-slate-600 mt-4">{t(s["nota"])}</p>' if s.get("nota") else ""
+    return f'''
+    <section class="slide justify-center px-4 sm:px-14 py-6">
+      <div class="max-w-6xl mx-auto w-full">
+        {encabezado(s)}
+        <div class="overflow-x-auto rounded-2xl border border-amber-900/15 shadow-sm">
+          <table class="w-full min-w-[640px] text-sm lg:text-base text-slate-700">
+            <thead class="bg-slate-900 text-amber-100"><tr>{cab}</tr></thead>
+            <tbody>{"".join(filas)}</tbody>
+          </table>
+        </div>{nota}
+      </div>
+    </section>'''
+
+
+TIPOS = {"tabla": d_tabla, "portada": d_portada, "tarjetas": d_tarjetas, "columnas": d_columnas,
          "citas": d_citas, "dinamica": d_dinamica, "cierre": d_cierre}
 
 PLANTILLA = '''<!DOCTYPE html>

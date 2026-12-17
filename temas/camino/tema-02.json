@@ -1,0 +1,185 @@
+{
+  "libro": "camino",
+  "libro_titulo": "Camino",
+  "tema": "tema-02",
+  "numero": 2,
+  "titulo": "¿Puedo creer en la Biblia?",
+  "insignia": "Camino • Grupo de Estudio Personal — Iglesia Cristiana de la Familia",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "¿Puedo creer en la Biblia?",
+      "resaltar": "creer",
+      "texto": "La Biblia presenta **pruebas evidentes** de que es el mensaje de Dios, disponibles para cualquier persona sinceramente interesada. Y tiene una característica que no se encuentra en ningún otro libro del mundo: **es un libro profético**.",
+      "nota": "Todos los versículos abren directamente en **Bible.com (Reina-Valera 1960)** sin cambiar de diapositiva."
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "La Biblia es un libro profético • Parte 1",
+      "titulo": "¿Qué es la profecía?",
+      "columnas": 2,
+      "tarjetas": [
+        { "marca": "a", "titulo": "Dos aspectos", "items": ["Es la **proclamación de la voluntad de Dios**.", "Es una **revelación que predice el futuro**.", "Ambas traen ánimo, desafío, fidelidad y paciencia al pueblo de Dios."], "refs": "1 Co 14:3" },
+        { "marca": "b", "titulo": "Un libro único", "texto": "Es el único libro con un gran número de profecías sobre naciones —en particular Israel—, ciudades y, principalmente, sobre la venida y vida de Jesús, el Mesías prometido." },
+        { "marca": "c", "titulo": "Ninguna otra religión", "texto": "Ninguna religión posee profecías reales y específicas de acontecimientos históricos futuros, ni de un Salvador que aparecería en medio de la raza humana." },
+        { "marca": "d", "oscura": true, "titulo": "100 % de cumplimiento", "texto": "Dios es verdadero y su palabra no falla. Una profecía divina debe cumplirse en todos sus detalles; menos que eso no procede de Dios.", "refs": "Dt 18:20-22; Nm 23:19; Is 46:9-10; Mt 24:35; Jer 1:12" }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "La Biblia es un libro profético • Parte 2",
+      "titulo": "Jesús y las profecías",
+      "columnas": 3,
+      "tarjetas": [
+        { "marca": "e", "titulo": "El argumento de los apóstoles", "texto": "Presentaron a Jesús como Mesías con dos fuertes argumentos: **su resurrección** y **las profecías mesiánicas cumplidas**.", "refs": "Hch 2:14-36; Ro 1:2-4" },
+        { "marca": "f", "titulo": "Jesús apeló a las profecías", "texto": "Él mismo mostró que las Escrituras hablaban de Él.", "refs": "Mt 5:17; Lc 24:27, 44; Jn 5:39-40, 46-47; Mt 26:56; Lc 4:20-21; 22:37" },
+        { "marca": "g", "oscura": true, "titulo": "Más de 300 profecías", "texto": "Además de las profecías sobre ciudades, naciones y personas, la Biblia presenta **más de trescientas profecías detalladas** sobre la venida de Jesús." }
+      ],
+      "cita": { "texto": "El cielo y la tierra pasarán, pero mis palabras no pasarán.", "ref": "Mt 24:35" }
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "La Palabra de Dios no miente",
+      "titulo": "Dios cumple lo que anuncia",
+      "citas": [
+        { "texto": "Y me dijo Jehová: Bien has visto; porque yo apresuro mi palabra para ponerla por obra.", "ref": "Jer 1:12" },
+        { "texto": "…porque yo soy Dios, y no hay otro Dios, y nada hay semejante a mí, que anuncio lo por venir desde el principio, y desde la antigüedad lo que aún no era hecho; que digo: Mi consejo permanecerá, y haré todo lo que quiero.", "ref": "Is 46:9-10" }
+      ],
+      "destacado": { "titulo": "Cumplidas fielmente", "texto": "Hay más de trescientas profecías en el Antiguo Testamento sobre la venida y vida de Jesús que se cumplieron fielmente." }
+    },
+    {
+      "tipo": "tabla",
+      "eyebrow": "¿Puedo entender estas profecías por mí mismo?",
+      "titulo": "Algunas profecías sobre Jesús",
+      "encabezados": ["Acontecimiento", "Profecía", "Fecha", "Cumplimiento", "Fecha"],
+      "filas": [
+        ["Nacido de una virgen", "[[Is 7:14]]", "758 a.C.", "[[Mt 1:18-25; Lc 1:26]]", "5-4 a.C."],
+        ["Nacido en Belén", "[[Mi 5:2]]", "710 a.C.", "[[Mt 2:1-8; Lc 2:4-7]]", "5-4 a.C."],
+        ["Recibió presentes", "[[Sal 72:10; Is 60:6]]", "1023 / 698 a.C.", "[[Mt 2:1, 11]]", "5-4 a.C."],
+        ["Herodes mata a los niños", "[[Jer 31:15]]", "606 a.C.", "[[Mt 2:16]]", "5-4 a.C."],
+        ["Montado en un burro", "[[Zc 9:9]]", "487 a.C.", "[[Lc 19:30-38; Mt 21:1-11]]", "33 d.C."],
+        ["Traicionado por un amigo", "[[Sal 41:9; 55:12-14]]", "1023 a.C.", "[[Mt 10:4; 26:49-50]]", "33 d.C."],
+        ["30 monedas de plata", "[[Zc 11:12]]", "487 a.C.", "[[Mt 26:15; 27:3]]", "33 d.C."],
+        ["Las monedas echadas", "[[Zc 11:13]]", "487 a.C.", "[[Mt 27:5]]", "33 d.C."]
+      ]
+    },
+    {
+      "tipo": "tabla",
+      "eyebrow": "¿Puedo entender estas profecías por mí mismo?",
+      "titulo": "Algunas profecías sobre Jesús (cont.)",
+      "encabezados": ["Acontecimiento", "Profecía", "Fecha", "Cumplimiento", "Fecha"],
+      "filas": [
+        ["Sin defensa", "[[Is 53:7]]", "712 a.C.", "[[Mt 27:12]]", "33 d.C."],
+        ["Crucifixión", "[[Sal 22:16]]", "1017 a.C.", "[[Lc 23:33-34]]", "33 d.C."],
+        ["Destino de sus ropas", "[[Sal 22:18]]", "1017 a.C.", "[[Jn 19:23-24]]", "33 d.C."],
+        ["Le dieron hiel y vinagre", "[[Sal 69:21]]", "1023 a.C.", "[[Mt 27:34]]", "33 d.C."],
+        ["Los discípulos lo dejaron", "[[Zc 13:7]]", "487 a.C.", "[[Mr 14:50]]", "33 d.C."],
+        ["Su resurrección", "[[Sal 16:10; 30:3; 41:10]]", "1060 / 1023 a.C.", "[[Hch 2:31; 13:33; Mt 28:6]]", "33 d.C."]
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Profecía y cumplimiento",
+      "titulo": "Dos ejemplos lado a lado",
+      "columnas": [
+        {
+          "etiqueta": "Nacido de una virgen",
+          "texto": "**Profecía (758 a.C.):** «He aquí que la virgen concebirá, y dará a luz un hijo, y llamará su nombre Emanuel.» [[Is 7:14]]",
+          "cita": { "texto": "…a una virgen desposada con un varón que se llamaba José… y el nombre de la virgen era María… Y ahora, concebirás en tu vientre, y darás a luz un hijo, y llamarás su nombre JESÚS.", "ref": "Lc 1:26-27, 31" }
+        },
+        {
+          "etiqueta": "Crucifixión y sus ropas",
+          "texto": "**Profecía (1017 a.C.):** «…horadaron mis manos y mis pies… Repartieron entre sí mis vestidos, y sobre mi ropa echaron suertes.» [[Sal 22:16, 18]]",
+          "cita": { "texto": "Y cuando llegaron al lugar llamado de la Calavera, le crucificaron allí… Cuando los soldados hubieron crucificado a Jesús, tomaron sus vestidos, e hicieron cuatro partes…", "ref": "Lc 23:33-34; Jn 19:23-24" }
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Para reflexionar",
+      "titulo": "Dos testimonios de la historia",
+      "columnas": 2,
+      "tarjetas": [
+        { "icono": "fa-quote-left", "titulo": "Will Durant, historiador", "texto": "«Que unos pocos hombres puedan en una generación haber inventado una personalidad tan poderosa, sublime y ética (Jesús)… sería un milagro más increíble que cualquier otro registrado en los evangelios.»" },
+        { "icono": "fa-hourglass-end", "oscura": true, "titulo": "Previsión errada: Voltaire", "texto": "El filósofo incrédulo (m. 1778) afirmó que cien años después de su muerte el cristianismo habría desaparecido. Apenas cincuenta años después, la Sociedad Bíblica de Ginebra usó su imprenta y su casa **para imprimir Biblias**." }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "¿Qué pruebas tengo de que la Biblia es verdadera?",
+      "titulo": "Autenticidad del texto bíblico",
+      "intro": "Para verificar la autenticidad de un documento la historiografía aplica tres pruebas:",
+      "columnas": 3,
+      "tarjetas": [
+        { "icono": "fa-scale-balanced", "titulo": "Evidencias internas", "texto": "Analiza el contenido y compara el documento consigo mismo: ¿tiene coherencia interna?" },
+        { "icono": "fa-landmark", "titulo": "Evidencias externas", "texto": "Compara el documento con otros de la misma época, cruzando la información." },
+        { "icono": "fa-copy", "oscura": true, "titulo": "Prueba bibliográfica", "texto": "Analiza cómo se transmitió el texto: cuántos manuscritos existen y cuánto tiempo pasó entre el original y la copia." }
+      ]
+    },
+    {
+      "tipo": "tabla",
+      "eyebrow": "Credibilidad literaria",
+      "titulo": "Más de 24.000 manuscritos",
+      "intro": "Ningún otro documento antiguo se acerca a estos datos. Poner en duda el texto bíblico es poner en duda toda la documentación en que se basa la historia de la humanidad.",
+      "encabezados": ["Obra", "Fecha del original", "Copia más antigua", "Intervalo", "N° de copias hoy"],
+      "filas": [
+        ["La Ilíada de Homero", "900 a.C.", "400 a.C.", "500 años", "643"],
+        ["Nuevo Testamento", "40 – 100 d.C.", "125 d.C.", "25 años", "**24.633**"]
+      ],
+      "nota": "Partes del Evangelio de Juan en griego (papiros Bodmer, 175–225 d.C.) se exhiben en la biblioteca Bodmer de Ginebra, Suiza: capítulos 1:33-48 y 8:52 al 9:9."
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Transmisión y comprobación histórica",
+      "titulo": "Copiada, traducida y reconocida",
+      "columnas": [
+        {
+          "etiqueta": "Copias y traducciones",
+          "items": [
+            { "icono": "fa-envelope-open-text", "texto": "Pablo animaba a copiar las cartas y compartirlas con otras iglesias.", "refs": "Col 4:16" },
+            { "icono": "fa-language", "texto": "Como religión misionera, el cristianismo tradujo el Nuevo Testamento para las naciones evangelizadas, algo raro en la literatura de la época." }
+          ],
+          "cita": { "texto": "Cuando esta carta haya sido leída entre vosotros, haced que también se lea en la iglesia de los laodicenses, y que la de Laodicea la leáis también vosotros.", "ref": "Col 4:16" }
+        },
+        {
+          "etiqueta": "La iglesia reconoce 27 libros",
+          "items": [
+            { "icono": "fa-fire", "texto": "**303 d.C.:** Diocleciano ordena demoler iglesias y quemar las Escrituras." },
+            { "icono": "fa-book", "texto": "**Unos 25 años después:** Constantino manda preparar 50 Biblias. Eusebio visita las iglesias: reconocen **27 libros**, los mismos de hoy." },
+            { "icono": "fa-list-check", "texto": "**393 d.C.:** el Sínodo de Hipona elabora el Canon con esos 27 libros, sin darles una autoridad que ya no tuvieran; lo confirma el tercer Sínodo de Cartago." }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "¿Cuál es la historia que la Biblia cuenta? • Antiguo Testamento",
+      "titulo": "De la creación al reino",
+      "columnas": 3,
+      "tarjetas": [
+        { "marca": "a", "titulo": "Creación", "texto": "Dios creó todo y, por último, al hombre y la mujer a su imagen, con dominio sobre la tierra. Su propósito: ser Padre de una familia en plena comunión de amor." },
+        { "marca": "b", "titulo": "Caída y preanuncio", "texto": "Adán y Eva desobedecieron: entró el pecado, la muerte y la separación de Dios. Pero Dios prometió un libertador de la descendencia de la mujer." },
+        { "marca": "c", "titulo": "Abraham e Israel", "texto": "Dios hizo un pacto con Abraham y formó una nación para su plan. En Egipto fueron esclavizados; tras 400 años, Dios los libró." },
+        { "marca": "d", "titulo": "Moisés y la ley", "texto": "Moisés condujo al pueblo a Canaán. Dios dio la ley para un pueblo separado y consciente de su necesidad del Salvador." },
+        { "marca": "e", "oscura": true, "titulo": "Crecimiento y división", "texto": "Con David y Salomón fue un gran reino; luego se dividió. Israel cayó ante Asiria (721 a.C.) y Judá ante Babilonia (c. 600 a.C.). Los profetas confirmaron la promesa del Mesías." }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "¿Cuál es la historia que la Biblia cuenta? • Nuevo Testamento",
+      "titulo": "Jesús, la Iglesia y la eternidad",
+      "columnas": 2,
+      "tarjetas": [
+        { "marca": "f", "titulo": "Jesús y la redención humana", "texto": "Tras 400 años sin profetas, nace Jesús en Belén cumpliendo las profecías. Predicó el reino de Dios e hizo milagros. Sin pecado, se entregó como sacrificio; por su **muerte y resurrección** derrotó al diablo y a la muerte, y nos dio perdón y comunión con el Padre." },
+        { "marca": "g", "oscura": true, "titulo": "Iglesia y eternidad", "texto": "Resucitado, envió a sus discípulos con el poder del Espíritu Santo a anunciar la buena noticia a todas las naciones. Así nació la Iglesia, que hace más de 2000 años cumple su misión **esperando el regreso de Jesús**." }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "eyebrow": "En resumen",
+      "titulo": "Una historia, un plan",
+      "texto": "**Antiguo Testamento:** creación · caída y preanuncio de la redención · Abraham e Israel · Moisés y la ley · crecimiento y división del reino. **Nuevo Testamento:** Jesús y la redención humana · Iglesia y eternidad.",
+      "buen_perfil": { "texto": "Santifícalos en tu verdad; tu palabra es verdad.", "ref": "Jn 17:17" }
+    }
+  ]
+}
