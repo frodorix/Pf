@@ -1,0 +1,129 @@
+{
+  "libro": "camino",
+  "libro_titulo": "Camino",
+  "tema": "tema-05",
+  "numero": 5,
+  "titulo": "¿Cuál es el problema?",
+  "insignia": "Camino • Grupo de Estudio Personal — Iglesia Cristiana de la Familia",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "¿Cuál es el problema?",
+      "resaltar": "problema",
+      "texto": "La vida de hoy nada tiene que ver con la perfección que la Biblia describe: hambre, crimen, corrupción, enfermedad, guerra y crisis de todo tipo. **Algo muy serio sucedió.** ¿Qué fue? ¿Por qué estamos en esta situación?",
+      "nota": "Todos los versículos abren directamente en **Bible.com (Reina-Valera 1960)** sin cambiar de diapositiva."
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "¿Qué sucedió con la perfección de la creación?",
+      "titulo": "La libertad y la perfección humana",
+      "intro": "Dios creó al hombre perfecto. La perfección implica **la total libertad** para escoger sus acciones y asumir la responsabilidad por sus resultados.",
+      "columnas": 3,
+      "tarjetas": [
+        { "icono": "fa-heart", "titulo": "Amar libremente", "texto": "La perfección incluye amar y ser amado. El amor debe darse libremente; no puede ser forzado. Con la capacidad de amar vino el derecho de escoger." },
+        { "icono": "fa-code-branch", "titulo": "Libre albedrío", "texto": "El derecho de elegir implica poder escoger entre el bien y el mal, lo cierto o lo errado, la obediencia y la desobediencia." },
+        { "icono": "fa-triangle-exclamation", "oscura": true, "titulo": "Un gran riesgo", "texto": "La elección solo sería segura si se basaba en lo bueno, verdadero y válido: información que **Dios dio a Adán y Eva**." }
+      ],
+      "cita": { "texto": "He aquí, solamente esto he hallado: que Dios hizo al hombre recto, pero ellos buscaron muchas perversiones.", "ref": "Ec 7:29" }
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Las órdenes de Dios",
+      "titulo": "¿Cuáles fueron las órdenes de Dios para Adán y Eva?",
+      "columnas": [
+        {
+          "etiqueta": "Instrucciones claras",
+          "texto": "Dios dio órdenes específicas sobre lo bueno, verdadero y válido. Bastaban para una elección buena y segura:",
+          "items": [
+            { "icono": "fa-apple-whole", "texto": "**a.** Comer del fruto de todos los árboles del jardín." },
+            { "icono": "fa-ban", "texto": "**b.** No comer del árbol del conocimiento del bien y del mal, en medio del jardín." },
+            { "icono": "fa-skull", "texto": "**c.** Si comían de él, morirían." }
+          ],
+          "cita": { "texto": "De todo árbol del huerto podrás comer; mas del árbol de la ciencia del bien y del mal no comerás; porque el día que de él comieres, ciertamente morirás.", "ref": "Gn 2:16-17" }
+        },
+        {
+          "etiqueta": "Rompiendo con Dios",
+          "texto": "**El inicio del mal en el mundo.** La desobediencia, provocada por el engaño de Satanás a través de la serpiente, trajo terribles consecuencias para la humanidad y para toda la creación.",
+          "items": [
+            { "icono": "fa-book-open", "texto": "Lectura:", "refs": "Gn 3:1-24" }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "La interferencia de Satanás • Parte 1",
+      "titulo": "¿Quién es el diablo?",
+      "columnas": 2,
+      "tarjetas": [
+        { "marca": "a", "titulo": "Un ángel caído", "texto": "Un ser espiritual que se rebeló contra Dios y se volvió Su adversario. Como serpiente, buscó robar la herencia de la primera familia tentándola al mismo pecado que causó su caída: **orgullo y rebelión**.", "refs": "Ez 28:11-19; Is 14:10-20" },
+        { "marca": "b", "titulo": "Su arma: el engaño", "texto": "Usó mentiras para confundir el entendimiento sobre el simple mandamiento de Dios. Jesús lo llamó homicida y padre de mentira.", "refs": "Jn 8:44" },
+        { "marca": "c", "titulo": "Las mentiras a Eva", "items": ["No morirían si comían del fruto.", "Serían como Dios.", "Conocerían el bien y el mal."] },
+        { "marca": "d", "oscura": true, "titulo": "Detrás de la mentira", "texto": "Los llevó a pensar que Dios no los amaba ni quería su bien, y que podían gobernarse solos. El proceso: **Orgullo → Duda → Muerte**." }
+      ],
+      "cita": { "texto": "…La serpiente me engañó, y comí.", "ref": "Gn 3:13" }
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "La interferencia de Satanás • Parte 2",
+      "titulo": "¿Qué es lo que el diablo pretende?",
+      "columnas": [
+        {
+          "etiqueta": "Sus objetivos",
+          "items": [
+            { "icono": "fa-eye-slash", "texto": "Que los hombres no crean en su existencia, para seguir robando, matando y destruyendo con más libertad." },
+            { "icono": "fa-person-walking-arrow-right", "texto": "Junto con sus demonios, alejar cada vez más al hombre de su Creador, Señor y Dios." },
+            { "icono": "fa-book-skull", "texto": "Desacreditar la Biblia, esconder y torcer sus verdades —ya que no puede destruirla— y evitar la salvación de la humanidad." }
+          ]
+        },
+        {
+          "etiqueta": "La respuesta de Jesús",
+          "texto": "Frente al ladrón, Jesús vino a dar **vida en abundancia**.",
+          "cita": { "texto": "El ladrón no viene sino para hurtar y matar y destruir; yo he venido para que tengan vida, y para que la tengan en abundancia.", "ref": "Jn 10:10" }
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "La decisión",
+      "titulo": "¿Cuál fue la elección de Adán y Eva?",
+      "columnas": 2,
+      "tarjetas": [
+        { "marca": "a", "titulo": "Dudaron y desobedecieron", "texto": "Recibieron las semillas del orgullo y el deseo egoísta. Dudaron de Dios, de Su Palabra, amor, poder y autoridad; comieron y fueron conducidos a la muerte física y espiritual (alejamiento de Dios).", "refs": "Gn 3:6" },
+        { "marca": "b", "titulo": "Dejaron la orientación divina", "texto": "Optaron por no obedecer el aviso claro de la voluntad de Dios." },
+        { "marca": "c", "titulo": "Por su propia voluntad", "texto": "No cayeron ingenuamente: podían decidir por el bien. **Dios no puso una cerca** alrededor del árbol, **ni el diablo metió el fruto** en la boca de Eva. Tomaron y comieron voluntariamente.", "refs": "Gn 3:6" },
+        { "marca": "d", "oscura": true, "titulo": "Engañada y no engañado", "texto": "Eva creyó las mentiras y fue engañada. Adán no fue engañado: aun así decidió desobedecer.", "refs": "1 Ti 2:14" }
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "Adán y Eva voluntariamente desobedecieron a Dios",
+      "titulo": "Las consecuencias de una elección",
+      "citas": [
+        { "texto": "Porque así como por la desobediencia de un hombre los muchos fueron constituidos pecadores, así también por la obediencia de uno, los muchos serán constituidos justos.", "ref": "Ro 5:19" },
+        { "texto": "Nadie os engañe con palabras vanas, porque por estas cosas viene la ira de Dios sobre los hijos de desobediencia.", "ref": "Ef 5:6" }
+      ],
+      "destacado": { "titulo": "Ilustración: el virus del pecado", "texto": "Algunos virus pasan de padres a hijos y no tienen cura; los tratamientos solo atenúan sus efectos. El pecado es como un virus poderoso que contaminó cuerpo, alma y espíritu, y toda la creación. Se transmite desde Adán y Eva, y **solo hay un remedio: la sanidad traída por Jesús** con su muerte y resurrección. Cualquier otro remedio es paliativo." }
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Pecado: “kjattaá” = errar el blanco",
+      "titulo": "¿Qué es el pecado?",
+      "intro": "Palabra hebrea que significa errar, fallar, perder el rumbo.",
+      "columnas": 3,
+      "tarjetas": [
+        { "icono": "fa-bullseye", "titulo": "Definición", "texto": "La actitud de rebelión contra Dios —rechazar Su comunión—, de orgullo egocéntrico, de auto-suficiencia e independencia: tomar para sí el gobierno de la vida." },
+        { "icono": "fa-virus", "titulo": "Vino de afuera", "texto": "Ni Dios, ni el hombre, ni la mujer es el autor del pecado. Vino de afuera y se instaló en la naturaleza humana con consecuencias trágicas." },
+        { "icono": "fa-user-xmark", "oscura": true, "titulo": "Fuente y responsables", "texto": "Satanás es la fuente de los males del mundo; Adán y Eva fueron los responsables de introducirlos en la humanidad y en la creación." }
+      ],
+      "cita": { "texto": "Por tanto, como el pecado entró en el mundo por un hombre, y por el pecado la muerte, así la muerte pasó a todos los hombres, por cuanto todos pecaron.", "ref": "Ro 5:12" }
+    },
+    {
+      "tipo": "cierre",
+      "eyebrow": "En resumen",
+      "titulo": "El problema es el pecado",
+      "texto": "Dios creó al hombre libre y perfecto, y le dio todo lo necesario para elegir bien. Por su propia voluntad, el hombre creyó al engaño y desobedeció. Así entraron el pecado y la muerte en la humanidad.",
+      "buen_perfil": { "texto": "por cuanto todos pecaron, y están destituidos de la gloria de Dios.", "ref": "Ro 3:23" }
+    }
+  ]
+}
