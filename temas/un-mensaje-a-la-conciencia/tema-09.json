@@ -1,0 +1,151 @@
+{
+  "libro": "un-mensaje-a-la-conciencia",
+  "libro_titulo": "Un mensaje a la conciencia",
+  "tema": "tema-09",
+  "numero": 9,
+  "titulo": "Conflicto espiritual: no apagues el Espíritu",
+  "insignia": "Un mensaje a la conciencia • Guía para Pequeñas Familias · Vol. 2 — ICF «La Hermosa»",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "Conflicto espiritual: no apagues el Espíritu",
+      "resaltar": "no apagues",
+      "texto": "**Objetivo:** reconocer que estamos en un proceso que no conviene saltar, no apagar al Espíritu, escuchar la Palabra y ocupar nuestro lugar en el cuerpo de Cristo.",
+      "nota": "Texto base: [[1 Tesalonicenses 5:19-21]] · Versículos en **Bible.com (RVR1960)**"
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Para empezar",
+      "intro": "Rompehielos: una pregunta para conectar la vida diaria con el tema.",
+      "pasos": [
+        "Pregunta: ¿qué cosa que antes te encantaba hoy te resulta vacía? ¿Qué cambió en ti?",
+        "Para abrir: ¿alguna vez quisiste saltarte un proceso? ¿Cómo te fue?"
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "Versículo central",
+      "titulo": "Leamos juntos en voz alta",
+      "citas": [
+        {
+          "texto": "No apaguéis al Espíritu. No menospreciéis las profecías. Examinadlo todo; retened lo bueno.",
+          "ref": "1 Tesalonicenses 5:19-21"
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Desarrollo del tema • Parte 1",
+      "titulo": "Dejar que el Espíritu obre",
+      "columnas": 2,
+      "tarjetas": [
+        {
+          "marca": "1",
+          "titulo": "No apagues al Espíritu",
+          "texto": "Los tiempos y las personas cambian. Lo que antes nos llenaba, como pasar horas frente a la televisión, puede volverse vacío cuando el Espíritu nos va madurando. **No apaguemos esa obra.**"
+        },
+        {
+          "marca": "2",
+          "oscura": true,
+          "titulo": "Escucha la Palabra",
+          "texto": "Si escucháramos lo que dice, no sería tan aburrido. Lo que parece tedioso **cobra vida** cuando prestamos atención a la Palabra y al Espíritu que la inspiró."
+        }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Desarrollo del tema • Parte 2",
+      "titulo": "Tu proceso y tu lugar",
+      "columnas": [
+        {
+          "etiqueta": "3. Estás en un proceso (no lo saltes)",
+          "texto": "¿Qué tal si te hubieras saltado el proceso de aceptar a Cristo, o el de fortalecer tu fe en las pruebas? **Donde Dios te haya puesto, es para dar fruto.** Y cuidado: si nos apartamos, siete espíritus peores vienen a ocupar el trono del corazón que le quitamos a Dios.",
+          "cita": {
+            "texto": "…la halla desocupada, barrida y adornada. Entonces va, y toma consigo otros siete espíritus peores que él…",
+            "ref": "Mateo 12:43-45"
+          }
+        },
+        {
+          "etiqueta": "4. Despierta y ocupa tu lugar en el cuerpo",
+          "texto": "Aunque fuéramos la uña del dedo del pie, somos importantes. Hay quien permaneció en la iglesia solo por el saludo de un ujier. Como Abel, traigamos lo mejor: **servir en lo pequeño —saludar, orar, apoyar, atender el sonido— sostiene la obra.**",
+          "cita": {
+            "texto": "Ni el ojo puede decir a la mano: No te necesito… los miembros del cuerpo que parecen más débiles, son los más necesarios.",
+            "ref": "1 Corintios 12:21-22"
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Conclusiones",
+      "titulo": "Lo que aprendimos",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "icono": "fa-dove",
+          "titulo": "El Espíritu madura",
+          "texto": "El Espíritu nos va madurando; no apaguemos su obra ni despreciemos su voz."
+        },
+        {
+          "icono": "fa-stairs",
+          "titulo": "No saltar el proceso",
+          "texto": "Cada etapa de Dios es para dar fruto donde Él nos puso."
+        },
+        {
+          "icono": "fa-people-group",
+          "titulo": "Cada miembro cuenta",
+          "texto": "Cada miembro del cuerpo es necesario; servir en lo pequeño sostiene la obra.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Preguntas para conversar",
+      "intro": "Abran el diálogo; no hace falta usarlas todas.",
+      "pasos": [],
+      "preguntas": [
+        "¿En qué notas que el Espíritu te ha ido cambiando los gustos o prioridades?",
+        "¿Qué proceso has querido saltarte y por qué no es prudente?",
+        "¿Qué lugar y aporte tienes hoy dentro del cuerpo de Cristo?",
+        "¿Qué casa vacía debes llenar con la presencia de Dios?"
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Aplicación para la semana",
+      "titulo": "Para practicar esta semana",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "marca": "1",
+          "titulo": "Escucha con atención",
+          "texto": "Vuelve a escuchar con atención la Palabra esta semana, sin distraerte."
+        },
+        {
+          "marca": "2",
+          "titulo": "Persevera",
+          "texto": "No abandones tu proceso: persevera en la etapa donde Dios te tiene."
+        },
+        {
+          "marca": "3",
+          "titulo": "Sirve en lo pequeño",
+          "texto": "Ofrécete para servir en algo pequeño dentro de tu iglesia o grupo.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "eyebrow": "Oración de cierre",
+      "titulo": "Oremos juntos",
+      "texto": "Señor, no quiero apagar tu Espíritu. Ayúdame a no saltar tu proceso, a escuchar tu Palabra y a ocupar con gozo mi lugar en tu cuerpo. En el nombre de Jesús, amén.",
+      "buen_perfil": {
+        "texto": "No apaguéis al Espíritu. No menospreciéis las profecías. Examinadlo todo; retened lo bueno.",
+        "ref": "1 Tesalonicenses 5:19-21",
+        "etiqueta": "Versículo central",
+        "icono": "fa-book-bible"
+      }
+    }
+  ]
+}
