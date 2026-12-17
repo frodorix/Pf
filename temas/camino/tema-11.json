@@ -1,0 +1,148 @@
+{
+  "libro": "camino",
+  "libro_titulo": "Camino",
+  "tema": "tema-11",
+  "numero": 11,
+  "titulo": "¿Cómo mantener la nueva vida?",
+  "insignia": "Camino • Grupo de Estudio Personal — Iglesia Cristiana de la Familia",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "¿Cómo mantener la nueva vida?",
+      "resaltar": "nueva vida",
+      "texto": "Jesús prometió no dejarnos huérfanos: enviaría al Espíritu Santo para estar con nosotros y **habitar en nosotros**, para dirigirnos, capacitarnos y transformarnos. Esa transformación a la imagen de Cristo sería imposible sin Él. Por eso es necesario conocerlo más cada día.",
+      "nota": "Todos los versículos abren directamente en **Bible.com (Reina-Valera 1960)** sin cambiar de diapositiva."
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Bautismo en el Espíritu Santo",
+      "titulo": "¿Qué es el Espíritu Santo?",
+      "columnas": [
+        {
+          "etiqueta": "Una Persona divina",
+          "texto": "El Espíritu Santo es **Dios, una Persona de la Trinidad**, con su propia individualidad, como el Padre y el Hijo [[2 Co 3:17; He 9:14; 1 P 1:2; Hch 5:3-4]]. No es una influencia ni una fuerza impersonal.",
+          "items": [
+            { "icono": "fa-brain", "texto": "Piensa.", "refs": "1 Co 2:11" },
+            { "icono": "fa-heart", "texto": "Siente.", "refs": "Ro 15:30" },
+            { "icono": "fa-gavel", "texto": "Determina.", "refs": "1 Co 12:11" },
+            { "icono": "fa-people-arrows", "texto": "Ama y se alegra en la comunión.", "refs": "2 Co 13:14" }
+          ]
+        },
+        {
+          "etiqueta": "Enviado por el Padre",
+          "texto": "Nos lleva a la íntima presencia y comunión con Dios [[Jn 14:16-18, 26]]. Por Él, el Padre y el Hijo vienen y habitan en nosotros [[Jn 14:23]], y por Él somos santificados.",
+          "cita": { "texto": "Porque el Señor es el Espíritu; y donde está el Espíritu del Señor, allí hay libertad.", "ref": "2 Co 3:17" }
+        }
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "¿Cuándo vino el Espíritu Santo a habitar en mí?",
+      "titulo": "Cuando recibimos a Jesús",
+      "intro": "El Espíritu nos convenció de pecado, de justicia y de juicio [[Jn 16:8]], y por eso recibimos a Jesús. En el bautismo morimos y resucitamos con Cristo [[Col 2:12]]: también obra Suya. **Si usted recibió a Jesús por la fe, el Espíritu Santo ya está en usted.**",
+      "citas": [
+        { "texto": "Y no contristéis al Espíritu Santo de Dios, con el cual fuisteis sellados para el día de la redención.", "ref": "Ef 4:30" },
+        { "texto": "…habiendo oído la palabra de verdad, el evangelio de vuestra salvación, y habiendo creído en él, fuisteis sellados con el Espíritu Santo de la promesa.", "ref": "Ef 1:13" }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "¿Qué es el bautismo en el Espíritu Santo?",
+      "titulo": "Sumergidos en el Espíritu",
+      "columnas": 2,
+      "tarjetas": [
+        { "icono": "fa-water", "titulo": "Inmersión total", "texto": "Estar totalmente envuelto, inundado y revestido de Él: todo nuestro ser, voluntad e intenciones entregados al Espíritu Santo." },
+        { "icono": "fa-feather", "titulo": "Una experiencia sobrenatural", "texto": "Distinta de cuando recibimos a Jesús. Charles Finney la describió como «alas gigantescas que insuflaban amor líquido»; tuvo que pedir a Dios que bajara la intensidad." },
+        { "icono": "fa-gift", "titulo": "Un don que se recibe", "texto": "«…y recibiréis el don del Espíritu Santo.»", "refs": "Hch 2:38" },
+        { "icono": "fa-glass-water", "oscura": true, "titulo": "Promesa, mandamiento y llenura", "texto": "Jesús mandó esperar la promesa del Padre. Y es la llenura del Espíritu que ya habita en nosotros: «sed llenos del Espíritu».", "refs": "Hch 1:4-5, 8; Hch 4:31; Ef 5:18" }
+      ],
+      "cita": { "texto": "Pero recibiréis poder, cuando haya venido sobre vosotros el Espíritu Santo, y me seréis testigos en Jerusalén, en toda Judea, en Samaria, y hasta lo último de la tierra.", "ref": "Hch 1:8" }
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "¿Qué es el bautismo en el Espíritu Santo? (cont.)",
+      "titulo": "Poseer el Espíritu no es lo mismo que ser poseído por Él",
+      "columnas": 3,
+      "tarjetas": [
+        { "icono": "fa-user-check", "titulo": "Definida y personal", "texto": "Una experiencia consciente y transformadora." },
+        { "icono": "fa-people-group", "titulo": "Para todos los hijos de Dios", "texto": "El Padre da el Espíritu a los que se lo piden.", "refs": "Lc 11:9-13; Gá 4:6" },
+        { "icono": "fa-calendar-check", "oscura": true, "titulo": "El ejemplo de los discípulos", "texto": "Recibieron el Espíritu cuando Jesús resucitado sopló sobre ellos, pero fueron bautizados y recibieron poder en Pentecostés, diez días después de la ascensión.", "refs": "Jn 20:22; Hch 2:1; Lc 24:49" }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "¿Qué sucede cuando soy bautizado con el Espíritu Santo?",
+      "titulo": "Las manifestaciones del bautismo",
+      "columnas": 3,
+      "tarjetas": [
+        { "icono": "fa-bullhorn", "titulo": "Poder y osadía", "texto": "Antes, los discípulos estaban encerrados por miedo; después salieron osadamente ante todo el pueblo.", "refs": "Hch 1:8; Jn 20:19; Hch 2:14" },
+        { "icono": "fa-heart-circle-check", "titulo": "Hacer la voluntad de Dios", "texto": "Capacitación para cumplirla y transformación a la imagen de Cristo.", "refs": "Ez 36:26-27; 2 Co 3:18" },
+        { "icono": "fa-music", "titulo": "Profecía y alabanza", "texto": "Mensajes proféticos, alabanzas y visiones.", "refs": "Hch 2:4, 17; 10:46; 1 Co 14:2, 15" },
+        { "icono": "fa-shield", "titulo": "Sensibilidad al pecado", "texto": "Mayor búsqueda de rectitud; una vida que glorifica a Jesús.", "refs": "Jn 16:8; Jn 16:13-14; Hch 4:33" },
+        { "icono": "fa-gifts", "titulo": "Dones, oración y Palabra", "texto": "Dones del Espíritu; más deseo de orar e interceder; más amor por la Palabra y mejor comprensión.", "refs": "1 Co 12:4-10; Hch 2:41-42; 3:1; 4:23-31; 6:4; 10:9; Ro 8:26; Jn 16:13" },
+        { "icono": "fa-comment-dots", "oscura": true, "titulo": "Lenguas y filiación", "texto": "Convicción creciente de Dios como Padre, y hablar en lenguas como señal inicial del bautismo.", "refs": "Hch 1:4; Ro 8:15; Gá 4:6; Hch 2:4; 10:45-46; 19:6" }
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "El bautismo en el Espíritu Santo nos concede poder",
+      "titulo": "Poder para testificar, obedecer y ser transformados",
+      "citas": [
+        { "texto": "Os daré corazón nuevo, y pondré espíritu nuevo dentro de vosotros… Y pondré dentro de vosotros mi Espíritu, y haré que andéis en mis estatutos, y guardéis mis preceptos, y los pongáis por obra.", "ref": "Ez 36:25-27" },
+        { "texto": "Por tanto, nosotros todos, mirando a cara descubierta como en un espejo la gloria del Señor, somos transformados de gloria en gloria en la misma imagen, como por el Espíritu del Señor.", "ref": "2 Co 3:18" }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "¿Qué hago para recibir el bautismo en el Espíritu Santo?",
+      "titulo": "Oír, creer, pedir, recibir y dar gracias",
+      "intro": "Pedro dice: arrepentíos, sea bautizado cada uno, y recibiréis el don del Espíritu Santo [[Hch 2:38]]. Es un don que se recibe:",
+      "columnas": 3,
+      "tarjetas": [
+        { "marca": "1", "titulo": "Oyendo y creyendo", "texto": "Oyendo con fe la Palabra y creyendo en Dios.", "refs": "Gá 3:2-14" },
+        { "marca": "2", "titulo": "Pidiendo con fe", "texto": "Pida sin dudar.", "refs": "Lc 11:9-13; Mr 11:24; 1 Jn 5:14-15; Stg 1:6-7" },
+        { "marca": "3", "oscura": true, "titulo": "Recibiendo y agradeciendo", "texto": "Recibiendo con fe, dejando fluir los ríos de agua viva, dando gracias, alabando y hablando en lenguas.", "refs": "Jn 7:37-39; Ef 5:18-21" }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Bases bíblicas",
+      "titulo": "El bautismo en el Espíritu en la Biblia",
+      "columnas": 3,
+      "tarjetas": [
+        { "icono": "fa-bullhorn", "titulo": "Anunciado", "texto": "Por Juan el Bautista, por Cristo y por los apóstoles.", "refs": "Mt 3:11; Hch 1:5-8; Hch 2:38-39" },
+        { "icono": "fa-fire", "titulo": "Concedido", "texto": "A los 120 discípulos, a los samaritanos, a Saulo, a la familia de Cornelio y a los efesios.", "refs": "Hch 2:1-4; Hch 8:14-17; Hch 9:17; Hch 10:44-47; Hch 19:1-7" },
+        { "icono": "fa-earth-americas", "oscura": true, "titulo": "Prometido a todos", "texto": "A todos los que el Señor llame.", "refs": "Hch 2:39" }
+      ],
+      "cita": { "texto": "Porque para vosotros es la promesa, y para vuestros hijos, y para todos los que están lejos; para cuantos el Señor nuestro Dios llamare.", "ref": "Hch 2:39" }
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "Consideraciones",
+      "titulo": "Habitado no es lo mismo que lleno",
+      "intro": "Tener al Espíritu no significa estar lleno de Él, así como tener dinero en la billetera no significa ser rico. Somos vasos [[1 Ts 4:4; 2 Ti 2:21; 2 Co 4:7]] y el Espíritu es comparado al agua [[Jn 7:37-39]]: la orden es estar llenos [[Ef 5:18]]; ser bautizado es **rebosar**.",
+      "citas": [
+        { "texto": "Pues si vosotros, siendo malos, sabéis dar buenas dádivas a vuestros hijos, ¿cuánto más vuestro Padre celestial dará el Espíritu Santo a los que se lo pidan?", "ref": "Lc 11:13" },
+        { "texto": "El que cree en mí, como dice la Escritura, de su interior correrán ríos de agua viva. Esto dijo del Espíritu que habían de recibir los que creyesen en él…", "ref": "Jn 7:38-39" }
+      ]
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Llenos del Espíritu",
+      "intro": "Materiales: una jarra con agua y tres vasos.",
+      "pasos": [
+        "Ponga solo un poquito de agua en el primer vaso: así es estar **vacío del Espíritu**.",
+        "Llene el segundo vaso hasta el borde: es la orden de Dios, andar siempre **llenos del Espíritu**.",
+        "Vacíe la jarra sobre el tercer vaso sin parar, hasta que el agua lo cubra y se derrame: es el **bautismo en el Espíritu Santo**, Su derramamiento en nosotros."
+      ],
+      "nota": "¿Por qué no pedirlo ahora? Pasen algunos momentos de oración pidiendo el bautismo en el Espíritu Santo."
+    },
+    {
+      "tipo": "cierre",
+      "eyebrow": "En resumen",
+      "titulo": "No estamos solos",
+      "texto": "El Espíritu Santo, Dios mismo, habita en quien recibió a Jesús. Dios quiere además llenarnos y bautizarnos con Su Espíritu, para testificar, obedecer y ser transformados. Se recibe oyendo, creyendo, pidiendo, recibiendo y dando gracias con fe.",
+      "buen_perfil": { "texto": "No os embriaguéis con vino, en lo cual hay disolución; antes bien sed llenos del Espíritu.", "ref": "Ef 5:18" }
+    }
+  ]
+}
