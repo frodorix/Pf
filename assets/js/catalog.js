@@ -57,7 +57,8 @@ window.CATALOG = {
           resumen: 'La comunión plena con el cuerpo y la sangre de Cristo.',
           archivo: 'tema-12.html' },
         { id: 'tema-13', numero: 13, titulo: '¿Qué es la Iglesia?',             clave: 'Iglesia',               pagina: 75,
-          resumen: 'Una comunidad de personas transformadas por Jesús que se mantienen encendidas juntas.' }
+          resumen: 'Una comunidad de personas transformadas por Jesús que se mantienen encendidas juntas.',
+          archivo: 'tema-13.html' }
       ]
     }
     // Siguiente libro: copia el bloque del libro, cambia id/título y crea /libros/<id>/
