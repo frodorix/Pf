@@ -1,0 +1,388 @@
+#!/usr/bin/env python3
+"""
+Genera la página HTML de un tema a partir de una especificación JSON.
+
+Uso:
+    python scripts/generar_tema.py temas/camino/tema-01.json
+    -> escribe libros/<libro>/<archivo>  (por defecto tema-NN.html)
+
+La especificación describe las diapositivas con tipos fijos (portada, tarjetas,
+columnas, citas, dinamica, cierre). Las citas bíblicas se escriben como texto
+("Jn 3:16; Ro 1:19-20") y se convierten solas en enlaces a Bible.com RVR1960.
+Dentro de cualquier texto: [[Jn 3:16]] = enlace en línea, **negrita** = <strong>.
+Formato completo: ver .claude/skills/presentacion-tema/SKILL.md
+"""
+import html
+import json
+import re
+import sys
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent
+VERSION = 149          # Reina-Valera 1960 en Bible.com
+SIGLA = "RVR1960"
+
+# Abreviatura en español -> código USFM de Bible.com
+LIBROS = {
+    "Gn": "GEN", "Gén": "GEN", "Ex": "EXO", "Éx": "EXO", "Lv": "LEV", "Nm": "NUM", "Dt": "DEU",
+    "Jos": "JOS", "Jue": "JDG", "Rt": "RUT", "1 S": "1SA", "2 S": "2SA", "1 R": "1KI", "2 R": "2KI",
+    "1 Cr": "1CH", "2 Cr": "2CH", "Esd": "EZR", "Neh": "NEH", "Est": "EST", "Job": "JOB",
+    "Sal": "PSA", "Pr": "PRO", "Ec": "ECC", "Cnt": "SNG", "Is": "ISA", "Jer": "JER", "Lm": "LAM",
+    "Ez": "EZK", "Dn": "DAN", "Os": "HOS", "Jl": "JOL", "Am": "AMO", "Abd": "OBA", "Jon": "JON",
+    "Mi": "MIC", "Nah": "NAM", "Hab": "HAB", "Sof": "ZEP", "Hag": "HAG", "Zac": "ZEC", "Zc": "ZEC",
+    "Mal": "MAL",
+    "Mt": "MAT", "Mr": "MRK", "Mc": "MRK", "Lc": "LUK", "Jn": "JHN", "Hch": "ACT", "Ro": "ROM",
+    "1 Co": "1CO", "2 Co": "2CO", "Gá": "GAL", "Gal": "GAL", "Ef": "EPH", "Fil": "PHP", "Col": "COL",
+    "1 Ts": "1TH", "2 Ts": "2TH", "1 Ti": "1TI", "2 Ti": "2TI", "Tit": "TIT", "Flm": "PHM",
+    "He": "HEB", "Heb": "HEB", "Stg": "JAS", "1 P": "1PE", "2 P": "2PE", "1 Jn": "1JN", "2 Jn": "2JN",
+    "3 Jn": "3JN", "Jud": "JUD", "Ap": "REV",
+}
+_ABREV = sorted(LIBROS, key=len, reverse=True)
+_RE_LIBRO = re.compile(r"^(" + "|".join(re.escape(a) for a in _ABREV) + r")\.?\s+(.+)$")
+
+ICONO_EXT = '<i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>'
+
+
+class ErrorCita(ValueError):
+    pass
+
+
+def parsear_citas(texto):
+    """'Jn 3:16; Mt 13:10-17, 34-35; Is 40' -> [(etiqueta, url), ...]"""
+    salida = []
+    libro = abrev = cap = None
+    for bloque in re.split(r"\s*;\s*", texto.strip()):
+        for parte in re.split(r"\s*,\s*", bloque):
+            parte = parte.strip().rstrip(".")
+            if not parte:
+                continue
+            m = _RE_LIBRO.match(parte)
+            if m:
+                abrev, resto = m.group(1), m.group(2)
+                libro = LIBROS[abrev]
+                etiqueta = parte
+            elif libro and re.fullmatch(r"\d+:\d+(-\d+)?", parte):
+                resto, etiqueta = parte, f"{abrev} {parte}"
+            elif libro and cap and re.fullmatch(r"\d+(-\d+)?", parte):
+                resto, etiqueta = f"{cap}:{parte}", f"{abrev} {cap}:{parte}"
+            else:
+                raise ErrorCita(f"No entiendo la cita: '{parte}' (en '{texto}')")
+            mm = re.fullmatch(r"(\d+)(?::(\d+(?:-\d+)?))?", resto)
+            if not mm:
+                raise ErrorCita(f"Cita mal formada: '{parte}' (en '{texto}')")
+            cap, vers = mm.group(1), mm.group(2)
+            ruta = f"{libro}.{cap}" + (f".{vers}" if vers else "")
+            salida.append((etiqueta, f"https://www.bible.com/es/bible/{VERSION}/{ruta}.{SIGLA}"))
+    return salida
+
+
+def enlace(etiqueta, url, oscuro=False, extra=""):
+    clase = "verse-link-dark" if oscuro else "verse-link"
+    if extra:
+        clase += " " + extra
+    return (f'<a class="{clase}" href="{url}" target="_blank" rel="noopener noreferrer">'
+            f'{html.escape(etiqueta)} {ICONO_EXT}</a>')
+
+
+def enlaces(texto, oscuro=False):
+    return " ".join(enlace(e, u, oscuro) for e, u in parsear_citas(texto)) if texto else ""
+
+
+def t(texto, oscuro=False):
+    """Texto con **negrita** y [[citas]] en línea."""
+    if not texto:
+        return ""
+    partes = re.split(r"(\[\[.+?\]\])", texto)
+    out = []
+    for p in partes:
+        if p.startswith("[[") and p.endswith("]]"):
+            out.append(enlaces(p[2:-2], oscuro))
+        else:
+            e = html.escape(p)
+            e = re.sub(r"\*\*(.+?)\*\*", r'<strong>\1</strong>', e)
+            out.append(e)
+    return "".join(out)
+
+
+def fila_citas(refs, oscuro=False):
+    if not refs:
+        return ""
+    return f'<div class="flex flex-wrap gap-1.5 mt-3">{enlaces(refs, oscuro)}</div>'
+
+
+def cita_bloque(c, tono="amber", tam="text-sm sm:text-base"):
+    borde, fondo = ("border-amber-600", "bg-amber-50") if tono == "amber" else ("border-slate-800", "bg-slate-100")
+    return f'''
+            <blockquote class="{fondo} border-l-4 {borde} p-4 rounded-r-xl">
+              <p class="font-serif-title italic text-slate-800 {tam}">«{t(c["texto"])}»</p>
+              <footer class="mt-2">{enlaces(c["ref"])}</footer>
+            </blockquote>'''
+
+
+def encabezado(s):
+    eb = f'<p class="text-xs font-bold uppercase tracking-widest text-amber-700 mb-1">{t(s.get("eyebrow", ""))}</p>' if s.get("eyebrow") else ""
+    intro = f'<p class="text-slate-700 text-base sm:text-lg mb-6 max-w-4xl">{t(s["intro"])}</p>' if s.get("intro") else ""
+    mb = "mb-3" if s.get("intro") else "mb-6"
+    return f'''{eb}
+        <h2 class="font-serif-title text-3xl sm:text-4xl font-bold text-slate-900 {mb}">{t(s["titulo"])}</h2>
+        {intro}'''
+
+
+# ---------------- Tipos de diapositiva ----------------
+
+def d_portada(s, ctx):
+    nota = ""
+    if s.get("nota"):
+        nota = f'''
+          <p class="text-sm text-slate-400 mt-4 flex items-center gap-2">
+            <i class="fa-solid fa-arrow-up-right-from-square text-amber-400"></i>
+            <span>{t(s["nota"])}</span>
+          </p>'''
+    cita = ""
+    if s.get("cita"):
+        cita = f'<p class="text-sm text-amber-200/90 italic font-serif-title mt-4">«{t(s["cita"]["texto"])}» {enlaces(s["cita"]["ref"], True)}</p>'
+    titulo = html.escape(s["titulo"])
+    if s.get("resaltar") and s["resaltar"] in s["titulo"]:
+        titulo = titulo.replace(html.escape(s["resaltar"]), f'<span class="text-amber-400">{html.escape(s["resaltar"])}</span>', 1)
+    return f'''
+    <section class="slide bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 text-amber-50 justify-center px-6 sm:px-16 py-10">
+      <div class="max-w-5xl mx-auto w-full">
+        <div class="inline-flex items-center gap-2 bg-amber-500/15 border border-amber-400/30 text-amber-300 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold tracking-wide uppercase mb-6">
+          <i class="fa-solid fa-book-open"></i>
+          <span>{t(ctx["insignia"])}</span>
+        </div>
+        <h1 class="font-serif-title text-4xl sm:text-6xl lg:text-7xl font-bold text-white leading-tight mb-6">
+          Tema {ctx["numero"]}: {titulo}
+        </h1>
+        <div class="w-20 h-1.5 bg-amber-500 rounded-full mb-8"></div>
+        <div class="bg-slate-800/80 border border-slate-700/80 rounded-2xl p-6 sm:p-8 max-w-3xl shadow-xl">
+          <p class="text-lg sm:text-xl text-slate-200 leading-relaxed">{t(s["texto"])}</p>{cita}{nota}
+        </div>
+      </div>
+    </section>'''
+
+
+def d_tarjetas(s, ctx):
+    cols = {1: "grid-cols-1", 2: "md:grid-cols-2", 3: "md:grid-cols-3", 4: "md:grid-cols-2 xl:grid-cols-4"}[s.get("columnas", 2)]
+    tarjetas = []
+    for c in s["tarjetas"]:
+        oscura = c.get("oscura")
+        caja = "bg-slate-900 text-amber-50 shadow-md" if oscura else "bg-white border border-amber-900/15 shadow-sm"
+        h3 = "text-amber-300" if oscura else "text-slate-900"
+        txt = "text-slate-200" if oscura else "text-slate-700"
+        marca = ""
+        if c.get("marca"):
+            mc = "bg-amber-500 text-slate-950" if oscura else "bg-amber-100 text-amber-800"
+            marca = f'<div class="w-11 h-11 rounded-xl {mc} flex items-center justify-center font-serif-title font-bold text-xl mb-4">{html.escape(c["marca"])}</div>'
+        elif c.get("icono"):
+            mc = "bg-amber-500 text-slate-950" if oscura else "bg-amber-100 text-amber-800"
+            marca = f'<div class="w-11 h-11 rounded-xl {mc} flex items-center justify-center text-xl mb-4"><i class="fa-solid {html.escape(c["icono"])}"></i></div>'
+        cuerpo = f'<p class="{txt} leading-relaxed text-sm sm:text-base">{t(c["texto"], oscura)}</p>' if c.get("texto") else ""
+        if c.get("items"):
+            lis = "".join(f'<li class="flex items-start gap-2"><i class="fa-solid fa-circle text-[6px] mt-2 text-amber-600"></i><span>{t(i, oscura)}</span></li>' for i in c["items"])
+            cuerpo += f'<ul class="space-y-1.5 {txt} text-sm sm:text-base mt-2">{lis}</ul>'
+        tarjetas.append(f'''
+          <div class="{caja} rounded-2xl p-6">
+            {marca}
+            <h3 class="font-serif-title text-xl font-bold {h3} mb-2">{t(c["titulo"], oscura)}</h3>
+            {cuerpo}
+            {fila_citas(c.get("refs"), oscura)}
+          </div>''')
+    pie = f'<div class="mt-6">{cita_bloque(s["cita"])}</div>' if s.get("cita") else ""
+    return f'''
+    <section class="slide justify-center px-6 sm:px-14 py-6">
+      <div class="max-w-6xl mx-auto w-full">
+        {encabezado(s)}
+        <div class="grid grid-cols-1 {cols} gap-5">{"".join(tarjetas)}
+        </div>{pie}
+      </div>
+    </section>'''
+
+
+def d_columnas(s, ctx):
+    cols = []
+    for i, c in enumerate(s["columnas"]):
+        tono = "amber" if i % 2 == 0 else "slate"
+        chip = "bg-amber-100 text-amber-900" if tono == "amber" else "bg-slate-800 text-amber-200"
+        ic = "text-amber-700" if tono == "amber" else "text-slate-700"
+        items = []
+        for it in c.get("items", []):
+            refs = (" " + enlaces(it["refs"])) if it.get("refs") else ""
+            icono = it.get("icono", "fa-circle-check")
+            clase = " text-slate-600 italic" if it.get("nota") else ""
+            items.append(f'''
+                <li class="flex items-start gap-2{clase}">
+                  <i class="fa-solid {html.escape(icono)} {ic} mt-1"></i>
+                  <span>{t(it["texto"])}{refs}</span>
+                </li>''')
+        parrafo = f'<p class="text-slate-700 leading-relaxed mb-4">{t(c["texto"])}</p>' if c.get("texto") else ""
+        cita = cita_bloque(c["cita"], tono) if c.get("cita") else ""
+        cols.append(f'''
+          <div class="bg-white rounded-2xl p-6 border border-amber-900/15 shadow-sm flex flex-col justify-between">
+            <div>
+              <span class="inline-block {chip} text-xs font-bold px-3 py-1 rounded-full mb-3">{t(c["etiqueta"])}</span>
+              {parrafo}
+              <ul class="space-y-2.5 text-slate-700 text-sm sm:text-base mb-4">{"".join(items)}
+              </ul>
+            </div>{cita}
+          </div>''')
+    return f'''
+    <section class="slide justify-center px-6 sm:px-14 py-6">
+      <div class="max-w-6xl mx-auto w-full">
+        {encabezado(s)}
+        <div class="grid grid-cols-1 lg:grid-cols-{len(cols)} gap-6">{"".join(cols)}
+        </div>
+      </div>
+    </section>'''
+
+
+def d_citas(s, ctx):
+    bloques = []
+    for i, c in enumerate(s["citas"]):
+        borde = "border-amber-600" if i % 2 == 0 else "border-slate-800"
+        bloques.append(f'''
+          <blockquote class="bg-white border-l-4 {borde} p-5 rounded-r-2xl shadow-sm">
+            <p class="font-serif-title italic text-slate-800 text-base sm:text-lg mb-3">«{t(c["texto"])}»</p>
+            {enlaces(c["ref"])}
+          </blockquote>''')
+    cols = "md:grid-cols-2" if len(bloques) > 1 else ""
+    destacado = ""
+    if s.get("destacado"):
+        d = s["destacado"]
+        destacado = f'''
+        <div class="mt-6 bg-slate-900 text-amber-50 rounded-2xl p-6 shadow-md">
+          <h3 class="font-serif-title text-xl font-bold text-amber-300 mb-2">{t(d["titulo"], True)}</h3>
+          <p class="text-slate-200 leading-relaxed">{t(d["texto"], True)}</p>
+        </div>'''
+    return f'''
+    <section class="slide justify-center px-6 sm:px-14 py-6">
+      <div class="max-w-5xl mx-auto w-full">
+        {encabezado(s)}
+        <div class="grid grid-cols-1 {cols} gap-5">{"".join(bloques)}
+        </div>{destacado}
+      </div>
+    </section>'''
+
+
+def d_dinamica(s, ctx):
+    pasos = "".join(f'<li class="flex items-start gap-3"><span class="w-7 h-7 rounded-lg bg-amber-500 text-slate-950 font-bold text-sm flex items-center justify-center shrink-0">{i}</span><span>{t(p, True)}</span></li>'
+                    for i, p in enumerate(s.get("pasos", []), 1))
+    preguntas = ""
+    if s.get("preguntas"):
+        lis = "".join(f'<li class="bg-white/5 border border-slate-700 rounded-xl px-4 py-3">{t(q, True)}</li>' for q in s["preguntas"])
+        preguntas = f'<ul class="grid grid-cols-1 md:grid-cols-2 gap-3 mt-5 text-slate-100">{lis}</ul>'
+    nota = ""
+    if s.get("nota"):
+        nota = f'<p class="mt-5 text-sm text-amber-200 bg-amber-500/10 border border-amber-400/30 rounded-xl p-4"><i class="fa-solid fa-circle-exclamation mr-1.5"></i>{t(s["nota"], True)}</p>'
+    return f'''
+    <section class="slide bg-gradient-to-br from-slate-900 to-slate-800 text-amber-50 justify-center px-6 sm:px-14 py-6">
+      <div class="max-w-5xl mx-auto w-full">
+        <div class="inline-flex items-center gap-2 bg-amber-500/15 border border-amber-400/30 text-amber-300 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-widest mb-3">
+          <i class="fa-solid fa-people-group"></i><span>Dinámica</span>
+        </div>
+        <h2 class="font-serif-title text-3xl sm:text-4xl font-bold text-white mb-3">{t(s["titulo"], True)}</h2>
+        {f'<p class="text-slate-300 text-base sm:text-lg mb-5">{t(s["intro"], True)}</p>' if s.get("intro") else ""}
+        <ol class="space-y-3 text-slate-100">{pasos}</ol>
+        {preguntas}
+        {nota}
+      </div>
+    </section>'''
+
+
+def d_cierre(s, ctx):
+    intro = f'<p class="text-slate-700 text-base sm:text-lg">{t(s["texto"])}</p>' if s.get("texto") else ""
+    citas = ""
+    if s.get("citas"):
+        bl = "".join(f'''
+          <blockquote class="bg-white border-l-4 border-amber-600 p-5 rounded-r-2xl shadow-sm">
+            <p class="font-serif-title italic text-slate-800 text-base mb-3">«{t(c["texto"])}»</p>
+            {enlaces(c["ref"])}
+          </blockquote>''' for c in s["citas"])
+        cols = "md:grid-cols-2" if len(s["citas"]) > 1 else ""
+        citas = f'<div class="grid grid-cols-1 {cols} gap-5">{bl}</div>'
+    bp = s["buen_perfil"]
+    etiquetas = parsear_citas(bp["ref"])
+    ref_link = " ".join(enlace(f"{e} — Leer en Bible.com", u, True) for e, u in etiquetas)
+    return f'''
+    <section class="slide justify-center px-6 sm:px-14 py-6">
+      <div class="max-w-5xl mx-auto w-full space-y-6">
+        <div>
+          {f'<p class="text-xs font-bold uppercase tracking-widest text-amber-700 mb-1">{t(s["eyebrow"])}</p>' if s.get("eyebrow") else ""}
+          <h2 class="font-serif-title text-3xl sm:text-4xl font-bold text-slate-900 mb-2">{t(s["titulo"])}</h2>
+          {intro}
+        </div>
+        {citas}
+        <div class="bg-gradient-to-r from-slate-900 to-slate-800 text-amber-50 rounded-2xl p-6 sm:p-7 shadow-lg border border-amber-500/30">
+          <div class="flex items-center gap-2 text-amber-400 text-xs font-bold uppercase tracking-widest mb-2">
+            <i class="fa-solid fa-award"></i>
+            <span>Cristiano de Buen Perfil</span>
+          </div>
+          <blockquote class="font-serif-title italic text-lg sm:text-xl text-white leading-relaxed mb-3">«{t(bp["texto"])}»</blockquote>
+          {ref_link}
+        </div>
+      </div>
+    </section>'''
+
+
+TIPOS = {"portada": d_portada, "tarjetas": d_tarjetas, "columnas": d_columnas,
+         "citas": d_citas, "dinamica": d_dinamica, "cierre": d_cierre}
+
+PLANTILLA = '''<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0F172A">
+  <title>{titulo}</title>
+  <!-- Generado con scripts/generar_tema.py desde {fuente}. Edita el JSON y vuelve a generar. -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../../assets/css/estilos.css">
+</head>
+<body class="modo-slides select-text" data-root="../../" data-libro="{libro}" data-tema="{tema}">
+
+  <!-- La barra superior, los controles y el índice de citas los agrega assets/js/slides.js -->
+  <main id="slides-wrapper" class="flex-1 flex flex-col overflow-hidden relative">
+{slides}
+  </main>
+
+  <script src="../../assets/js/catalog.js"></script>
+  <script src="../../assets/js/slides.js"></script>
+</body>
+</html>
+'''
+
+
+def generar(ruta_spec):
+    ruta_spec = Path(ruta_spec).resolve()
+    spec = json.loads(ruta_spec.read_text(encoding="utf-8"))
+    ctx = {"numero": spec["numero"], "insignia": spec.get("insignia", "")}
+    piezas = []
+    for i, s in enumerate(spec["diapositivas"], 1):
+        if s["tipo"] not in TIPOS:
+            raise SystemExit(f"Diapositiva {i}: tipo desconocido '{s['tipo']}' (usa {', '.join(TIPOS)})")
+        try:
+            h = TIPOS[s["tipo"]](s, ctx)
+        except ErrorCita as e:
+            raise SystemExit(f"Diapositiva {i}: {e}")
+        h = h.replace('<section class="slide', f'<!-- DIAPOSITIVA {i}: {s.get("titulo", s["tipo"])} -->\n    <section class="slide' + (" active" if i == 1 else ""), 1)
+        piezas.append(h)
+    archivo = spec.get("archivo", f'{spec["tema"]}.html')
+    salida = RAIZ / "libros" / spec["libro"] / archivo
+    salida.parent.mkdir(parents=True, exist_ok=True)
+    salida.write_text(PLANTILLA.format(
+        titulo=html.escape(f'Tema {spec["numero"]}: {spec["titulo"]} — {spec.get("libro_titulo", spec["libro"].title())}'),
+        fuente=ruta_spec.relative_to(RAIZ).as_posix() if ruta_spec.resolve().is_relative_to(RAIZ) else ruta_spec.name,
+        libro=spec["libro"], tema=spec["tema"], slides="\n".join(piezas)), encoding="utf-8")
+    print(f"OK  {salida.relative_to(RAIZ)}  ({len(piezas)} diapositivas)")
+    return salida
+
+
+if __name__ == "__main__":
+    if len(sys.argv) < 2:
+        raise SystemExit(__doc__)
+    for r in sys.argv[1:]:
+        generar(r)

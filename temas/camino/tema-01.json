@@ -1,0 +1,174 @@
+{
+  "libro": "camino",
+  "libro_titulo": "Camino",
+  "tema": "tema-01",
+  "numero": 1,
+  "titulo": "¿Qué es la Biblia?",
+  "insignia": "Camino • Grupo de Estudio Personal — Iglesia Cristiana de la Familia",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "¿Qué es la Biblia?",
+      "resaltar": "Biblia",
+      "texto": "Muchas familias respetan la Biblia como un libro de religión, **aunque sin conocer su contenido**: la exhiben abierta en una vitrina, la usan como amuleto o la consideran difícil de leer. Por eso es importante saber responder a esta pregunta.",
+      "nota": "Todos los versículos abren directamente en **Bible.com (Reina-Valera 1960)** sin cambiar de diapositiva."
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Definición",
+      "titulo": "¿Qué es la Biblia?",
+      "columnas": 3,
+      "tarjetas": [
+        { "marca": "a", "titulo": "Biblos", "texto": "La palabra Biblia viene del griego **“biblos”**, que significa “libros”, “colección de libros” o “biblioteca”." },
+        { "marca": "b", "titulo": "66 libros", "texto": "Reúne 66 libros en dos partes: el **Antiguo Testamento con 39** libros y el **Nuevo Testamento con 27** libros." },
+        { "marca": "c", "oscura": true, "titulo": "Testamento = Alianza", "texto": "Se refiere a la alianza de Dios con los hombres: hecha mediante **Moisés** en el Antiguo Testamento y mediante **Jesucristo** en el Nuevo Testamento." }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Las dos partes",
+      "titulo": "Antiguo y Nuevo Testamento",
+      "columnas": [
+        {
+          "etiqueta": "Antiguo Testamento",
+          "items": [
+            { "icono": "fa-landmark", "texto": "Es la historia de Israel." },
+            { "icono": "fa-scroll", "texto": "El medio de la revelación de Dios a través de profecías." },
+            { "icono": "fa-star", "texto": "Contiene las promesas de la venida de Jesús, el Mesías Salvador." }
+          ],
+          "cita": { "texto": "Dios, habiendo hablado muchas veces y de muchas maneras en otro tiempo a los padres por los profetas…", "ref": "He 1:1" }
+        },
+        {
+          "etiqueta": "Nuevo Testamento",
+          "items": [
+            { "icono": "fa-cross", "texto": "Presenta la vida de Jesús y sus enseñanzas." },
+            { "icono": "fa-church", "texto": "El inicio de la iglesia, sus doctrinas y revelaciones." },
+            { "icono": "fa-circle-check", "texto": "Es el cumplimiento de las profecías y promesas del Antiguo Testamento." }
+          ],
+          "cita": { "texto": "…en estos postreros días nos ha hablado por el Hijo…", "ref": "He 1:2" }
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "39 libros",
+      "titulo": "Libros del Antiguo Testamento",
+      "columnas": 2,
+      "tarjetas": [
+        { "marca": "5", "titulo": "Ley (Pentateuco / Torá)", "texto": "Génesis, Éxodo, Levítico, Números, Deuteronomio." },
+        { "marca": "12", "titulo": "Libros históricos", "texto": "Josué, Jueces, Rut, 1ª y 2ª Samuel, 1ª y 2ª Reyes, 1ª y 2ª Crónicas, Esdras, Nehemías, Ester." },
+        { "marca": "5", "titulo": "Libros poéticos", "texto": "Job, Salmos, Proverbios, Eclesiastés, Cantar de los Cantares." },
+        { "marca": "17", "oscura": true, "titulo": "Libros proféticos", "items": [
+          "**5 profetas mayores:** Isaías, Jeremías, Lamentaciones, Ezequiel y Daniel.",
+          "**12 profetas menores:** Oseas, Joel, Amós, Abdías, Jonás, Miqueas, Nahúm, Habacuc, Sofonías, Hageo, Zacarías, Malaquías."
+        ] }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "27 libros",
+      "titulo": "Libros del Nuevo Testamento",
+      "columnas": 2,
+      "tarjetas": [
+        { "marca": "4", "titulo": "Biográficos (Evangelios)", "texto": "Mateo, Marcos, Lucas, Juan." },
+        { "marca": "1", "titulo": "Histórico", "texto": "Hechos de los Apóstoles." },
+        { "marca": "21", "titulo": "Doctrinales (Epístolas / Cartas)", "texto": "Romanos, 1ª y 2ª Corintios, Gálatas, Efesios, Filipenses, Colosenses, 1ª y 2ª Tesalonicenses, 1ª y 2ª Timoteo, Tito, Filemón, Hebreos, Santiago, 1ª y 2ª Pedro, 1ª, 2ª y 3ª Juan, Judas." },
+        { "marca": "1", "oscura": true, "titulo": "Profético", "texto": "Apocalipsis." }
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "El centro de la Biblia",
+      "titulo": "¿Cuál es el principal asunto de la Biblia?",
+      "intro": "**Jesucristo** es el principal asunto de la Biblia. Él fue manifestado por las Escrituras de los profetas y dado a conocer a todas las gentes [[Ro 16:25-26]].",
+      "citas": [
+        { "texto": "Porque de tal manera amó Dios al mundo, que ha dado a su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.", "ref": "Jn 3:16" },
+        { "texto": "Escudriñad las Escrituras; porque a vosotros os parece que en ellas tenéis la vida eterna; y ellas son las que dan testimonio de mí.", "ref": "Jn 5:39" }
+      ],
+      "destacado": { "titulo": "Una única historia", "texto": "Desde el Génesis hasta el Apocalipsis se revela una sola historia: **la salvación del hombre por parte de Dios**." }
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Características únicas",
+      "titulo": "¿En qué es diferente la Biblia de otros libros?",
+      "columnas": 3,
+      "tarjetas": [
+        { "marca": "a", "titulo": "1600 años", "texto": "Escrita en unos 1600 años: Moisés escribió el Pentateuco cerca de 1490 a.C. y Juan el Apocalipsis hacia el 96 d.C. ¡Y sus contenidos son coherentes!" },
+        { "marca": "b", "titulo": "Más de 40 generaciones", "texto": "Cada generación con un promedio de 35 años." },
+        { "marca": "c", "titulo": "Más de 40 autores", "texto": "Moisés, líder político; Pedro, pescador; Amós, recolector de higos; Daniel, primer ministro; Lucas, médico; Pablo, rabino… ¡y el mensaje no cambió!" },
+        { "marca": "d", "titulo": "Estilos y lugares distintos", "texto": "Historia, poesía, biografía y cartas; en el desierto, una mazmorra, un palacio, una prisión o la isla de Patmos; en guerra y en paz." },
+        { "marca": "e", "titulo": "Tres idiomas", "texto": "Hebreo, arameo (partes de Esdras, Daniel y Jeremías) y griego, el idioma internacional del Nuevo Testamento.", "refs": "2 R 18:26-28; Is 19:18" },
+        { "icono": "fa-handshake", "oscura": true, "titulo": "Armonía sobrenatural", "texto": "A pesar de tratar cientos de temas controversiales, sus escritores no fueron incoherentes entre sí: hay una unión íntima entre sus contenidos." }
+      ]
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Temas controversiales",
+      "intro": "Controversial = discutible: asuntos que pueden generar opiniones diferentes.",
+      "pasos": [
+        "Haz una pregunta sobre un tema controvertido de la actualidad para generar un debate.",
+        "Cuando el debate se acalore, interrumpe y llama la atención del grupo.",
+        "Explica que es fácil tener opiniones distintas, hasta contrarias, aun viviendo en el mismo país y ciudad, con el mismo idioma y en la misma generación. La Biblia, en cambio, presenta armonía y coherencia entre sus escritores."
+      ],
+      "preguntas": [
+        "¿Usted está de acuerdo con la pena de muerte?",
+        "¿Usted cree que todo político es corrupto?",
+        "¿Usted cree que los derechos humanos son también para los presidiarios?",
+        "¿Qué piensa sobre la reforma agraria y los sin tierra?"
+      ],
+      "nota": "**Atención:** el objetivo no es llegar a una conclusión sobre el tema discutido, sino mostrar lo fácil que es que haya opiniones diferentes entre personas con las mismas condiciones y circunstancias."
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Inspiración",
+      "titulo": "¿Quién inspiró el texto bíblico?",
+      "columnas": [
+        {
+          "etiqueta": "Inspirado = “soplo” del Espíritu",
+          "texto": "En griego, inspirado significa literalmente “soplo” del Espíritu. **Fue el Espíritu Santo** quien inspiró a los hombres la Escritura.",
+          "items": [
+            { "icono": "fa-wind", "texto": "Toda la Escritura es inspirada por Dios:", "refs": "2 Ti 3:16" },
+            { "icono": "fa-feather", "texto": "Hombres de Dios hablaron inspirados por el Espíritu:", "refs": "2 P 1:21" },
+            { "icono": "fa-microphone-lines", "texto": "«El Espíritu de Jehová ha hablado por mí…»", "refs": "2 S 23:2" }
+          ],
+          "cita": { "texto": "Toda la Escritura es inspirada por Dios, y útil para enseñar, para redargüir, para corregir, para instruir en justicia.", "ref": "2 Ti 3:16" }
+        },
+        {
+          "etiqueta": "Ilustración: ¿quién es el autor de la carta?",
+          "texto": "Un director dicta una carta a su secretaria, que anota cada palabra. Él la firma y se envía. ¿Quién es el autor? **El director**, porque él la dictó. Así sucede con la Biblia: sus escritores escribieron solo lo que el Espíritu de Dios permitió. El resultado es un libro con el mensaje del propio Dios.",
+          "cita": { "texto": "porque nunca la profecía fue traída por voluntad humana, sino que los santos hombres de Dios hablaron siendo inspirados por el Espíritu Santo.", "ref": "2 P 1:21" }
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Interpretación",
+      "titulo": "Los sentidos del texto bíblico",
+      "intro": "Hay tres sentidos o formas de interpretar el texto bíblico:",
+      "columnas": 3,
+      "tarjetas": [
+        { "icono": "fa-book", "titulo": "Literal o histórico", "texto": "Las palabras en su significado inmediato.", "refs": "Jn 11:11-14; Hch 8:30-31" },
+        { "icono": "fa-wine-glass", "titulo": "Figurado o alegórico", "texto": "Simbolismo en las palabras: vino y sangre; semilla y Palabra de Dios; puerta y corazón del hombre.", "refs": "Mt 26:28; Lc 8:11; Ap 3:20" },
+        { "icono": "fa-dove", "oscura": true, "titulo": "Espiritual o enigmático", "texto": "Cuando el texto trasciende lo literal y lo alegórico con una dimensión extraordinaria: una respuesta personal revelada por el Espíritu Santo.", "refs": "1 Co 2:9-14; 1 Co 10:11; He 9:9" }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Interpretación",
+      "titulo": "Parábolas y figuras",
+      "columnas": 2,
+      "tarjetas": [
+        { "icono": "fa-seedling", "titulo": "La parábola", "texto": "Una forma particular de expresión divina: una narración alegórica con un precepto moral. En la Biblia, **una historia de la tierra que presenta una verdad del cielo**.", "refs": "Sal 78:2; Mt 13:10-17, 34-35" },
+        { "icono": "fa-shapes", "titulo": "Figuras para nosotros", "texto": "Muchos hechos ocurridos con el pueblo de Israel son figuras para nosotros hoy. La sabiduría de Dios está oculta en misterio.", "refs": "1 Co 10:6-11; Col 2:16-17; 1 Co 2:7" }
+      ],
+      "cita": { "texto": "La comunión íntima de Jehová es con los que le temen, y a ellos hará conocer su pacto.", "ref": "Sal 25:14" }
+    },
+    {
+      "tipo": "cierre",
+      "eyebrow": "Consideraciones",
+      "titulo": "No es un libro común",
+      "texto": "La Biblia no es un libro con información anticuada o asuntos desconectados. Presenta una **conciencia sobrenatural**, y a la vez es accesible a cualquier persona sinceramente interesada en verificar su veracidad y autoridad.",
+      "buen_perfil": { "texto": "Él respondió y dijo: Escrito está: No sólo de pan vivirá el hombre, sino de toda palabra que sale de la boca de Dios.", "ref": "Mt 4:4" }
+    }
+  ]
+}

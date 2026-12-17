@@ -2,6 +2,8 @@
    CATÁLOGO — única fuente de verdad de libros y temas.
    Para agregar un tema o un libro, edita SOLO este archivo
    (y crea el HTML del tema). Ver README.md.
+   - Un tema sin "archivo" aparece como "Próximamente".
+   - "pagina" es el número de página del PDF original (fuente).
    ========================================================== */
 window.CATALOG = {
   sitio: {
@@ -14,16 +16,38 @@ window.CATALOG = {
       id: 'camino',                         // nombre de la carpeta en /libros/
       titulo: 'Camino',
       subtitulo: 'Grupo de Estudio Personal',
-      descripcion: 'Temas de estudio bíblico del libro Camino.',
+      descripcion: 'Programa de Crecimiento de la Familia — Iglesia Cristiana de la Familia. 13 temas de fundamentos de la fe.',
+      credito: 'Material de la Iglesia Cristiana de la Familia – Bolivia (3ª edición). Uso autorizado para fines de educación en iglesias cristianas, sin fines de lucro y citando la autorización de la Iglesia Cristiana de la Familia – Bolivia.',
+      fuente: 'https://drive.google.com/file/d/1UeT3XS50ttUg4UWocQWvKuQt_NtG_DC2/view',
       temas: [
-        {
-          id: 'tema-03',                    // debe coincidir con data-tema del HTML
-          numero: 3,
-          titulo: '¿Quién es Dios?',
+        { id: 'tema-01', numero: 1,  titulo: '¿Qué es la Biblia?',              clave: 'Biblia',                pagina: 6,
+          resumen: 'Qué es la Biblia, su asunto principal, en qué es diferente de otros libros y quién la inspiró.',
+          archivo: 'tema-01.html' },
+        { id: 'tema-02', numero: 2,  titulo: '¿Puedo creer en la Biblia?',      clave: 'Biblia',                pagina: 11,
+          resumen: 'La Biblia presenta pruebas evidentes de que es el mensaje de Dios.' },
+        { id: 'tema-03', numero: 3,  titulo: '¿Quién es Dios?',                 clave: 'Dios',                  pagina: 18,
           resumen: 'La Biblia declara que Dios existe y presenta sus atributos, sus acciones y su auto-revelación.',
-          archivo: 'tema-03.html'           // archivo dentro de /libros/camino/
-        }
-        // Siguiente tema: copia el bloque anterior y cambia los datos.
+          archivo: 'tema-03.html' },
+        { id: 'tema-04', numero: 4,  titulo: '¿Por qué estoy aquí?',            clave: 'Creación',              pagina: 24,
+          resumen: 'Dios es la Causa Primaria de todo lo que existe y tuvo un plan en la creación.' },
+        { id: 'tema-05', numero: 5,  titulo: '¿Cuál es el problema?',           clave: 'Hombre',                pagina: 29,
+          resumen: 'La distancia entre la perfección del Edén y la vida que tenemos hoy.' },
+        { id: 'tema-06', numero: 6,  titulo: '¿Cuáles son las consecuencias?',  clave: 'Pecado',                pagina: 33,
+          resumen: 'El pecado es tanto un acto como un estado, con una doble consecuencia.' },
+        { id: 'tema-07', numero: 7,  titulo: '¿Existe una solución?',           clave: 'Religión',              pagina: 38,
+          resumen: 'La humanidad, creada para la comunión con Dios, sufre la crisis de su ausencia.' },
+        { id: 'tema-08', numero: 8,  titulo: '¿Cuál es la solución?',           clave: 'Salvación',             pagina: 42,
+          resumen: 'Frente a los efectos del pecado, la solución que Dios mismo proveyó.' },
+        { id: 'tema-09', numero: 9,  titulo: '¿Qué quiere Dios que yo haga?',   clave: 'Decisión',              pagina: 48,
+          resumen: 'Ninguna obra humana paga la salvación: todo fue provisto por Dios.' },
+        { id: 'tema-10', numero: 10, titulo: '¿Cómo iniciar la nueva vida?',    clave: 'Bautismo en las aguas', pagina: 56,
+          resumen: 'Los primeros pasos de quien recibió a Jesús como nueva criatura.' },
+        { id: 'tema-11', numero: 11, titulo: '¿Cómo mantener la nueva vida?',   clave: 'Bautismo en el Espíritu Santo', pagina: 62,
+          resumen: 'El Espíritu Santo habita en el creyente para dirigirlo, capacitarlo y transformarlo.' },
+        { id: 'tema-12', numero: 12, titulo: '¿Qué es la comunión del cuerpo?', clave: 'La cena del Señor',     pagina: 68,
+          resumen: 'La comunión plena con el cuerpo y la sangre de Cristo.' },
+        { id: 'tema-13', numero: 13, titulo: '¿Qué es la Iglesia?',             clave: 'Iglesia',               pagina: 75,
+          resumen: 'Una comunidad de personas transformadas por Jesús que se mantienen encendidas juntas.' }
       ]
     }
     // Siguiente libro: copia el bloque del libro, cambia id/título y crea /libros/<id>/
