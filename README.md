@@ -28,7 +28,9 @@ libros/
 scripts/
   generar_tema.py           JSON → HTML; convierte citas ("Jn 3:16") en enlaces a Bible.com
   validar_tema.py           Revisa temas contra el catálogo
-.claude/skills/presentacion-tema/SKILL.md   Skill para crear temas nuevos con Claude
+  extraer_libro.py          Divide el PDF de un libro en temas (para importar libros)
+.claude/skills/presentacion-tema/SKILL.md   Skill para crear un tema
+.claude/skills/importar-libro/SKILL.md      Skill para importar un libro completo desde la URL del PDF
 CLAUDE.md                   Reglas clave del repo para Claude
 ```
 
@@ -53,7 +55,11 @@ Con Claude: pide "crea el tema N del libro X con el skill presentacion-tema" y p
 
 Copia `libros/plantilla/tema-plantilla.html`, cambia `data-libro`, `data-tema` y `<title>`, y reemplaza las diapositivas (`<section class="slide">`, la primera con `active`). Regístralo en el catálogo igual que arriba.
 
-## Agregar un libro nuevo
+## Importar un libro completo con Claude
+
+Pídele "importa este libro con el skill importar-libro: <URL del PDF>". Hará todo: descargar el PDF, detectar los temas y sus páginas, registrar el libro, crear cada presentación (un commit por tema) y verificar. Las citas o datos dudosos del libro no los cambia: los anota en `temas/<libro>/REVISAR.md` para que decidas.
+
+## Agregar un libro nuevo (a mano)
 
 1. Agrega el libro en `assets/js/catalog.js`, dentro de `libros`:
    ```js

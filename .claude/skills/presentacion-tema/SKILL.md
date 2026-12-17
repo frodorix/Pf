@@ -29,7 +29,7 @@ El sitio es estático (GitHub Pages, rama `main` de `frodorix/Pf`). Cada tema se
 - **Preguntas puente** al final del tema (“¿Entonces, cuál es el problema?”) van en el `texto` del `cierre`.
 - **Cierre** (siempre la última): resumen en 1–2 frases + `buen_perfil` con el versículo de “Cristiano de Buen Perfil”.
 - **Diagramas:** si el libro dibuja algo, úsalo como diapositiva visual: el abismo hombre–Dios (`abismo`, con o sin `puente`), el círculo de la vida (`centro`), cuadros comparativos (`tabla`), analogías con dibujo (`ilustracion`).
-- **No corrijas citas por tu cuenta.** Si una cita parece errónea (el versículo no tiene relación con la frase y otro casi igual sí la tiene), consulta al usuario antes de cambiarla, explicando qué dice cada versículo. Lo mismo para datos históricos de las ilustraciones.
+- **No corrijas citas por tu cuenta.** Si una cita parece errónea (el versículo no tiene relación con la frase y otro casi igual sí la tiene), consulta al usuario antes de cambiarla, explicando qué dice cada versículo. Lo mismo para datos históricos de las ilustraciones. Si trabajas sin consultar (skill `importar-libro`), deja la cita del libro y anótala en `temas/<libro>/REVISAR.md`.
 - Entre 7 y 14 diapositivas. Texto **resumido con tus palabras**, no párrafos copiados: se proyecta en una TV.
 - Correcciones ya aprobadas o hechas en Camino: `Mt 5:7`→`Mt 5:17`, `I 53:7`→`Is 53:7`, `Jn 6:14`→`Jn 14:6`, `1 Co 6:2`→`2 Co 6:2`, `Jn 5:14-15`→`1 Jn 5:14-15`, `Ap 22:7`→`Ap 22:17`; `Is 57:12`→`Is 57:15`; `Jn 20:3` (tema 13) reemplazada por `Jn 14:23; 1 Jn 2:3; 1 Jn 5:3`. Todas aprobadas por el usuario.
 
