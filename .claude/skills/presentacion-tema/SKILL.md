@@ -31,7 +31,7 @@ El sitio es estático (GitHub Pages, rama `main` de `frodorix/Pf`). Cada tema se
 - **Diagramas:** si el libro dibuja algo, úsalo como diapositiva visual: el abismo hombre–Dios (`abismo`, con o sin `puente`), el círculo de la vida (`centro`), cuadros comparativos (`tabla`), analogías con dibujo (`ilustracion`).
 - **No corrijas citas por tu cuenta.** Si una cita parece errónea (el versículo no tiene relación con la frase y otro casi igual sí la tiene), consulta al usuario antes de cambiarla, explicando qué dice cada versículo. Lo mismo para datos históricos de las ilustraciones.
 - Entre 7 y 14 diapositivas. Texto **resumido con tus palabras**, no párrafos copiados: se proyecta en una TV.
-- Correcciones ya aprobadas o hechas en Camino: `Mt 5:7`→`Mt 5:17`, `I 53:7`→`Is 53:7`, `Jn 6:14`→`Jn 14:6`, `1 Co 6:2`→`2 Co 6:2`, `Jn 5:14-15`→`1 Jn 5:14-15`, `Ap 22:7`→`Ap 22:17`; `Jn 20:3` (tema 13) quitada. Pendiente de consultar: `Is 57:12` (tema 3, ¿`Is 57:15`?).
+- Correcciones ya aprobadas o hechas en Camino: `Mt 5:7`→`Mt 5:17`, `I 53:7`→`Is 53:7`, `Jn 6:14`→`Jn 14:6`, `1 Co 6:2`→`2 Co 6:2`, `Jn 5:14-15`→`1 Jn 5:14-15`, `Ap 22:7`→`Ap 22:17`; `Is 57:12`→`Is 57:15`; `Jn 20:3` (tema 13) reemplazada por `Jn 14:23; 1 Jn 2:3; 1 Jn 5:3`. Todas aprobadas por el usuario.
 
 ## Formato del JSON
 
@@ -44,7 +44,7 @@ El sitio es estático (GitHub Pages, rama `main` de `frodorix/Pf`). Cada tema se
 }
 ```
 
-En cualquier texto: `**negrita**` y `[[Jn 3:16; Ro 1:19-20]]` (enlaces en línea). No uses `*cursiva*` (no se interpreta).
+En cualquier texto: `**negrita**`, `[[Jn 3:16; Ro 1:19-20]]` (enlaces a versículos) y `[texto](https://...)` (enlace a la fuente de un dato histórico). No uses `*cursiva*` (no se interpreta).
 
 **Citas:** `"Jn 3:16"`, `"Mt 13:10-17, 34-35"` (34-35 es del mismo capítulo), `"Ro 5:12-21; 6:23"` (6:23 es del mismo libro), `"Is 40"` (capítulo entero), varias separadas por `;`. Abreviaturas aceptadas: las de la RVR (Gn, Ex, Lv, Nm, Dt, Jos, Jue, Rt, 1 S, 2 S, 1 R, 2 R, 1 Cr, 2 Cr, Esd, Neh, Est, Job, Sal, Pr, Ec, Cnt, Is, Jer, Lm, Ez, Dn, Os, Jl, Am, Abd, Jon, Mi, Nah, Hab, Sof, Hag, Zac/Zc, Mal, Mt, Mr, Lc, Jn, Hch, Ro, 1 Co, 2 Co, Gá, Ef, Fil, Col, 1 Ts, 2 Ts, 1 Ti, 2 Ti, Tit, Flm, He, Stg, 1 P, 2 P, 1 Jn, 2 Jn, 3 Jn, Jud, Ap). Una abreviatura desconocida detiene el generador con un mensaje claro; agrégala al diccionario `LIBROS` de `scripts/generar_tema.py` con su código USFM de Bible.com.
 

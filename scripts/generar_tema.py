@@ -100,6 +100,10 @@ def t(texto, oscuro=False):
         else:
             e = html.escape(p)
             e = re.sub(r"\*\*(.+?)\*\*", r'<strong>\1</strong>', e)
+            # [texto](https://...) = enlace externo (fuente de un dato)
+            clase = "text-amber-300 hover:text-amber-200" if oscuro else "text-amber-800 hover:text-amber-900"
+            e = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)",
+                       lambda m: f'<a href="{m.group(2)}" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 {clase}">{m.group(1)}</a>', e)
             out.append(e)
     return "".join(out)
 
