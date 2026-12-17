@@ -1,0 +1,169 @@
+{
+  "libro": "guia-pequenas-familias",
+  "libro_titulo": "Guía para Pequeñas Familias",
+  "tema": "tema-08",
+  "numero": 8,
+  "titulo": "Convicción, Compromiso y Carácter",
+  "insignia": "Guía para Pequeñas Familias • Rudimentos de la doctrina de Cristo — ICF «La Hermosa»",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "Convicción, Compromiso y Carácter",
+      "resaltar": "Carácter",
+      "texto": "**Objetivo:** comprender que la convicción lleva al compromiso, y el compromiso sostenido forja el carácter necesario para perseverar y terminar la obra a la que Dios nos llamó.",
+      "nota": "Texto base: [[Filipenses 1:6; 3:12; 4:11-13]] · Versículos en **Bible.com (RVR1960)**"
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Para empezar",
+      "intro": "Rompehielos: una pregunta para conectar la vida diaria con el tema.",
+      "pasos": [
+        "Pregunta: ¿qué cosa importante has logrado por perseverar y no rendirte? ¿Qué te costó?",
+        "Para abrir: ¿las rutinas son buenas o malas? ¿Por qué?"
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "Versículo central",
+      "titulo": "Leamos juntos en voz alta",
+      "citas": [
+        {
+          "texto": "Estando persuadido de esto, que el que comenzó en vosotros la buena obra, la perfeccionará hasta el día de Jesucristo.",
+          "ref": "Filipenses 1:6"
+        }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Desarrollo del tema • Parte 1",
+      "titulo": "Comenzar, continuar y concluir",
+      "columnas": [
+        {
+          "etiqueta": "1. Convicción y compromiso",
+          "texto": "Nadie se compromete si no está convencido. La convicción lleva al compromiso —una obligación contraída voluntariamente— y este produce constancia. **Las rutinas no son malas:** Dios estableció rutinas en la naturaleza y en el cuerpo humano.",
+          "items": [
+            {
+              "icono": "fa-flag-checkered",
+              "texto": "El premio está en la meta, no en el inicio: comenzar, continuar y concluir. No hay que temer a las metas, sino a su ausencia: **Dios es un Dios de metas**."
+            }
+          ],
+          "cita": {
+            "texto": "…sino que prosigo, por ver si logro asir aquello para lo cual fui también asido por Cristo Jesús.",
+            "ref": "Filipenses 3:12"
+          }
+        },
+        {
+          "etiqueta": "2. El servicio requiere carácter",
+          "texto": "Dios quiere que le sirvamos en medio de nuestro trabajo, y eso exige carácter: para no avergonzarnos de dar testimonio del Señor ni de quienes nos guían. **Estar seguro en el ministerio es permanecer bajo su cobertura hasta el fin.**",
+          "cita": {
+            "texto": "…porque yo sé a quién he creído, y estoy seguro que es poderoso para guardar mi depósito para aquel día.",
+            "ref": "2 Timoteo 1:12"
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Desarrollo del tema • Parte 2",
+      "titulo": "3. El carácter se forma en la prueba",
+      "intro": "Dios forma nuestro carácter con compromiso y constancia en medio de pruebas. El amor se prueba cuando se soporta por otros. Formar carácter para:",
+      "columnas": 2,
+      "tarjetas": [
+        {
+          "icono": "fa-heart",
+          "titulo": "Amar y permanecer",
+          "items": [
+            "Amar cuando no fuimos amados.",
+            "Proseguir en medio de tormentas.",
+            "Permanecer a pesar de los problemas.",
+            "Terminar lo que iniciamos.",
+            "Ofrecer y no demandar."
+          ]
+        },
+        {
+          "icono": "fa-cross",
+          "oscura": true,
+          "titulo": "Sin autocompasión",
+          "texto": "Cristo nos hace libres de complejos, pero no se compadece de ellos: **la autocompasión suele ser una excusa para no formar carácter**. Los dones son instantáneos, pero los frutos se forman; somos conocidos por el fruto.",
+          "refs": "Gálatas 2:20; Romanos 8:35-39"
+        }
+      ],
+      "cita": {
+        "texto": "…he aprendido a contentarme, cualquiera que sea mi situación… Todo lo puedo en Cristo que me fortalece.",
+        "ref": "Filipenses 4:11-13"
+      }
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Conclusiones",
+      "titulo": "Lo que aprendimos",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "icono": "fa-link",
+          "titulo": "De la convicción al carácter",
+          "texto": "La convicción produce compromiso, y el compromiso sostenido forma el carácter."
+        },
+        {
+          "icono": "fa-fire",
+          "titulo": "En la prueba",
+          "texto": "El carácter se forja en la prueba; la autocompasión es una excusa que lo impide."
+        },
+        {
+          "icono": "fa-apple-whole",
+          "titulo": "Por el fruto",
+          "texto": "Somos conocidos por el fruto, no por los dones: los dones son instantáneos, los frutos se forman.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Preguntas para conversar",
+      "intro": "Abran el diálogo; no hace falta usarlas todas.",
+      "pasos": [],
+      "preguntas": [
+        "¿De qué estás verdaderamente convencido, y cómo lo demuestra tu compromiso?",
+        "¿Por qué el carácter se forma más en la prueba que en la comodidad?",
+        "¿En qué área te ha tentado la autocompasión a abandonar?",
+        "¿Qué meta o compromiso necesitas retomar y terminar?"
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Aplicación para la semana",
+      "titulo": "Para practicar esta semana",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "marca": "1",
+          "titulo": "Renueva un compromiso",
+          "texto": "Retoma un compromiso que estabas por abandonar y da un paso concreto hacia la meta."
+        },
+        {
+          "marca": "2",
+          "titulo": "Cambia la excusa",
+          "texto": "Identifica una excusa de autocompasión y reemplázala por una decisión de carácter."
+        },
+        {
+          "marca": "3",
+          "titulo": "Ofrece, no demandes",
+          "texto": "Sirve esta semana «ofreciendo y no demandando», aun cuando sea difícil.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "eyebrow": "Oración de cierre",
+      "titulo": "Oremos juntos",
+      "texto": "Señor, afirma mis convicciones y sostén mis compromisos. Forma en mí el carácter que tú quieres y yo necesito, para terminar la obra que me encomendaste. En el nombre de Jesús, amén.",
+      "buen_perfil": {
+        "texto": "Estando persuadido de esto, que el que comenzó en vosotros la buena obra, la perfeccionará hasta el día de Jesucristo.",
+        "ref": "Filipenses 1:6",
+        "etiqueta": "Versículo central",
+        "icono": "fa-book-bible"
+      }
+    }
+  ]
+}
