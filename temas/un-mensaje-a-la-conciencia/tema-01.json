@@ -1,0 +1,151 @@
+{
+  "libro": "un-mensaje-a-la-conciencia",
+  "libro_titulo": "Un mensaje a la conciencia",
+  "tema": "tema-01",
+  "numero": 1,
+  "titulo": "De las pruebas, al borde del abismo",
+  "insignia": "Un mensaje a la conciencia • Guía para Pequeñas Familias · Vol. 2 — ICF «La Hermosa»",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "De las pruebas, al borde del abismo",
+      "resaltar": "pruebas",
+      "texto": "**Objetivo:** entender que las pruebas son parte normal de la vida cristiana, que están hechas a nuestra medida y que, resistidas con fe, producen paciencia y nos llevan a la corona de vida.",
+      "nota": "Texto base: [[Santiago 1:2-12; 1 Corintios 10:13]] · Versículos en **Bible.com (RVR1960)**"
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Para empezar",
+      "intro": "Rompehielos: una pregunta para conectar la vida diaria con el tema.",
+      "pasos": [
+        "Pregunta: ¿recuerdas alguna prueba que en su momento te pareció enorme y que después entendiste para qué servía? Compártela.",
+        "Para abrir: en la película Karate Kid, el maestro Miyagi hacía a Daniel encerar el auto y pintar la cerca, tareas tediosas que resultaron ser movimientos de defensa. Así son muchas de nuestras pruebas."
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "Versículo central",
+      "titulo": "Leamos juntos en voz alta",
+      "citas": [
+        {
+          "texto": "Hermanos míos, tened por sumo gozo cuando os halléis en diversas pruebas, sabiendo que la prueba de vuestra fe produce paciencia.",
+          "ref": "Santiago 1:2-3"
+        }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Desarrollo del tema • Parte 1",
+      "titulo": "Probados como el oro",
+      "columnas": [
+        {
+          "etiqueta": "1. Somos constantemente probados",
+          "texto": "Desde afuera, la prueba parece fácil; para quien la vive puede sentirse enorme, frustrante, tediosa y hasta dolorosa, al punto de querer rendirse o abandonar. **La Palabra nos anima a resistir.**",
+          "cita": {
+            "texto": "Bienaventurado el varón que soporta la tentación; porque cuando haya resistido la prueba, recibirá la corona de vida, que Dios ha prometido a los que le aman.",
+            "ref": "Santiago 1:12"
+          }
+        },
+        {
+          "etiqueta": "2. No te sorprendas; tu fe se prueba como el oro",
+          "texto": "No debemos extrañarnos del fuego de prueba: somos participantes de los padecimientos de Cristo [[1 Pedro 4:12-13]]. Nuestra fe, **más preciosa que el oro**, ha de ser hallada en alabanza, gloria y honra.",
+          "cita": {
+            "texto": "…para que sometida a prueba vuestra fe, mucho más preciosa que el oro… sea hallada en alabanza, gloria y honra cuando sea manifestado Jesucristo.",
+            "ref": "1 Pedro 1:7"
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Desarrollo del tema • Parte 2",
+      "titulo": "Pruebas a tu medida",
+      "columnas": [
+        {
+          "etiqueta": "3. Las pruebas producen paciencia",
+          "texto": "Muchas veces le pedimos a Dios que nos moldee, nos cambie o nos dé paciencia. Dios es fiel y da aun mejores cosas que un padre a sus hijos: **a veces la respuesta llega en forma de prueba**, porque la prueba de la fe produce paciencia, parte del fruto del Espíritu."
+        },
+        {
+          "etiqueta": "4. Hechas a tu medida",
+          "texto": "Las tareas de Miyagi no superaban la capacidad de Daniel; **las pruebas no están por encima de la nuestra**. Superadas, nuestra defensa —nuestra fe— queda más fuerte. Junto con la prueba, Dios da la salida.",
+          "cita": {
+            "texto": "No os ha sobrevenido ninguna tentación que no sea humana; pero fiel es Dios, que no os dejará ser tentados más de lo que podéis resistir, sino que dará también juntamente con la tentación la salida, para que podáis soportar.",
+            "ref": "1 Corintios 10:13"
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Conclusiones",
+      "titulo": "Lo que aprendimos",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "icono": "fa-ruler",
+          "titulo": "Hechas a nuestra medida",
+          "texto": "Las pruebas son normales en la vida cristiana y están hechas a nuestra medida."
+        },
+        {
+          "icono": "fa-shield",
+          "titulo": "Fortalecen la fe",
+          "texto": "Resistidas con fe, fortalecen nuestra fe y producen paciencia."
+        },
+        {
+          "icono": "fa-door-open",
+          "titulo": "Siempre hay salida",
+          "texto": "Junto con la prueba, Dios siempre provee la salida; mantengámonos firmes.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Preguntas para conversar",
+      "intro": "Abran el diálogo; no hace falta usarlas todas.",
+      "pasos": [],
+      "preguntas": [
+        "¿Por qué una misma prueba se ve tan distinta desde afuera que desde adentro?",
+        "¿Qué significa que nuestra fe es más preciosa que el oro y se prueba con fuego?",
+        "¿Cómo cambia tu actitud saber que la prueba está hecha a tu medida?",
+        "¿Qué prueba estás viviendo hoy en la que necesitas ver la salida que Dios provee?"
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Aplicación para la semana",
+      "titulo": "Para practicar esta semana",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "marca": "1",
+          "titulo": "Resiste con fe",
+          "texto": "Identifica una prueba actual y decídete a resistirla con fe en lugar de huir."
+        },
+        {
+          "marca": "2",
+          "titulo": "Queja en alabanza",
+          "texto": "Convierte tu queja en alabanza: agradece a Dios en medio de la prueba."
+        },
+        {
+          "marca": "3",
+          "titulo": "Pide oración",
+          "texto": "Pide al grupo que ore contigo por la salida que Dios prometió.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "eyebrow": "Oración de cierre",
+      "titulo": "Oremos juntos",
+      "texto": "Señor, gracias porque ninguna prueba es más grande que tu fidelidad. Ayúdame a resistir con fe, a hallar alabanza en medio del fuego y a recibir la paciencia que tú produces en mí. En el nombre de Jesús, amén.",
+      "buen_perfil": {
+        "texto": "Hermanos míos, tened por sumo gozo cuando os halléis en diversas pruebas, sabiendo que la prueba de vuestra fe produce paciencia.",
+        "ref": "Santiago 1:2-3",
+        "etiqueta": "Versículo central",
+        "icono": "fa-book-bible"
+      }
+    }
+  ]
+}
