@@ -1,0 +1,151 @@
+{
+  "libro": "un-mensaje-a-la-conciencia",
+  "libro_titulo": "Un mensaje a la conciencia",
+  "tema": "tema-08",
+  "numero": 8,
+  "titulo": "El pueblo se pierde por falta de conocimiento",
+  "insignia": "Un mensaje a la conciencia • Guía para Pequeñas Familias · Vol. 2 — ICF «La Hermosa»",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "El pueblo se pierde por falta de conocimiento",
+      "resaltar": "conocimiento",
+      "texto": "**Objetivo:** entender que el pueblo se pierde por falta de conocimiento de la Palabra, y prepararnos como atletas para correr la carrera con la mirada puesta en Cristo.",
+      "nota": "Texto base: [[2 Pedro 1:3-8; Oseas 4:6]] · Versículos en **Bible.com (RVR1960)**"
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Para empezar",
+      "intro": "Rompehielos: una pregunta para conectar la vida diaria con el tema.",
+      "pasos": [
+        "Pregunta: ¿qué meta lograste porque te preparaste con disciplina? ¿Qué exigió?",
+        "Para abrir: ¿con qué pequeñas cosas te seduce el mundo para alejarte de Dios?"
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "Versículo central",
+      "titulo": "Leamos juntos en voz alta",
+      "citas": [
+        {
+          "texto": "…poniendo toda diligencia por esto mismo, añadid a vuestra fe virtud; a la virtud, conocimiento… Porque si estas cosas están en vosotros, y abundan, no os dejarán estar ociosos ni sin fruto.",
+          "ref": "2 Pedro 1:5-8"
+        }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Desarrollo del tema • Parte 1",
+      "titulo": "Conocimiento y un enemigo sagaz",
+      "columnas": [
+        {
+          "etiqueta": "1. El pueblo perece por falta de conocimiento",
+          "texto": "Somos copartícipes de la naturaleza divina y debemos añadir diligencia a nuestra fe, **especialmente conocimiento de la Palabra**. David tenía conocimiento, pero se envaneció en la opulencia.",
+          "cita": {
+            "texto": "Mi pueblo fue destruido, porque le faltó conocimiento…",
+            "ref": "Oseas 4:6"
+          }
+        },
+        {
+          "etiqueta": "2. La carrera y el enemigo preparado",
+          "texto": "Los hijos de este siglo son más sagaces que los hijos de luz [[Lucas 16:8]]: el enemigo es sutil. El mundo seduce con **«solo es un vaso, solo una canción, solo una película, solo un día sin ir a la iglesia»**. Lanza dardos con destino específico.",
+          "cita": {
+            "texto": "…tomad el escudo de la fe, con que podáis apagar todos los dardos de fuego del maligno.",
+            "ref": "Efesios 6:16"
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Desarrollo del tema • Parte 2",
+      "titulo": "Correr con estrategia",
+      "columnas": [
+        {
+          "etiqueta": "3. Nuestra estrategia: la mirada en Cristo",
+          "texto": "No en el vecino, el hermano, el líder o el pastor. Si David hubiera mirado a Saúl se habría perdido; pero miró a Dios. **Aprendemos del pastor, pero ponemos todo a la luz de la Palabra** para distinguir la sana doctrina."
+        },
+        {
+          "etiqueta": "4. Corramos como atletas que toman notas",
+          "texto": "Como un universitario a quien nadie controla, debemos dirigirnos solos: asistir, atender, **tomar notas, estudiar en casa**. Las pruebas vienen como exámenes que a veces fallamos y retomamos.",
+          "cita": {
+            "texto": "Así que, yo de esta manera corro, no como a la ventura… sino que golpeo mi cuerpo, y lo pongo en servidumbre, no sea que habiendo sido heraldo para otros, yo mismo venga a ser eliminado.",
+            "ref": "1 Corintios 9:26-27"
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Conclusiones",
+      "titulo": "Lo que aprendimos",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "icono": "fa-book-open",
+          "titulo": "Buscar conocimiento",
+          "texto": "El pueblo se pierde por falta de conocimiento de la Palabra; hay que buscarlo con diligencia."
+        },
+        {
+          "icono": "fa-shield",
+          "titulo": "Escudo de la fe",
+          "texto": "El enemigo es sagaz y preciso; nos defendemos con el escudo de la fe y la sana doctrina."
+        },
+        {
+          "icono": "fa-person-running",
+          "titulo": "Como atletas",
+          "texto": "Corremos la carrera con la mirada en Cristo y con disciplina de atleta, no al azar.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Preguntas para conversar",
+      "intro": "Abran el diálogo; no hace falta usarlas todas.",
+      "pasos": [],
+      "preguntas": [
+        "¿Con qué «solo es…» te seduce más fácilmente el mundo?",
+        "¿En quién o en qué tiendes a poner la mirada en lugar de Cristo?",
+        "¿Cómo te estás preparando: como atleta o como pasatiempo sin esfuerzo?",
+        "¿Qué te ayuda a distinguir la sana doctrina?"
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Aplicación para la semana",
+      "titulo": "Para practicar esta semana",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "marca": "1",
+          "titulo": "Toma notas",
+          "texto": "Adopta el hábito de tomar notas y estudiar la Palabra durante la semana."
+        },
+        {
+          "marca": "2",
+          "titulo": "Apaga un dardo",
+          "texto": "Identifica un dardo habitual del enemigo y prepárate para apagarlo con fe."
+        },
+        {
+          "marca": "3",
+          "titulo": "Mira a Cristo",
+          "texto": "Pon tu mirada en Cristo en una situación donde sueles compararte con otros.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "eyebrow": "Oración de cierre",
+      "titulo": "Oremos juntos",
+      "texto": "Señor, lléname de conocimiento de tu Palabra para no perderme. Ayúdame a correr con disciplina, con la mirada puesta en ti, apagando con fe los dardos del enemigo. En el nombre de Jesús, amén.",
+      "buen_perfil": {
+        "texto": "…poniendo toda diligencia por esto mismo, añadid a vuestra fe virtud; a la virtud, conocimiento… Porque si estas cosas están en vosotros, y abundan, no os dejarán estar ociosos ni sin fruto.",
+        "ref": "2 Pedro 1:5-8",
+        "etiqueta": "Versículo central",
+        "icono": "fa-book-bible"
+      }
+    }
+  ]
+}
