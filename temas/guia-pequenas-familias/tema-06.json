@@ -1,0 +1,188 @@
+{
+  "libro": "guia-pequenas-familias",
+  "libro_titulo": "Guía para Pequeñas Familias",
+  "tema": "tema-06",
+  "numero": 6,
+  "titulo": "Fe en Dios II",
+  "insignia": "Guía para Pequeñas Familias • Rudimentos de la doctrina de Cristo — ICF «La Hermosa»",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "Fe en Dios II",
+      "resaltar": "Fe en Dios",
+      "texto": "**Objetivo:** pasar de la convicción a la práctica de la fe: confesarla, ejercerla en la oración y aplicarla a la vida diaria y al ministerio.",
+      "nota": "Texto base: [[Romanos 10:8-10; Marcos 11:22-24]] · Versículos en **Bible.com (RVR1960)**"
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Para empezar",
+      "intro": "Rompehielos: una pregunta para conectar la vida diaria con el tema.",
+      "pasos": [
+        "Pregunta: ¿qué semilla pequeña has visto convertirse en algo grande? Relaciónalo con la fe.",
+        "Para abrir: cuando enfrentas un problema, ¿lo ves como obstáculo o como oportunidad para ejercer la fe?"
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "Versículo central",
+      "titulo": "Leamos juntos en voz alta",
+      "citas": [
+        {
+          "texto": "Tened fe en Dios… todo lo que pidiereis orando, creed que lo recibiréis, y os vendrá.",
+          "ref": "Marcos 11:22-24"
+        }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Desarrollo del tema • Parte 1",
+      "titulo": "Confesar y orar con fe",
+      "columnas": [
+        {
+          "etiqueta": "1. Predicar y confesar una palabra de fe",
+          "texto": "Lo que tengo en el corazón debo tenerlo en la boca. **Cuando hablamos, revelamos con qué fe estamos operando.**",
+          "cita": {
+            "texto": "Cerca de ti está la palabra… Esta es la palabra de fe que predicamos… con el corazón se cree para justicia, pero con la boca se confiesa para salvación.",
+            "ref": "Romanos 10:8-10"
+          }
+        },
+        {
+          "etiqueta": "2. Fe y oración: una vida de dependencia",
+          "texto": "La vida de fe en Dios no existe sin vida de oración a Dios. Tener fe no es un «suicidio racional»: es usar la razón y **avanzar más allá de sus límites**, reconociendo una realidad declarada por Dios aunque sea invisible.",
+          "items": [
+            {
+              "icono": "fa-user-pen",
+              "texto": "Empecemos por ejercer la fe en la transformación de nuestra propia vida."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Desarrollo del tema • Parte 2",
+      "titulo": "Una fe genuina que crece",
+      "columnas": [
+        {
+          "etiqueta": "3. El grano de mostaza",
+          "texto": "Cuando pidieron «auméntanos la fe», Jesús no les dio más fe, sino una creencia sobre su potencial. **No se necesita una fe grande, sino genuina.** El grano de mostaza no se queda como está: crece hasta ser árbol. A veces lo que falta son desafíos para activarla.",
+          "cita": {
+            "texto": "Si tuvierais fe como un grano de mostaza, podríais decir a este sicómoro: Desarráigate, y plántate en el mar; y os obedecería.",
+            "ref": "Lucas 17:5-6"
+          }
+        },
+        {
+          "etiqueta": "4. La poca fe impide el poder de Dios",
+          "texto": "Los discípulos no pudieron echar fuera el demonio del muchacho lunático; Jesús señaló la causa: «por vuestra poca fe». **Donde hay liberación, el reino de Dios se ha acercado.**",
+          "cita": {
+            "texto": "…si tuviereis fe como un grano de mostaza, diréis a este monte: Pásate de aquí allá, y se pasará; y nada os será imposible.",
+            "ref": "Mateo 17:20"
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Desarrollo del tema • Parte 3",
+      "titulo": "5. Fe para la identidad, la vida y el ministerio",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "icono": "fa-crown",
+          "titulo": "Identidad y ministerio",
+          "texto": "Creer que somos hijos de Dios, con autoridad para echar fuera demonios, sanar enfermos, hacer discípulos y predicar.",
+          "refs": "Mateo 10:8; Mateo 28:19-20"
+        },
+        {
+          "icono": "fa-dove",
+          "titulo": "La vida diaria",
+          "texto": "Jesús confronta a los «hombres de poca fe» que se afanan por comida y vestido: Dios cuida de los pajarillos y los lirios. A menudo confiamos en la profesión o en los jefes, no en Dios.",
+          "refs": "Mateo 6:25-30"
+        },
+        {
+          "icono": "fa-house-medical",
+          "oscura": true,
+          "titulo": "Fe práctica",
+          "texto": "La fe se ejerce en la llenura, los milagros y la sanidad; se expone a la crítica, pero si crees, funciona. Jesús durmió en la tormenta y luego calmó el mar.",
+          "refs": "Santiago 5:15"
+        }
+      ],
+      "cita": {
+        "texto": "Y la oración de fe salvará al enfermo, y el Señor lo levantará; y si hubiere cometido pecados, le serán perdonados.",
+        "ref": "Santiago 5:15"
+      }
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Conclusiones",
+      "titulo": "Lo que aprendimos",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "icono": "fa-comment",
+          "titulo": "Se confiesa",
+          "texto": "Lo que creemos se confiesa con la boca; nuestras palabras revelan con qué fe operamos."
+        },
+        {
+          "icono": "fa-seedling",
+          "titulo": "Hecha para crecer",
+          "texto": "No se necesita una fe grande, sino genuina: como el grano de mostaza."
+        },
+        {
+          "icono": "fa-bolt",
+          "titulo": "Se ejerce",
+          "texto": "La fe se ejerce en la oración, la vida diaria y el ministerio; los desafíos la activan.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Preguntas para conversar",
+      "intro": "Abran el diálogo; no hace falta usarlas todas.",
+      "pasos": [],
+      "preguntas": [
+        "¿Por qué lo que creemos termina saliendo por nuestra boca?",
+        "¿Qué te enseña el grano de mostaza sobre tu propia fe?",
+        "¿En qué sueles poner tu confianza en lugar de ponerla en Dios?",
+        "¿Qué desafío actual podría ser una oportunidad para activar tu fe?"
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Aplicación para la semana",
+      "titulo": "Para practicar esta semana",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "marca": "1",
+          "titulo": "Cuida tus palabras",
+          "texto": "Reemplaza una confesión de duda por una declaración de fe."
+        },
+        {
+          "marca": "2",
+          "titulo": "Ora con fe",
+          "texto": "Ora por alguien enfermo o en necesidad, ejerciendo la oración de fe."
+        },
+        {
+          "marca": "3",
+          "titulo": "Entrega un afán",
+          "texto": "Identifica un afán cotidiano y entrégalo a Dios confiando en su cuidado.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "eyebrow": "Oración de cierre",
+      "titulo": "Oremos juntos",
+      "texto": "Señor, no quiero quedarme como una semilla. Activa mi fe en los desafíos, enséñame a confesar lo que creo y a confiar en ti en lo diario y en el servicio. En el nombre de Jesús, amén.",
+      "buen_perfil": {
+        "texto": "Tened fe en Dios… todo lo que pidiereis orando, creed que lo recibiréis, y os vendrá.",
+        "ref": "Marcos 11:22-24",
+        "etiqueta": "Versículo central",
+        "icono": "fa-book-bible"
+      }
+    }
+  ]
+}
