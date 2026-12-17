@@ -1,0 +1,159 @@
+{
+  "libro": "guia-pequenas-familias",
+  "libro_titulo": "Guía para Pequeñas Familias",
+  "tema": "tema-05",
+  "numero": 5,
+  "titulo": "Fe en Dios I",
+  "insignia": "Guía para Pequeñas Familias • Rudimentos de la doctrina de Cristo — ICF «La Hermosa»",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "Fe en Dios I",
+      "resaltar": "Fe en Dios",
+      "texto": "**Objetivo:** pasar de los rudimentos a la madurez, entendiendo qué es la fe y por qué sin ella es imposible agradar a Dios.",
+      "nota": "Texto base: [[Hebreos 11:1-6]] · Versículos en **Bible.com (RVR1960)**"
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Para empezar",
+      "intro": "Rompehielos: una pregunta para conectar la vida diaria con el tema.",
+      "pasos": [
+        "Pregunta: ¿en qué confías sin verlo (la silla donde te sientas, la electricidad, un avión)? Conecta eso con la fe.",
+        "Para abrir: ¿a quién te resulta más fácil creerle, a Dios o a los hombres? ¿Por qué?"
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "Versículo central",
+      "titulo": "Leamos juntos en voz alta",
+      "citas": [
+        {
+          "texto": "Es, pues, la fe la certeza de lo que se espera, la convicción de lo que no se ve.",
+          "ref": "Hebreos 11:1"
+        }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Desarrollo del tema • Parte 1",
+      "titulo": "Confiar en Dios y crecer",
+      "columnas": [
+        {
+          "etiqueta": "Mejor es confiar en Jehová",
+          "texto": "El libro presenta el Salmo 118 [[Salmos 118]] como el capítulo central de la Biblia; su versículo 8 dice: «Mejor es confiar en Jehová que confiar en el hombre» [[Salmos 118:8]]. **El arrepentimiento y la fe son inseparables:** de nada sirve uno sin el otro."
+        },
+        {
+          "etiqueta": "1. Superando los rudimentos",
+          "texto": "Muchos se han hecho «tardos para oír» y siguen necesitando leche. Debemos dejar los rudimentos —arrepentimiento, fe básica, bautismos— para avanzar a la madurez y heredar las promesas por la fe y la paciencia. **Tener doctrina no nos hace ver la gloria de Dios; tener fe, sí.**",
+          "cita": {
+            "texto": "Por tanto, dejando ya los rudimentos de la doctrina de Cristo, vamos adelante a la perfección…",
+            "ref": "Hebreos 6:1"
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Desarrollo del tema • Parte 2",
+      "titulo": "Qué es la fe y por qué agrada a Dios",
+      "columnas": [
+        {
+          "etiqueta": "2. Qué es la fe",
+          "texto": "La certeza de una realidad que no se ve ni se toca. **No es imaginación:** reconoce una realidad ya declarada por la Palabra. Es más una práctica que una definición: «no camino por vista, camino por fe». Como un sexto sentido que no se deja engañar por los otros cinco.",
+          "items": [
+            {
+              "icono": "fa-hands-praying",
+              "texto": "«…todo lo que pidiereis orando, creed que lo recibiréis, y os vendrá.»",
+              "refs": "Marcos 11:24"
+            },
+            {
+              "icono": "fa-puzzle-piece",
+              "texto": "«Y sabemos que a los que aman a Dios, todas las cosas les ayudan a bien…»",
+              "refs": "Romanos 8:28"
+            }
+          ]
+        },
+        {
+          "etiqueta": "3. Sin fe es imposible agradar a Dios",
+          "texto": "Si lo que hacemos no proviene de fe —predicar, orar o cantar— no agrada a Dios [[Romanos 14:23]]. Abel ofreció un mejor sacrificio, Enoc agradó a Dios: el Espíritu no recuerda sus pecados, sino su fe. **Dios no está viendo tu pasado, está viendo tu futuro.**",
+          "cita": {
+            "texto": "Pero sin fe es imposible agradar a Dios; porque es necesario que el que se acerca a Dios crea que le hay, y que es galardonador de los que le buscan.",
+            "ref": "Hebreos 11:6"
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Conclusiones",
+      "titulo": "Lo que aprendimos",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "icono": "fa-stairs",
+          "titulo": "A la madurez",
+          "texto": "Dejar los rudimentos nos lleva a heredar las promesas por la fe y la paciencia."
+        },
+        {
+          "icono": "fa-eye",
+          "titulo": "Certeza, no imaginación",
+          "texto": "La fe es la certeza de una realidad declarada por Dios; es nuestro estilo de vida."
+        },
+        {
+          "icono": "fa-heart",
+          "titulo": "Agradar a Dios",
+          "texto": "Sin fe es imposible agradar a Dios: todo lo que no proviene de fe es pecado.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Preguntas para conversar",
+      "intro": "Abran el diálogo; no hace falta usarlas todas.",
+      "pasos": [],
+      "preguntas": [
+        "¿Qué diferencia hay entre fe e imaginación?",
+        "¿Por qué dice la Palabra que sin fe es imposible agradar a Dios?",
+        "¿En qué área de tu vida estás caminando «por vista» y no «por fe»?",
+        "¿Qué significa que Dios mira tu futuro y no tu pasado?"
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Aplicación para la semana",
+      "titulo": "Para practicar esta semana",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "marca": "1",
+          "titulo": "Cree una promesa",
+          "texto": "Identifica una promesa de Dios y decídete a creerla esta semana, aunque no la veas todavía."
+        },
+        {
+          "marca": "2",
+          "titulo": "Ora creyendo",
+          "texto": "Antes de pedir algo en oración, declara que lo recibes conforme a [[Marcos 11:24]]."
+        },
+        {
+          "marca": "3",
+          "titulo": "Un paso de fe",
+          "texto": "Da un paso de obediencia que requiera fe, no solo lógica.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "eyebrow": "Oración de cierre",
+      "titulo": "Oremos juntos",
+      "texto": "Señor, aumenta mi fe. Enséñame a vivir por lo que tú dices y no por lo que veo. Que todo lo que haga nazca de la fe y te agrade. En el nombre de Jesús, amén.",
+      "buen_perfil": {
+        "texto": "Es, pues, la fe la certeza de lo que se espera, la convicción de lo que no se ve.",
+        "ref": "Hebreos 11:1",
+        "etiqueta": "Versículo central",
+        "icono": "fa-book-bible"
+      }
+    }
+  ]
+}
