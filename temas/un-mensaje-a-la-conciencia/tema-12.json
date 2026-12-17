@@ -1,0 +1,186 @@
+{
+  "libro": "un-mensaje-a-la-conciencia",
+  "libro_titulo": "Un mensaje a la conciencia",
+  "tema": "tema-12",
+  "numero": 12,
+  "titulo": "Jesucristo basta",
+  "insignia": "Un mensaje a la conciencia • Guía para Pequeñas Familias · Vol. 2 — ICF «La Hermosa»",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "Jesucristo basta",
+      "resaltar": "basta",
+      "texto": "**Objetivo:** confiar en que Dios usa lo poco que tenemos cuando respondemos a su llamado, porque su poder se perfecciona en la debilidad.",
+      "nota": "Texto base: [[2 Corintios 12:9; Juan 6:9]] · Versículos en **Bible.com (RVR1960)**"
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Para empezar",
+      "intro": "Rompehielos: una pregunta para conectar la vida diaria con el tema.",
+      "pasos": [
+        "Pregunta: ¿qué poco tienes que crees que Dios no podría usar?",
+        "Para abrir: ¿qué excusa solemos poner por sentirnos insuficientes?"
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "Versículo central",
+      "titulo": "Leamos juntos en voz alta",
+      "citas": [
+        {
+          "texto": "Bástate mi gracia; porque mi poder se perfecciona en la debilidad.",
+          "ref": "2 Corintios 12:9"
+        }
+      ]
+    },
+    {
+      "tipo": "tabla",
+      "eyebrow": "Desarrollo del tema • Parte 1",
+      "titulo": "1. Las objeciones de Moisés",
+      "intro": "A sus 40 años Moisés lo intentó con sus fuerzas y tuvo que huir; a sus 80, Dios lo llamó desde la zarza para que fuera con la fuerza de Dios [[Éxodo 3:12]].",
+      "encabezados": [
+        "N.º",
+        "Objeción de Moisés",
+        "Enfoque de la excusa",
+        "Respuesta de Dios",
+        "Verdad teológica"
+      ],
+      "filas": [
+        [
+          "1",
+          "«¿Quién soy yo?» [[Éxodo 3:11]]",
+          "Autoimagen / insuficiencia",
+          "«Ve, porque yo estaré contigo» [[Éxodo 3:12]]",
+          "La garantía es la presencia divina, no el mérito humano."
+        ],
+        [
+          "2",
+          "«¿Cuál es su nombre?» [[Éxodo 3:13]]",
+          "Falta de conocimiento / autoridad",
+          "«YO SOY EL QUE SOY» [[Éxodo 3:14]]",
+          "El Dios del pacto es autoexistente y plenamente suficiente."
+        ],
+        [
+          "3",
+          "«No me creerán» [[Éxodo 4:1]]",
+          "Miedo al rechazo / incredulidad",
+          "Tres señales milagrosas [[Éxodo 4:2-9]]",
+          "El Señor confirma Su mensaje con Su propio poder."
+        ],
+        [
+          "4",
+          "«Soy tardo en el habla» [[Éxodo 4:10]]",
+          "Carencia de elocuencia",
+          "«¿Quién dio la boca al hombre?» [[Éxodo 4:11]]",
+          "El Creador capacita soberanamente lo que Él mismo ordena."
+        ],
+        [
+          "5",
+          "«Envía a cualquier otro» [[Éxodo 4:13]]",
+          "Desobediencia / rebelión",
+          "Ira divina y provisión de Aarón [[Éxodo 4:14-16]]",
+          "El llamamiento de Dios no es negociable; Su propósito prevalece."
+        ]
+      ],
+      "nota": "Es el mismo Moisés que lideró a Israel en su salida de Egipto, por cuyo cuerpo se disputaban [[Judas 1:9]]."
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Desarrollo del tema • Parte 2",
+      "titulo": "Con tu poco, Dios hace milagros",
+      "columnas": [
+        {
+          "etiqueta": "2. ¿Qué tienes en la mano?",
+          "texto": "Dios suele obrar a partir de lo poco que ya tenemos: a Moisés, **una vara**, y con ella hizo señales; a la viuda en deuda, **unas vasijas**, y las llenó de aceite; a los discípulos ante la multitud, **cinco panes y unos peces**, y alimentó a miles.",
+          "items": [
+            {
+              "icono": "fa-hand",
+              "texto": "«¿Qué es eso que tienes en tu mano? Y él respondió: Una vara.»",
+              "refs": "Éxodo 4:2"
+            }
+          ],
+          "cita": {
+            "texto": "Aquí está un muchacho, que tiene cinco panes de cebada y dos pececillos; mas ¿qué es esto para tantos?",
+            "ref": "Juan 6:9"
+          }
+        },
+        {
+          "etiqueta": "3. Con tu poco basta",
+          "texto": "El Señor te llama: ven, atiende mi llamado. Y respondes: «pero solo me tengo a mí, soy poca cosa». Él dice: excelente, con eso Dios hace milagros. **No es nuestra suficiencia, sino su gracia y su poder**, que se perfecciona en la debilidad."
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Conclusiones",
+      "titulo": "Lo que aprendimos",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "icono": "fa-hand-holding",
+          "titulo": "Lo poco en sus manos",
+          "texto": "Dios obra a partir de lo poco que ponemos en sus manos."
+        },
+        {
+          "icono": "fa-feather",
+          "titulo": "Debilidad",
+          "texto": "Nuestra insuficiencia no es obstáculo: su poder se perfecciona en la debilidad."
+        },
+        {
+          "icono": "fa-wand-magic-sparkles",
+          "titulo": "Jesucristo basta",
+          "texto": "Con lo que tienes y con Él, alcanza para que Dios haga milagros.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Preguntas para conversar",
+      "intro": "Abran el diálogo; no hace falta usarlas todas.",
+      "pasos": [],
+      "preguntas": [
+        "¿Qué vara o cinco panes tienes hoy que Dios quiere usar?",
+        "¿Qué excusa de insuficiencia necesitas soltar?",
+        "¿Cómo has visto a Dios usar algo pequeño tuyo para bendecir a otros?",
+        "¿A qué llamado de Dios estás respondiendo con un «pero solo tengo…»?"
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Aplicación para la semana",
+      "titulo": "Para practicar esta semana",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "marca": "1",
+          "titulo": "Ofrece lo poco",
+          "texto": "Pon en las manos de Dios eso poco que tienes y ofrécelo para su obra."
+        },
+        {
+          "marca": "2",
+          "titulo": "Responde ya",
+          "texto": "Responde a un llamado concreto sin esperar a tener más."
+        },
+        {
+          "marca": "3",
+          "titulo": "Da gracias",
+          "texto": "Da gracias porque Jesucristo basta para lo que Él te pida.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "eyebrow": "Oración de cierre",
+      "titulo": "Oremos juntos",
+      "texto": "Señor, aquí está lo poco que tengo; úsalo para tu gloria. Gracias porque tu gracia me basta y tu poder se perfecciona en mi debilidad. En el nombre de Jesús, amén.",
+      "buen_perfil": {
+        "texto": "Bástate mi gracia; porque mi poder se perfecciona en la debilidad.",
+        "ref": "2 Corintios 12:9",
+        "etiqueta": "Versículo central",
+        "icono": "fa-book-bible"
+      }
+    }
+  ]
+}
