@@ -1,0 +1,168 @@
+{
+  "libro": "un-mensaje-a-la-conciencia",
+  "libro_titulo": "Un mensaje a la conciencia",
+  "tema": "tema-05",
+  "numero": 5,
+  "titulo": "Bástate mi gracia",
+  "insignia": "Un mensaje a la conciencia • Guía para Pequeñas Familias · Vol. 2 — ICF «La Hermosa»",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "Bástate mi gracia",
+      "resaltar": "gracia",
+      "texto": "**Objetivo:** reconocer el aguijón en la carne que todos llevamos y descansar en la gracia de Dios, cuyo poder se perfecciona en nuestra debilidad.",
+      "nota": "Texto base: [[2 Corintios 12:7-10]] · Versículos en **Bible.com (RVR1960)**"
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Para empezar",
+      "intro": "Rompehielos: una pregunta para conectar la vida diaria con el tema.",
+      "pasos": [
+        "Para abrir: ¿qué pequeña cosa puede desestabilizar a una persona fuerte?",
+        "Pregunta: ¿por qué nos cuesta tanto reconocer nuestras debilidades?"
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "Versículo central",
+      "titulo": "Leamos juntos en voz alta",
+      "citas": [
+        {
+          "texto": "Y me ha dicho: Bástate mi gracia; porque mi poder se perfecciona en la debilidad. Por tanto, de buena gana me gloriaré más bien en mis debilidades, para que repose sobre mí el poder de Cristo.",
+          "ref": "2 Corintios 12:9"
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Para comenzar",
+      "titulo": "¿Qué es la gracia?",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "icono": "fa-gift",
+          "titulo": "Favor inmerecido",
+          "texto": "El sacrificio en la cruz, el camino abierto."
+        },
+        {
+          "icono": "fa-scale-balanced",
+          "titulo": "La misma paga",
+          "texto": "Quien mintió o robó un dulce: la paga del pecado es la misma. Pero Cristo pagó por los que creen en Él, y por los que creerán."
+        },
+        {
+          "icono": "fa-mountain",
+          "oscura": true,
+          "titulo": "Firmes, pero atentos",
+          "texto": "Nos afirma sobre la roca, pero podemos resbalar por un descuido. No solo en la carne: hubo hombres que no identificaron sus debilidades."
+        }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Desarrollo del tema • Parte 1",
+      "titulo": "Fuertes que se tambalearon",
+      "columnas": [
+        {
+          "etiqueta": "1. Reyes que hicieron pecar al pueblo",
+          "texto": "En [[1 Reyes 15]] y [[1 Reyes 16]] varios reyes hicieron lo malo y arrastraron al pueblo a la idolatría, violando el primer mandamiento. De nueve reyes mencionados, **solo Asa hizo lo recto**, quitando los ídolos. Son contados los agradables a Dios: esforcémonos por ser uno de ellos.",
+          "cita": {
+            "texto": "No tendrás dioses ajenos delante de mí.",
+            "ref": "Éxodo 20:3"
+          }
+        },
+        {
+          "etiqueta": "2. Elías huyendo por el desierto",
+          "texto": "El profeta que enfrentó a los profetas de Baal huyó por la amenaza de Jezabel: **bastaron unas palabras para desestabilizarlo**. Pero Dios no estaba en el viento, ni en el terremoto, ni en el fuego, ni en las amenazas: le habló en la cueva, con su gracia.",
+          "cita": {
+            "texto": "…pero Jehová no estaba en el viento… ni en el terremoto… ni en el fuego. Y tras el fuego un silbo apacible y delicado.",
+            "ref": "1 Reyes 19:11-12"
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "Desarrollo del tema • Parte 2",
+      "titulo": "3. El aguijón en la carne",
+      "intro": "Para que Pablo no se enalteciera por sus revelaciones, le fue dado un aguijón en la carne. Tres veces pidió que se lo quitaran, y el Señor respondió: Bástate mi gracia. Elías no era consciente del suyo; **todos tenemos uno**. El aguijón previene la presunción espiritual: cuanto mayor la debilidad reconocida, más evidente la fuerza de Cristo.",
+      "citas": [
+        {
+          "texto": "Por lo cual, por amor a Cristo me gozo en las debilidades… porque cuando soy débil, entonces soy fuerte.",
+          "ref": "2 Corintios 12:10"
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Conclusiones",
+      "titulo": "Lo que aprendimos",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "icono": "fa-crown",
+          "titulo": "Contados los fieles",
+          "texto": "Son contados los que agradan a Dios; velemos para no dejarnos arrastrar por las modas del mundo que tocan nuestra debilidad."
+        },
+        {
+          "icono": "fa-bolt",
+          "titulo": "Todos tenemos un aguijón",
+          "texto": "Aun los más fuertes lo tienen; reconocer la debilidad abre paso al poder de Cristo."
+        },
+        {
+          "icono": "fa-hand-holding-heart",
+          "titulo": "Gracia renovada",
+          "texto": "Cuando una debilidad es superada aparece otra, y Dios vuelve a decir: Bástate mi gracia.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Preguntas para conversar",
+      "intro": "Abran el diálogo; no hace falta usarlas todas.",
+      "pasos": [],
+      "preguntas": [
+        "¿Qué pequeñas amenazas suelen desestabilizar tu fe, como a Elías?",
+        "¿Cuál crees que puede ser un aguijón que Dios permite en tu vida y para qué?",
+        "¿Por qué reconocer la debilidad nos hace en realidad más fuertes?",
+        "¿Qué significa para ti, hoy, que su gracia te basta?"
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Aplicación para la semana",
+      "titulo": "Para practicar esta semana",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "marca": "1",
+          "titulo": "Nombra una debilidad",
+          "texto": "Nombra una debilidad concreta y entrégala a Dios confiando en su gracia."
+        },
+        {
+          "marca": "2",
+          "titulo": "Busca el silbo apacible",
+          "texto": "Cuando te sientas amenazado, busca la voz de Dios antes que reaccionar por miedo."
+        },
+        {
+          "marca": "3",
+          "titulo": "Renuncia a la presunción",
+          "texto": "Da gloria a Cristo por lo que Él hace en tu debilidad.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "eyebrow": "Oración de cierre",
+      "titulo": "Oremos juntos",
+      "texto": "Señor, tu gracia me basta. Te entrego mis debilidades para que tu poder se perfeccione en ellas, y guárdame de la presunción y del temor. En el nombre de Jesús, amén.",
+      "buen_perfil": {
+        "texto": "Y me ha dicho: Bástate mi gracia; porque mi poder se perfecciona en la debilidad. Por tanto, de buena gana me gloriaré más bien en mis debilidades, para que repose sobre mí el poder de Cristo.",
+        "ref": "2 Corintios 12:9",
+        "etiqueta": "Versículo central",
+        "icono": "fa-book-bible"
+      }
+    }
+  ]
+}
