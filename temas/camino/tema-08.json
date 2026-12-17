@@ -1,0 +1,149 @@
+{
+  "libro": "camino",
+  "libro_titulo": "Camino",
+  "tema": "tema-08",
+  "numero": 8,
+  "titulo": "¿Cuál es la solución?",
+  "insignia": "Camino • Grupo de Estudio Personal — Iglesia Cristiana de la Familia",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "¿Cuál es la solución?",
+      "resaltar": "solución",
+      "texto": "El pecado perturbó el propósito de Dios y sus efectos se ven en todas las acciones humanas. Millones abrazaron innumerables alternativas para salir de esta crisis. Pero, al fin, **¿cuál es la solución que presenta Dios?**",
+      "nota": "Todos los versículos abren directamente en **Bible.com (Reina-Valera 1960)** sin cambiar de diapositiva."
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "¿Qué solución me da Dios?",
+      "titulo": "La salvación viene de Dios",
+      "intro": "La verdadera solución viene de Dios [[Sal 3:8; 37:39; Is 45:21]]. Dios vino a la tierra en Jesucristo, en forma de hombre, para librarnos del pecado por el **sacrificio de sí mismo en la cruz**.",
+      "citas": [
+        { "texto": "…pero ahora, en la consumación de los siglos, se presentó una vez para siempre por el sacrificio de sí mismo para quitar de en medio el pecado… así también Cristo fue ofrecido una sola vez para llevar los pecados de muchos; y aparecerá por segunda vez, sin relación con el pecado, para salvar a los que le esperan.", "ref": "He 9:26, 28" }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Dios hecho hombre",
+      "titulo": "¿Quién es Jesucristo?",
+      "columnas": [
+        {
+          "etiqueta": "El Verbo hecho carne",
+          "texto": "Jesús es Dios hecho hombre: estaba con Dios y era Dios. Para salvarnos dejó Su gloria y tomó forma de siervo, en humildad y obediencia hasta la cruz [[Fil 2:5-11]].",
+          "cita": { "texto": "En el principio era el Verbo, y el Verbo era con Dios, y el Verbo era Dios… Y aquel Verbo fue hecho carne, y habitó entre nosotros… lleno de gracia y de verdad.", "ref": "Jn 1:1-2, 14" }
+        },
+        {
+          "etiqueta": "El único Salvador",
+          "items": [
+            { "icono": "fa-key", "texto": "La salvación solo es posible a través de Jesucristo.", "refs": "Jn 14:6; Hch 4:12" },
+            { "icono": "fa-handshake-angle", "texto": "Es el único Mediador entre Dios y los hombres.", "refs": "1 Ti 2:5" },
+            { "icono": "fa-crown", "texto": "Es el autor de nuestra eterna salvación.", "refs": "He 5:9" },
+            { "icono": "fa-earth-americas", "texto": "Vino hace más de 2000 años, y el cambio que operó en el mundo se siente hasta hoy." }
+          ],
+          "cita": { "texto": "Palabra fiel y digna de ser recibida por todos: que Cristo Jesús vino al mundo para salvar a los pecadores, de los cuales yo soy el primero.", "ref": "1 Ti 1:15" }
+        }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Griego: “euangelion” = Evangelio, buenas noticias",
+      "titulo": "¿De qué manera Jesús me salva?",
+      "columnas": [
+        {
+          "etiqueta": "a) Jesús murió en mi lugar",
+          "texto": "La paga del pecado es la muerte [[Ro 6:23]]. Jesús nunca pecó [[He 4:15; Fil 2:8]]: ¡fue una inmensa injusticia matar al que no era digno de muerte! Murió para **pagar nuestra deuda** y justificarnos delante de Dios [[Ro 5:1]].",
+          "cita": { "texto": "Mas Dios muestra su amor para con nosotros, en que siendo aún pecadores, Cristo murió por nosotros.", "ref": "Ro 5:8" }
+        },
+        {
+          "etiqueta": "b) Jesús resucitó de entre los muertos",
+          "texto": "Venció al diablo y a su imperio, la muerte [[He 2:14]]. La muerte no tuvo dominio sobre Él: «era imposible que fuese retenido por ella» [[Hch 2:24; Ro 6:9]].",
+          "cita": { "texto": "…que Cristo murió por nuestros pecados, conforme a las Escrituras; y que fue sepultado, y que resucitó al tercer día, conforme a las Escrituras.", "ref": "1 Co 15:3-4" }
+        }
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "Victoria sobre la muerte",
+      "titulo": "Él tiene las llaves",
+      "citas": [
+        { "texto": "Así que, por cuanto los hijos participaron de carne y sangre, él también participó de lo mismo, para destruir por medio de la muerte al que tenía el imperio de la muerte, esto es, al diablo.", "ref": "He 2:14" },
+        { "texto": "No temas; yo soy el primero y el último; y el que vivo, y estuve muerto; mas he aquí que vivo por los siglos de los siglos, amén. Y tengo las llaves de la muerte y del Hades.", "ref": "Ap 1:17-18" }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "¿De qué manera Jesús me salva? (cont.)",
+      "titulo": "Lo que Jesús conquistó para nosotros",
+      "columnas": 2,
+      "tarjetas": [
+        { "marca": "c", "titulo": "Pagó por todos", "texto": "Jesús quedó con un enorme “crédito” para pagar los pecados de todo el mundo. Quien oye Su palabra y cree, pasa de muerte a vida.", "refs": "1 Jn 2:2; Jn 5:24" },
+        { "marca": "d", "titulo": "Derecho a la resurrección", "texto": "Todo el que se une a Jesús es salvo de la muerte eterna y resucitará, tal como Él resucitó.", "refs": "Ro 6:4-8" },
+        { "marca": "e", "titulo": "Entramos al Reino", "texto": "En Jesús volvemos a estar bajo el gobierno de Dios.", "refs": "Mr 1:15; Lc 17:21" },
+        { "marca": "f", "oscura": true, "titulo": "Llamados a anunciarlo", "texto": "Así como Él predicó el Evangelio del Reino, nosotros fuimos llamados a anunciar esta buena noticia a quienes no la conocen.", "refs": "Lc 4:43; Mt 10:7; Mt 24:14; Lc 9:60" }
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "Hebreo: Yehoshua = “Jehová es salvación”",
+      "titulo": "Jesús es el único camino y el único Salvador",
+      "citas": [
+        { "texto": "Jesús le dijo: Yo soy el camino, y la verdad, y la vida; nadie viene al Padre, sino por mí.", "ref": "Jn 14:6" },
+        { "texto": "Y en ningún otro hay salvación; porque no hay otro nombre bajo el cielo, dado a los hombres, en que podamos ser salvos.", "ref": "Hch 4:12" }
+      ]
+    },
+    {
+      "tipo": "abismo",
+      "eyebrow": "La solución humana y la solución de Dios",
+      "titulo": "Jesús cruza el abismo",
+      "intro": "La religión es el esfuerzo humano para religarse a Dios. **Jesús es la solución de Dios** para restaurar al hombre y religarlo a Él.",
+      "izquierda": "Hombre pecador",
+      "derecha": "Dios santo",
+      "puente": "Jesús",
+      "cita": { "texto": "Porque hay un solo Dios, y un solo mediador entre Dios y los hombres, Jesucristo hombre.", "ref": "1 Ti 2:5" }
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Salvación",
+      "titulo": "¿Qué significa ser salvo?",
+      "columnas": 2,
+      "tarjetas": [
+        { "marca": "a", "titulo": "Nacer de nuevo", "texto": "Es necesario nacer de nuevo para ser hijo de Dios; antes solo somos sus criaturas. Dios vuelve a ser nuestro Padre.", "refs": "Jn 3:3; Jn 1:12-13" },
+        { "marca": "b", "titulo": "Pecados perdonados", "texto": "Se quita la barrera que nos separa de Dios. «Y nunca más me acordaré de sus pecados y transgresiones.»", "refs": "Is 43:25; He 10:17; Mt 1:21" },
+        { "marca": "c", "titulo": "Vida nueva", "texto": "Somos parte de una nueva familia. «Si alguno está en Cristo, nueva criatura es; las cosas viejas pasaron.»", "refs": "2 Co 5:17; Jn 10:10" },
+        { "marca": "d", "oscura": true, "titulo": "Paz", "texto": "Paz con Dios. «La paz os dejo, mi paz os doy… No se turbe vuestro corazón, ni tenga miedo.»", "refs": "Is 57:21; Jn 16:33; Jn 14:27" }
+      ],
+      "cita": { "texto": "Mas a todos los que le recibieron, a los que creen en su nombre, les dio potestad de ser hechos hijos de Dios.", "ref": "Jn 1:12" }
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Confianza y unión total: el equilibrista",
+      "intro": "Ilustración para contar al grupo.",
+      "pasos": [
+        "En 1859, el equilibrista Charles Blondin cruzó las cataratas del Niágara sobre una cuerda, ante una multitud que lo aplaudió.",
+        "Luego propuso cruzar con un hombre a cuestas. Todos se negaron, menos su agente, Harry Colcord: «¿Confía en mí?» — «Confiaré».",
+        "A mitad del camino la cuerda empezó a balancearse. Blondin le dijo: «Ya no es Colcord, ahora es Blondin. Sea parte de mí. Si yo me balanceo, balancéese conmigo. No intente equilibrarse solo, o moriremos los dos». Y llegaron al otro lado."
+      ],
+      "preguntas": [
+        "La cuerda de la salvación está tendida: Jesús es el único capaz de cruzarla.",
+        "¿Está dispuesto a confiar en Jesús y unirse a Él en la travesía entre el tiempo y la eternidad?"
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "Finalmente, ¿quién puede salvarme?",
+      "titulo": "3ª Ley espiritual",
+      "intro": "Jesús murió en nuestro lugar y nos purifica con Su sangre [[Ro 5:8; 1 Jn 1:7]]; resucitó para darnos vida eterna [[1 Co 15:3-4]]. Es el único camino al Padre [[Jn 14:6]] y anula el abismo que nos separa de Él.",
+      "citas": [
+        { "texto": "Mas Dios muestra su amor para con nosotros, en que siendo aún pecadores, Cristo murió por nosotros.", "ref": "Ro 5:8" }
+      ],
+      "destacado": { "titulo": "Jesucristo es la única provisión de Dios para el hombre pecador", "texto": "Por medio de Él usted puede conocer y experimentar el amor y el plan de Dios para su vida. Esta es la actitud que Dios tiene para con usted." }
+    },
+    {
+      "tipo": "cierre",
+      "eyebrow": "Para el próximo tema",
+      "titulo": "¿Cuál paso debo dar ahora?",
+      "texto": "¿Cuál es mi parte en esto? ¿Cómo hacer para ser salvo? ¿Qué hago para recibir este don, este regalo de Dios?",
+      "buen_perfil": { "texto": "Porque por gracia sois salvos por medio de la fe; y esto no de vosotros, pues es don de Dios; no por obras, para que nadie se gloríe.", "ref": "Ef 2:8-9" }
+    }
+  ]
+}
