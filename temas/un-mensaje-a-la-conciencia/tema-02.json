@@ -1,0 +1,146 @@
+{
+  "libro": "un-mensaje-a-la-conciencia",
+  "libro_titulo": "Un mensaje a la conciencia",
+  "tema": "tema-02",
+  "numero": 2,
+  "titulo": "La parábola del sembrador",
+  "insignia": "Un mensaje a la conciencia • Guía para Pequeñas Familias · Vol. 2 — ICF «La Hermosa»",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "La parábola del sembrador",
+      "resaltar": "sembrador",
+      "texto": "**Objetivo:** examinar en qué tipo de tierra está cayendo la Palabra en nuestra vida, y aprender a desarrollar raíz para dar fruto permaneciendo firmes.",
+      "nota": "Texto base: [[Lucas 8:4-15]] · Versículos en **Bible.com (RVR1960)**"
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Para empezar",
+      "intro": "Rompehielos: una pregunta para conectar la vida diaria con el tema.",
+      "pasos": [
+        "Pregunta: ¿qué cosas ahogan hoy con más facilidad la vida espiritual de una persona?",
+        "Para abrir: ¿qué hace que una misma semilla, la Palabra, dé fruto en uno y no en otro?"
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "Versículo central",
+      "titulo": "Leamos juntos en voz alta",
+      "citas": [
+        {
+          "texto": "Un sembrador salió a sembrar su semilla… una parte cayó junto al camino… otra entre las piedras… otra entre espinos… pero otra cayó en buena tierra y dio fruto a ciento por uno.",
+          "ref": "Lucas 8:4-8"
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Desarrollo del tema",
+      "titulo": "Cuatro tierras, un mismo sembrador",
+      "intro": "La semilla es la Palabra de Dios, y el terreno es la condición del corazón con que se recibe [[Lucas 8:11-15]].",
+      "columnas": 2,
+      "tarjetas": [
+        {
+          "marca": "1",
+          "titulo": "El camino: el diablo se la quita",
+          "texto": "Al que oye y no entiende, el diablo le quita la Palabra. Muchas veces lo hace por medio de los más cercanos —amigos, vecinos, familia— e incluso de nuestros propios pensamientos. Jesús respondió a esa voz que desanima: «¡Quítate de delante de mí, Satanás!».",
+          "refs": "Mateo 16:23"
+        },
+        {
+          "marca": "2",
+          "titulo": "Las piedras: desarrollar raíz",
+          "texto": "Reciben con gusto pero sin raíz, y en la prueba tropiezan. La raíz se cría congregándonos, leyendo la Palabra, orando sin cesar, alabando, escuchando al Espíritu y obedeciendo; y conociendo la Palabra para que no nos engañen.",
+          "refs": "Marcos 4:17; Hebreos 10:25; Efesios 6:17; 1 Tesalonicenses 5:17; Mateo 28:19"
+        },
+        {
+          "marca": "3",
+          "titulo": "Los espinos: no quitarse el casco",
+          "texto": "Preocupaciones, riquezas y placeres ahogan la Palabra: deudas, comodidades, redes, entretenimiento. David tropezó en la comodidad, pero no se quedó en el suelo. Todo es lícito, pero no todo edifica: los dardos vienen de muchas formas.",
+          "refs": "Efesios 6:16"
+        },
+        {
+          "marca": "4",
+          "oscura": true,
+          "titulo": "La buena tierra",
+          "texto": "Los que con corazón bueno y dispuesto escuchan, hacen caso del mensaje y, **permaneciendo firmes**, dan buena cosecha."
+        }
+      ],
+      "cita": {
+        "texto": "…tomad el escudo de la fe, con que podáis apagar todos los dardos de fuego del maligno.",
+        "ref": "Efesios 6:16"
+      }
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Conclusiones",
+      "titulo": "Lo que aprendimos",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "icono": "fa-seedling",
+          "titulo": "El corazón decide",
+          "texto": "La misma Palabra da o no fruto según la condición del corazón que la recibe."
+        },
+        {
+          "icono": "fa-tree",
+          "titulo": "Raíz",
+          "texto": "La raíz se desarrolla congregándose, leyendo, orando y obedeciendo; sin raíz, la prueba nos derriba."
+        },
+        {
+          "icono": "fa-wheat-awn",
+          "titulo": "Cosecha",
+          "texto": "Las preocupaciones y comodidades ahogan la Palabra; permanecer firmes produce la cosecha.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Preguntas para conversar",
+      "intro": "Abran el diálogo; no hace falta usarlas todas.",
+      "pasos": [],
+      "preguntas": [
+        "¿En qué tipo de tierra dirías que está cayendo la Palabra en tu vida ahora?",
+        "¿Por medio de quién o de qué intenta el enemigo quitarte la Palabra?",
+        "¿Qué hábito concreto te ayuda más a desarrollar raíz?",
+        "¿Qué espinos están ahogando tu fruto y cómo enfrentarlos?"
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Aplicación para la semana",
+      "titulo": "Para practicar esta semana",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "marca": "1",
+          "titulo": "Fortalece tu raíz",
+          "texto": "Elige una práctica para fortalecer tu raíz esta semana: congregarte, leer u orar."
+        },
+        {
+          "marca": "2",
+          "titulo": "Limita un espino",
+          "texto": "Identifica un espino (preocupación, comodidad) y ponle un límite."
+        },
+        {
+          "marca": "3",
+          "titulo": "Responde con la Palabra",
+          "texto": "Cuando venga la voz que desanima, respóndele con la Palabra, como Jesús.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "eyebrow": "Oración de cierre",
+      "titulo": "Oremos juntos",
+      "texto": "Señor, prepara mi corazón como buena tierra. Dame raíz para resistir la prueba y líbrame de los espinos que ahogan tu Palabra, para dar fruto que permanezca. En el nombre de Jesús, amén.",
+      "buen_perfil": {
+        "texto": "Un sembrador salió a sembrar su semilla… una parte cayó junto al camino… otra entre las piedras… otra entre espinos… pero otra cayó en buena tierra y dio fruto a ciento por uno.",
+        "ref": "Lucas 8:4-8",
+        "etiqueta": "Versículo central",
+        "icono": "fa-book-bible"
+      }
+    }
+  ]
+}
