@@ -1,0 +1,151 @@
+{
+  "libro": "un-mensaje-a-la-conciencia",
+  "libro_titulo": "Un mensaje a la conciencia",
+  "tema": "tema-10",
+  "numero": 10,
+  "titulo": "Recuperando la visión",
+  "insignia": "Un mensaje a la conciencia • Guía para Pequeñas Familias · Vol. 2 — ICF «La Hermosa»",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "Recuperando la visión",
+      "resaltar": "visión",
+      "texto": "**Objetivo:** recuperar la visión cuando la comodidad o las pruebas nos enfrían, ejercitando el espíritu como se ejercita el cuerpo y confiando en que de cualquier caída Cristo nos puede levantar.",
+      "nota": "Texto base: [[1 Corintios 10:12-13; 2 Samuel 11]] · Versículos en **Bible.com (RVR1960)**"
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Para empezar",
+      "intro": "Rompehielos: una pregunta para conectar la vida diaria con el tema.",
+      "pasos": [
+        "Pregunta: ¿qué cosa valiosa solo apreciaste cuando la perdiste?",
+        "Para abrir: ¿qué te enfría espiritualmente con más facilidad?"
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "Versículo central",
+      "titulo": "Leamos juntos en voz alta",
+      "citas": [
+        {
+          "texto": "Así que, el que piensa estar firme, mire que no caiga. No os ha sobrevenido ninguna tentación que no sea humana; pero fiel es Dios… que dará también juntamente con la tentación la salida.",
+          "ref": "1 Corintios 10:12-13"
+        }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Desarrollo del tema • Parte 1",
+      "titulo": "Cuando perdemos de vista lo que Dios hace",
+      "columnas": [
+        {
+          "etiqueta": "1. El árbol que no estaba ocioso",
+          "texto": "Un árbol que durante años dio sombra y fruto fue cortado de repente por unos albañiles, dejándolo en tronco. **Recién entonces se notó cuánto aportaba.** Algo así pasa cuando perdemos de vista lo que Dios ha estado haciendo en nosotros y por medio de nosotros."
+        },
+        {
+          "etiqueta": "2. Como a Job",
+          "texto": "A Job, temeroso de Dios, se le quitó casi todo de repente, al punto de desear morir. Una prueba así nos lleva a buscar en Dios explicación, fuerzas y salida; **con el tiempo aprendemos a responder en oración, con fe**, hasta salir.",
+          "cita": {
+            "texto": "…Jehová dio, y Jehová quitó; sea el nombre de Jehová bendito.",
+            "ref": "Job 1:21"
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Desarrollo del tema • Parte 2",
+      "titulo": "Velar en el descanso",
+      "columnas": [
+        {
+          "etiqueta": "3. Como al rey David",
+          "texto": "David no tropezó en la persecución sino en el descanso: en tiempo de guerra se quedó en casa y, por mirón, cayó en lo que Dios aborrece. **El enfriamiento suele llegar desde la comodidad de nuestras azoteas.**",
+          "cita": {
+            "texto": "…en el tiempo que salen los reyes a la guerra… David se quedó en Jerusalén… y vio desde el terrado a una mujer que se estaba bañando…",
+            "ref": "2 Samuel 11:1-2"
+          }
+        },
+        {
+          "etiqueta": "4. Como hoy: ejercitar el espíritu",
+          "texto": "Como en la pandemia o en los paros, la comodidad nos tienta a dejar de congregar. Los músculos se debilitan por falta de uso, y el espíritu también: se desarrolla **escuchando la Palabra, meditando y congregándonos**. No importa hasta dónde hayas caído: de allí Cristo te puede sacar.",
+          "cita": {
+            "texto": "…el ejercicio corporal para poco es provechoso, pero la piedad para todo aprovecha, pues tiene promesa de esta vida presente, y de la venidera.",
+            "ref": "1 Timoteo 4:8"
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Conclusiones",
+      "titulo": "Lo que aprendimos",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "icono": "fa-tree",
+          "titulo": "Cuidar la visión",
+          "texto": "A veces solo valoramos la visión cuando la perdemos; cuidémosla antes."
+        },
+        {
+          "icono": "fa-couch",
+          "titulo": "Velar en el descanso",
+          "texto": "El enfriamiento llega más por la comodidad que por la prueba."
+        },
+        {
+          "icono": "fa-dumbbell",
+          "titulo": "Ejercitar el espíritu",
+          "texto": "El espíritu se fortalece con ejercicio espiritual; y de cualquier caída Cristo nos puede levantar.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Preguntas para conversar",
+      "intro": "Abran el diálogo; no hace falta usarlas todas.",
+      "pasos": [],
+      "preguntas": [
+        "¿En qué área sientes que has perdido la visión o te has enfriado?",
+        "¿Reaccionas ante la prueba más como Job o sigues firme como David en su persecución?",
+        "¿Qué comodidad te está alejando de congregarte y servir?",
+        "¿Qué ejercicio espiritual necesitas retomar?"
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Aplicación para la semana",
+      "titulo": "Para practicar esta semana",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "marca": "1",
+          "titulo": "Retoma una disciplina",
+          "texto": "Retoma una disciplina espiritual que abandonaste: congregarte, leer u orar."
+        },
+        {
+          "marca": "2",
+          "titulo": "Baja de la azotea",
+          "texto": "Identifica tu azotea de comodidad y vuelve a salir a la batalla."
+        },
+        {
+          "marca": "3",
+          "titulo": "Da el primer paso",
+          "texto": "Si has caído, créele a Dios que puede sacarte y da el primer paso de regreso.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "eyebrow": "Oración de cierre",
+      "titulo": "Oremos juntos",
+      "texto": "Señor, recupera en mí la visión. Guárdame en el tiempo de comodidad, fortalece mi espíritu con tu Palabra y levántame de toda caída, porque tú eres fiel. En el nombre de Jesús, amén.",
+      "buen_perfil": {
+        "texto": "Así que, el que piensa estar firme, mire que no caiga. No os ha sobrevenido ninguna tentación que no sea humana; pero fiel es Dios… que dará también juntamente con la tentación la salida.",
+        "ref": "1 Corintios 10:12-13",
+        "etiqueta": "Versículo central",
+        "icono": "fa-book-bible"
+      }
+    }
+  ]
+}
