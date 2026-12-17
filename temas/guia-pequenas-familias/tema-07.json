@@ -1,0 +1,163 @@
+{
+  "libro": "guia-pequenas-familias",
+  "libro_titulo": "Guía para Pequeñas Familias",
+  "tema": "tema-07",
+  "numero": 7,
+  "titulo": "La Oración Transformadora",
+  "insignia": "Guía para Pequeñas Familias • Rudimentos de la doctrina de Cristo — ICF «La Hermosa»",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "La Oración Transformadora",
+      "resaltar": "Oración",
+      "texto": "**Objetivo:** descubrir la oración que transforma: el encuentro íntimo y secreto con Dios, donde Él nos escudriña, nos limpia y nos da autoridad para servir a otros.",
+      "nota": "Texto base: [[Salmos 139; Salmos 51; 2 Corintios 3]] · Versículos en **Bible.com (RVR1960)**"
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Para empezar",
+      "intro": "Rompehielos: una pregunta para conectar la vida diaria con el tema.",
+      "pasos": [
+        "Pregunta: ¿solemos excusarnos diciendo «así es mi carácter»? ¿Qué revela eso?",
+        "Para abrir: ¿qué lugar y momento usas para estar a solas con Dios?"
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "Versículo central",
+      "titulo": "Leamos juntos en voz alta",
+      "citas": [
+        {
+          "texto": "Oh Jehová, tú me has examinado y conocido… ¿A dónde me iré de tu Espíritu? ¿Y a dónde huiré de tu presencia?",
+          "ref": "Salmos 139:1-10"
+        }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Desarrollo del tema • Parte 1",
+      "titulo": "Dominados por el Espíritu",
+      "columnas": [
+        {
+          "etiqueta": "Temperamento o Espíritu",
+          "texto": "El temperamento humano (colérico, flemático, sanguíneo, melancólico) a menudo compite con la obra del Espíritu. Excusarnos con «es mi temperamento» es negar que necesitamos al Espíritu y elegir ser carnales. **La vida cristiana implica ser dominados por el Espíritu de Dios.**"
+        },
+        {
+          "etiqueta": "1. La oración que contempla a Dios",
+          "texto": "Quien permite que su corazón, pensamiento y palabra sean escudriñados es el que conocerá el Espíritu de Dios. **Esa es la oración que transforma:** la oración contempladora, que le permite a Dios escudriñar nuestro ser más profundo."
+        }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Desarrollo del tema • Parte 2",
+      "titulo": "En lo secreto, para servir en público",
+      "columnas": [
+        {
+          "etiqueta": "2. El poder de la intimidad y lo secreto",
+          "texto": "Dios nos llama a entrar y cerrar la puerta: allí arregla cuentas, muestra lo que nadie más debe saber y transforma nuestra vida. Cuando siempre oramos acompañados, cuesta desnudar el corazón. **Dios saca a luz los pecados no para condenar, sino para librarnos.**",
+          "cita": {
+            "texto": "He aquí, tú amas la verdad en lo íntimo… Purifícame con hisopo, y seré limpio; lávame, y seré más blanco que la nieve.",
+            "ref": "Salmos 51:6-7"
+          }
+        },
+        {
+          "etiqueta": "3. La transformación genera autoridad",
+          "texto": "Quien entra en la intimidad para ser corregido adquiere autoridad para ayudar a otros. **La clave del éxito en la vida pública está en la vida privada:** a mejor vida privada, mejor expresión pública.",
+          "cita": {
+            "texto": "…sois carta de Cristo… escrita no con tinta, sino con el Espíritu del Dios vivo…",
+            "ref": "2 Corintios 3:2-3"
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "Desarrollo del tema • Parte 3",
+      "titulo": "4. El nuevo pacto: libertad para entrar",
+      "intro": "En el antiguo pacto había velo, restricción y letra que mata. En el nuevo, **el velo es quitado por Cristo**: tenemos un Sumo Sacerdote que se compadece de nuestras debilidades. La transformación ocurre cuando miramos la presencia de Dios, no a nosotros mismos.",
+      "citas": [
+        {
+          "texto": "Por tanto, nosotros todos, mirando a cara descubierta como en un espejo la gloria del Señor, somos transformados de gloria en gloria en la misma imagen, como por el Espíritu del Señor.",
+          "ref": "2 Corintios 3:18"
+        },
+        {
+          "texto": "Acerquémonos, pues, confiadamente al trono de la gracia, para alcanzar misericordia y hallar gracia para el oportuno socorro.",
+          "ref": "Hebreos 4:16"
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Conclusiones",
+      "titulo": "Lo que aprendimos",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "icono": "fa-door-closed",
+          "titulo": "Íntima y secreta",
+          "texto": "La oración que transforma es el encuentro donde Dios nos escudriña y nos limpia."
+        },
+        {
+          "icono": "fa-key",
+          "titulo": "Vida privada",
+          "texto": "La clave de la vida pública está en la privada: más intimidad, mayor autoridad."
+        },
+        {
+          "icono": "fa-up-right-from-square",
+          "titulo": "Libertad",
+          "texto": "En el nuevo pacto entramos con libertad al trono de la gracia y somos transformados de gloria en gloria.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Preguntas para conversar",
+      "intro": "Abran el diálogo; no hace falta usarlas todas.",
+      "pasos": [],
+      "preguntas": [
+        "¿Por qué es tan importante un tiempo a solas con Dios, a puerta cerrada?",
+        "¿Qué significa que Dios saca a luz nuestros pecados para librarnos, no para condenarnos?",
+        "¿Cómo se relaciona tu vida privada con tu expresión pública?",
+        "¿Qué te impide hoy pasar más tiempo en intimidad con Dios?"
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Aplicación para la semana",
+      "titulo": "Para practicar esta semana",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "marca": "1",
+          "titulo": "Lugar y tiempo fijo",
+          "texto": "Aparta un tiempo y un lugar fijo esta semana para orar a solas, con la puerta cerrada."
+        },
+        {
+          "marca": "2",
+          "titulo": "Déjate escudriñar",
+          "texto": "Permite que Dios escudriñe un área específica de tu vida y confiésala ante Él."
+        },
+        {
+          "marca": "3",
+          "titulo": "Ora por otro",
+          "texto": "Ora por otra persona pidiendo que Dios también la transforme.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "eyebrow": "Oración de cierre",
+      "titulo": "Oremos juntos",
+      "texto": "Señor, examíname y conóceme. Quita todo velo, transfórmame en lo secreto y dame de tu gracia para servir a otros desde una vida cambiada por ti. En el nombre de Jesús, amén.",
+      "buen_perfil": {
+        "texto": "Oh Jehová, tú me has examinado y conocido… ¿A dónde me iré de tu Espíritu? ¿Y a dónde huiré de tu presencia?",
+        "ref": "Salmos 139:1-10",
+        "etiqueta": "Versículo central",
+        "icono": "fa-book-bible"
+      }
+    }
+  ]
+}
