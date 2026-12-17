@@ -1,0 +1,200 @@
+{
+  "libro": "guia-pequenas-familias",
+  "libro_titulo": "Guía para Pequeñas Familias",
+  "tema": "tema-04",
+  "numero": 4,
+  "titulo": "Mi Posición en Cristo",
+  "insignia": "Guía para Pequeñas Familias • Rudimentos de la doctrina de Cristo — ICF «La Hermosa»",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "Mi Posición en Cristo",
+      "resaltar": "Posición",
+      "texto": "**Objetivo:** afirmar la nueva identidad y la autoridad que tenemos en Cristo, para vivir conforme a nuestra vocación y anunciar las virtudes de Aquel que nos llamó.",
+      "nota": "Texto base: [[Efesios 2:1-10]] · Versículos en **Bible.com (RVR1960)**"
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Para empezar",
+      "intro": "Rompehielos: una pregunta para conectar la vida diaria con el tema.",
+      "pasos": [
+        "Pregunta: ¿cómo cambia la forma de actuar de alguien cuando descubre quién es realmente (una herencia, un nombre, una posición)?",
+        "Para abrir: ¿qué palabras usarías para describir quién eres en Cristo?",
+        "Sugerencia para el líder: comparte la lista «Quiénes somos en Cristo» impresa en una tarjeta o como captura de pantalla."
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "Versículo central",
+      "titulo": "Leamos juntos en voz alta",
+      "citas": [
+        {
+          "texto": "…aun estando nosotros muertos en pecados, nos dio vida juntamente con Cristo… y juntamente con él nos resucitó, y asimismo nos hizo sentar en los lugares celestiales con Cristo Jesús.",
+          "ref": "Efesios 2:1-10"
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Desarrollo del tema • Parte 1",
+      "titulo": "1. La transformación por gracia",
+      "intro": "Antes estábamos muertos en delitos y pecados, siguiendo la corriente de este mundo. Pero Dios, rico en misericordia, hizo **tres cosas juntamente con Cristo**:",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "marca": "1",
+          "titulo": "Nos dio vida",
+          "texto": "Por su gran amor, nos dio vida juntamente con Cristo."
+        },
+        {
+          "marca": "2",
+          "titulo": "Nos resucitó",
+          "texto": "Juntamente con Él nos resucitó."
+        },
+        {
+          "marca": "3",
+          "oscura": true,
+          "titulo": "Nos hizo sentar",
+          "texto": "En los lugares celestiales, como coherederos: la posición de máxima autoridad, honor y cercanía a Dios. Todo por gracia, no por obras."
+        }
+      ],
+      "cita": {
+        "texto": "Pero ahora en Cristo Jesús, vosotros que en otro tiempo estabais lejos, habéis sido hechos cercanos por la sangre de Cristo.",
+        "ref": "Efesios 2:13"
+      }
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Desarrollo del tema • Parte 2",
+      "titulo": "2. Quiénes somos en Cristo",
+      "intro": "Somos su cuerpo. Si estamos sentados juntamente con Él, debemos aprender a ejercer ese derecho y mantenernos en la posición donde Dios nos ha puesto.",
+      "columnas": 2,
+      "tarjetas": [
+        {
+          "icono": "fa-id-card",
+          "titulo": "Identidad",
+          "items": [
+            "Nueva criatura — [[2 Corintios 5:17]]",
+            "Justicia de Dios en Cristo Jesús — [[2 Corintios 5:21]]",
+            "Templo del Espíritu Santo; mi cuerpo es del Señor — [[1 Corintios 6:19-20]]",
+            "Hijos por adopción que claman: ¡Abba, Padre! — [[Romanos 8:15]]",
+            "Linaje escogido, real sacerdocio, nación santa, pueblo adquirido por Dios — [[1 Pedro 2:9]]"
+          ]
+        },
+        {
+          "icono": "fa-hands-holding-circle",
+          "oscura": true,
+          "titulo": "Propósito",
+          "items": [
+            "Sal de la tierra — [[Mateo 5:13]]",
+            "Luz del mundo — [[Mateo 5:14]]",
+            "Hechura suya, creados para buenas obras — [[Efesios 2:10]]",
+            "Piedras vivas que nos edificamos unos a otros — [[1 Pedro 2:4-5]]",
+            "Ministros competentes de un nuevo pacto — [[2 Corintios 3:6]]"
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Desarrollo del tema • Parte 3",
+      "titulo": "3. Honrar nuestra vocación",
+      "columnas": [
+        {
+          "etiqueta": "Andar como es digno",
+          "texto": "Pablo exhorta a andar «como es digno de vuestra vocación» [[Efesios 4:1]]. Nuestra conducta debe ajustarse a la dignidad de la posición recibida.",
+          "items": [
+            {
+              "icono": "fa-shoe-prints",
+              "texto": "Propósito doble: **andar en buenas obras**."
+            },
+            {
+              "icono": "fa-bullhorn",
+              "texto": "Y **anunciar las virtudes** de Aquel que nos llamó de las tinieblas a su luz admirable. No es para presumir, sino para anunciar."
+            }
+          ]
+        },
+        {
+          "etiqueta": "Sin temor, como hijos",
+          "texto": "Nuestra identidad y autoridad descansan en Cristo, no en nuestros méritos.",
+          "cita": {
+            "texto": "Pues no habéis recibido el espíritu de esclavitud para estar otra vez en temor, sino que habéis recibido el espíritu de adopción, por el cual clamamos: ¡Abba, Padre!",
+            "ref": "Romanos 8:15"
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Conclusiones",
+      "titulo": "Lo que aprendimos",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "icono": "fa-crown",
+          "titulo": "Sentados con Cristo",
+          "texto": "Por pura gracia fuimos hechos vivos, resucitados y sentados con Cristo en lugares celestiales."
+        },
+        {
+          "icono": "fa-id-card",
+          "titulo": "Identidad en Cristo",
+          "texto": "Nuestra identidad y autoridad descansan en Cristo, no en nuestros méritos."
+        },
+        {
+          "icono": "fa-bullhorn",
+          "titulo": "Con propósito",
+          "texto": "La posición recibida es para andar en buenas obras y anunciar sus virtudes.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Preguntas para conversar",
+      "intro": "Abran el diálogo; no hace falta usarlas todas.",
+      "pasos": [],
+      "preguntas": [
+        "De la lista «Quiénes somos en Cristo», ¿cuál te cuesta más creer y por qué?",
+        "¿Qué significa, en la práctica, estar «sentado en lugares celestiales con Cristo»?",
+        "¿Cómo cambiaría tu semana si vivieras plenamente convencido de tu posición en Cristo?",
+        "¿De qué forma podemos «anunciar» nuestra vocación sin caer en presunción?"
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Aplicación para la semana",
+      "titulo": "Para practicar esta semana",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "marca": "1",
+          "titulo": "Declara tu identidad",
+          "texto": "Escoge una verdad de tu identidad en Cristo y repítela cada día como declaración."
+        },
+        {
+          "marca": "2",
+          "titulo": "Ejerce tu posición",
+          "texto": "Frente a una situación de temor u opresión, recuerda de quién eres."
+        },
+        {
+          "marca": "3",
+          "titulo": "Honra tu vocación",
+          "texto": "Sirve esta semana en un área concreta de la iglesia o del grupo.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "eyebrow": "Oración de cierre",
+      "titulo": "Oremos juntos",
+      "texto": "Padre, gracias por la posición que me diste en Cristo. Ayúdame a vivir digno de mi vocación, libre de temor, ejerciendo la autoridad que me diste y anunciando tus virtudes. En el nombre de Jesús, amén.",
+      "buen_perfil": {
+        "texto": "…aun estando nosotros muertos en pecados, nos dio vida juntamente con Cristo… y juntamente con él nos resucitó, y asimismo nos hizo sentar en los lugares celestiales con Cristo Jesús.",
+        "ref": "Efesios 2:1-10",
+        "etiqueta": "Versículo central",
+        "icono": "fa-book-bible"
+      }
+    }
+  ]
+}
