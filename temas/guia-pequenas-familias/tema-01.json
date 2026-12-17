@@ -1,0 +1,164 @@
+{
+  "libro": "guia-pequenas-familias",
+  "libro_titulo": "Guía para Pequeñas Familias",
+  "tema": "tema-01",
+  "numero": 1,
+  "titulo": "Nueva Criatura",
+  "insignia": "Guía para Pequeñas Familias • Rudimentos de la doctrina de Cristo — ICF «La Hermosa»",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "Nueva Criatura",
+      "resaltar": "Nueva Criatura",
+      "texto": "**Objetivo:** que cada persona comprenda que, al arrepentirse y creer en Jesús, Dios obró en ella un nuevo nacimiento, y que aprenda a vivir conforme a su nueva naturaleza.",
+      "nota": "Texto base: [[Juan 3:1-6]] · Versículos en **Bible.com (RVR1960)**"
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Para empezar",
+      "intro": "Rompehielos: una pregunta para conectar la vida diaria con el tema.",
+      "pasos": [
+        "Pregunta: ¿qué cosas de tu vida cambiaron desde que conociste a Cristo? Que cada uno comparta una en una frase.",
+        "Idea: pensemos en cómo algo viejo (una herramienta, un mueble) puede ser restaurado y quedar como nuevo. Así nos hace Dios."
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "Versículo central",
+      "titulo": "Leamos juntos en voz alta",
+      "citas": [
+        {
+          "texto": "…el que no naciere de nuevo, no puede ver el reino de Dios… Lo que es nacido de la carne, carne es; y lo que es nacido del Espíritu, espíritu es.",
+          "ref": "Juan 3:1-6"
+        }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Desarrollo del tema",
+      "titulo": "Dios nos hizo nuevos",
+      "columnas": [
+        {
+          "etiqueta": "1. El nuevo nacimiento es obra de Dios",
+          "texto": "Jesús le enseña a Nicodemo que es necesario nacer de nuevo, y que ese nacimiento no es físico sino espiritual. **No es un esfuerzo humano ni una mejora de conducta:** es un milagro que Dios hace en cada uno.",
+          "items": [
+            {
+              "icono": "fa-wind",
+              "texto": "«Dios es Espíritu; y los que le adoran, en espíritu y en verdad es necesario que adoren.»",
+              "refs": "Juan 4:24"
+            }
+          ],
+          "cita": {
+            "texto": "Mas a todos los que le recibieron, a los que creen en su nombre, les dio potestad de ser hechos hijos de Dios.",
+            "ref": "Juan 1:11-12"
+          }
+        },
+        {
+          "etiqueta": "2. Una nueva naturaleza, una nueva vida",
+          "texto": "Ser nueva criatura significa que lo viejo quedó atrás. No se trata de disimular al hombre viejo, sino de **vivir desde la nueva vida** que Cristo nos dio.",
+          "cita": {
+            "texto": "De modo que si alguno está en Cristo, nueva criatura es; las cosas viejas pasaron; he aquí todas son hechas nuevas.",
+            "ref": "2 Corintios 5:17"
+          }
+        }
+      ],
+      "intro": "Cuando le entregaste tu vida a Jesús, Él te hizo nuevo. Por eso debes aprender a vivir una vida diferente a la que tenías antes."
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Desarrollo del tema",
+      "titulo": "3. Aprender a vivir lo nuevo",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "icono": "fa-water",
+          "titulo": "Pasos de obediencia",
+          "texto": "El nuevo nacimiento incluye dar pasos de obediencia, como el bautismo en agua."
+        },
+        {
+          "icono": "fa-dove",
+          "titulo": "Guiados por el Espíritu",
+          "texto": "Empezar a caminar bajo la dirección del Espíritu Santo."
+        },
+        {
+          "icono": "fa-seedling",
+          "oscura": true,
+          "titulo": "Nadie nace adulto",
+          "texto": "El recién nacido crece. Así también el creyente aprende, día a día, a vivir su nueva identidad."
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Conclusiones",
+      "titulo": "Lo que aprendimos",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "icono": "fa-hand-sparkles",
+          "titulo": "Un milagro de Dios",
+          "texto": "El nuevo nacimiento es un milagro de Dios, no un esfuerzo humano."
+        },
+        {
+          "icono": "fa-arrows-rotate",
+          "titulo": "Lo viejo pasó",
+          "texto": "Tenemos una nueva naturaleza que aprender a vivir."
+        },
+        {
+          "icono": "fa-seedling",
+          "titulo": "Un proceso diario",
+          "texto": "Crecer en la nueva vida es obediencia diaria bajo la dirección del Espíritu.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Preguntas para conversar",
+      "intro": "Abran el diálogo; no hace falta usarlas todas.",
+      "pasos": [],
+      "preguntas": [
+        "¿Qué significa, en tus propias palabras, ser una nueva criatura?",
+        "¿Por qué el nuevo nacimiento es obra de Dios y no resultado de nuestro esfuerzo?",
+        "¿En qué área concreta de tu vida notas que Dios te está haciendo nuevo?",
+        "¿Qué cosas viejas te cuesta dejar atrás y cómo puede ayudarte el grupo?"
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Aplicación para la semana",
+      "titulo": "Para practicar esta semana",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "marca": "1",
+          "titulo": "Entrega un hábito",
+          "texto": "Identifica un hábito del hombre viejo que quieres entregarle a Dios esta semana."
+        },
+        {
+          "marca": "2",
+          "titulo": "Bautismo en agua",
+          "texto": "Si aún no te has bautizado en agua, conversa con tu líder sobre dar ese paso."
+        },
+        {
+          "marca": "3",
+          "titulo": "Gratitud diaria",
+          "texto": "Cada día, agradece a Dios por la nueva vida que te dio en Cristo.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "eyebrow": "Oración de cierre",
+      "titulo": "Oremos juntos",
+      "texto": "Señor, gracias porque me hiciste una nueva criatura. Ayúdame a dejar lo viejo y a vivir cada día conforme a la nueva vida que pusiste en mí por tu Espíritu. En el nombre de Jesús, amén.",
+      "buen_perfil": {
+        "texto": "…el que no naciere de nuevo, no puede ver el reino de Dios… Lo que es nacido de la carne, carne es; y lo que es nacido del Espíritu, espíritu es.",
+        "ref": "Juan 3:1-6",
+        "etiqueta": "Versículo central",
+        "icono": "fa-book-bible"
+      }
+    }
+  ]
+}
