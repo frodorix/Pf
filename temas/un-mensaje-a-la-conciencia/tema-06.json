@@ -1,0 +1,168 @@
+{
+  "libro": "un-mensaje-a-la-conciencia",
+  "libro_titulo": "Un mensaje a la conciencia",
+  "tema": "tema-06",
+  "numero": 6,
+  "titulo": "Dos reyes: Saúl y David",
+  "insignia": "Un mensaje a la conciencia • Guía para Pequeñas Familias · Vol. 2 — ICF «La Hermosa»",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "Dos reyes: Saúl y David",
+      "resaltar": "Saúl y David",
+      "texto": "**Objetivo:** contrastar a Saúl y David, mismo llamado y distinto final, para aprender a velar en todo tiempo, obedecer en lo pequeño y, si caemos, levantarnos con arrepentimiento genuino.",
+      "nota": "Texto base: [[1 Samuel 13:14; 2 Samuel 11-12]] · Versículos en **Bible.com (RVR1960)**"
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Para empezar",
+      "intro": "Rompehielos: una pregunta para conectar la vida diaria con el tema.",
+      "pasos": [
+        "Pregunta: ¿qué hace que dos personas con el mismo comienzo terminen tan diferente?",
+        "Para abrir: ¿en qué momentos somos más vulnerables a perder el camino: en la dificultad o en la comodidad?"
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "Versículo central",
+      "titulo": "Leamos juntos en voz alta",
+      "citas": [
+        {
+          "texto": "…Jehová se ha buscado un varón conforme a su corazón… por cuanto tú no has guardado lo que Jehová te mandó.",
+          "ref": "1 Samuel 13:14"
+        }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Desarrollo del tema • Parte 1",
+      "titulo": "1. Mismo llamado, distinto final",
+      "intro": "Saúl y David fueron los primeros reyes: ambos llamados, ungidos y ordenados por Dios. El pueblo pidió un rey imitando a las naciones, porque los hijos de Samuel se habían torcido por la avaricia. **El camino a la salvación es personal, no grupal** [[Mateo 6:33]].",
+      "columnas": [
+        {
+          "etiqueta": "Saúl: desobediencia tras desobediencia",
+          "texto": "Fue desaprobado por actuar locamente: usurpó el oficio sacerdotal y no esperó el plazo de Dios. Parecía algo pequeño, pero fueron una tras otra las desobediencias de Saúl.",
+          "cita": {
+            "texto": "Porque como pecado de adivinación es la rebelión, y como ídolos e idolatría la obstinación. Por cuanto tú desechaste la palabra de Jehová, él también te ha desechado para que no seas rey.",
+            "ref": "1 Sm. 15:23"
+          }
+        },
+        {
+          "etiqueta": "David: conforme al corazón de Dios",
+          "texto": "Fue llamado conforme al corazón de Dios, y aun perseguido **respetó la vida del otro ungido** que lo perseguía.",
+          "cita": {
+            "texto": "Mas buscad primeramente el reino de Dios y su justicia, y todas estas cosas os serán añadidas.",
+            "ref": "Mateo 6:33"
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Desarrollo del tema • Parte 2",
+      "titulo": "Caer no es lo definitivo",
+      "columnas": [
+        {
+          "etiqueta": "2. También David tropezó",
+          "texto": "En tiempo de guerra se tomó un descanso y, por mirón, cayó en lo que Dios aborrece [[2 Samuel 11]]. **Tropezó en la comodidad, no en la persecución.** Pero no usó el tropiezo como excusa para quedarse en el suelo. Como Saúl, fue confrontado por un profeta: Natán. Dios lo perdonó, pero hubo consecuencias.",
+          "items": [
+            {
+              "icono": "fa-circle-exclamation",
+              "texto": "«Ninguno hay bueno sino uno: Dios. Mas si quieres entrar en la vida, guarda los mandamientos.»",
+              "refs": "Mateo 19:17"
+            }
+          ],
+          "cita": {
+            "texto": "Entonces dijo David a Natán: Pequé contra Jehová. Y Natán dijo a David: También Jehová ha remitido tu pecado; no morirás.",
+            "ref": "2 Samuel 12:13"
+          }
+        },
+        {
+          "etiqueta": "3. Perdonados en Cristo",
+          "texto": "**Nuestros pecados son perdonados en Cristo, si nos arrepentimos y le creemos.** Por eso debemos velar en todo tiempo, sabiendo que el pecado tiene paga y que no somos buenos por nuestras obras.",
+          "cita": {
+            "texto": "…si andamos en luz, como él está en luz, tenemos comunión unos con otros, y la sangre de Jesucristo su Hijo nos limpia de todo pecado… Si confesamos nuestros pecados, él es fiel y justo para perdonar nuestros pecados, y limpiarnos de toda maldad.",
+            "ref": "1 Juan 1:7, 9"
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Conclusiones",
+      "titulo": "Lo que aprendimos",
+      "columnas": 2,
+      "tarjetas": [
+        {
+          "icono": "fa-hand-holding-heart",
+          "titulo": "Perdonados en Cristo",
+          "texto": "Nuestros pecados son perdonados en Cristo, si nos arrepentimos y le creemos [[1 Juan 1:7, 9]]."
+        },
+        {
+          "icono": "fa-signs-post",
+          "titulo": "¿A quién atendemos?",
+          "texto": "El mismo llamado puede tener finales distintos según a quién prestamos atención: a Dios o al mundo."
+        },
+        {
+          "icono": "fa-couch",
+          "titulo": "Velar en la comodidad",
+          "texto": "Solemos tropezar más en la comodidad que en la dificultad; por eso hay que velar siempre."
+        },
+        {
+          "icono": "fa-person-arrow-up-from-line",
+          "titulo": "Levantarse",
+          "texto": "Caer no es lo definitivo; el arrepentimiento genuino, como el de David, nos levanta.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Preguntas para conversar",
+      "intro": "Abran el diálogo; no hace falta usarlas todas.",
+      "pasos": [],
+      "preguntas": [
+        "¿En qué te pareces más hoy: a Saúl que mira al pueblo, o a David que mira a Dios?",
+        "¿Por qué la comodidad puede ser más peligrosa que la persecución?",
+        "¿Qué desobediencia pequeña podría estar torciendo tu camino?",
+        "¿Qué diferencia un arrepentimiento genuino de una simple disculpa?"
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Aplicación para la semana",
+      "titulo": "Para practicar esta semana",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "marca": "1",
+          "titulo": "Vuelve a velar",
+          "texto": "Identifica un área de comodidad donde has bajado la guardia y vuelve a velar."
+        },
+        {
+          "marca": "2",
+          "titulo": "Obedece en lo pequeño",
+          "texto": "Obedece a Dios en algo pequeño que has estado postergando."
+        },
+        {
+          "marca": "3",
+          "titulo": "Levántate",
+          "texto": "Si has tropezado, no te quedes en el suelo: arrepiéntete de verdad y levántate.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "eyebrow": "Oración de cierre",
+      "titulo": "Oremos juntos",
+      "texto": "Señor, dame un corazón conforme al tuyo. Ayúdame a velar en todo tiempo, a obedecerte en lo pequeño y, si caigo, a levantarme con arrepentimiento genuino. En el nombre de Jesús, amén.",
+      "buen_perfil": {
+        "texto": "…Jehová se ha buscado un varón conforme a su corazón… por cuanto tú no has guardado lo que Jehová te mandó.",
+        "ref": "1 Samuel 13:14",
+        "etiqueta": "Versículo central",
+        "icono": "fa-book-bible"
+      }
+    }
+  ]
+}
