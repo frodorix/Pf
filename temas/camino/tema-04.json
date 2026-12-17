@@ -1,0 +1,121 @@
+{
+  "libro": "camino",
+  "libro_titulo": "Camino",
+  "tema": "tema-04",
+  "numero": 4,
+  "titulo": "¿Por qué estoy aquí?",
+  "insignia": "Camino • Grupo de Estudio Personal — Iglesia Cristiana de la Familia",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "¿Por qué estoy aquí?",
+      "resaltar": "aquí",
+      "texto": "La Biblia presenta a Dios como **la Causa Primaria de todo lo que existe**, el creador activo de todas las cosas. Dios tuvo un plan en la creación y un objetivo final. Al contemplar sus obras reconocemos su poder, sus cualidades y su divinidad.",
+      "nota": "Todos los versículos abren directamente en **Bible.com (Reina-Valera 1960)** sin cambiar de diapositiva."
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Creación",
+      "titulo": "Señal de inteligencia",
+      "columnas": [
+        {
+          "etiqueta": "Ilustración: un reloj en la playa",
+          "texto": "Si encontraras un reloj en una playa desierta, no dirías que “nació” allí por azar. Reconocerías que detrás hay **una inteligencia que lo diseñó y fabricó**, y que alguien lo perdió. Así, la belleza, el orden y el diseño del universo muestran a un sabio Creador y Legislador.",
+          "cita": { "texto": "Porque las cosas invisibles de él, su eterno poder y deidad, se hacen claramente visibles desde la creación del mundo, siendo entendidas por medio de las cosas hechas, de modo que no tienen excusa.", "ref": "Ro 1:20" }
+        },
+        {
+          "etiqueta": "Obra de un Dios personal",
+          "texto": "La creación es fruto de un **Dios personal**, no de fuerzas ciegas sin inteligencia. Es obra de un ser moral que creó todo bueno y perfecto, sin mal y sin pecado.",
+          "items": [
+            { "icono": "fa-sun", "texto": "«Todo lo hizo hermoso en su tiempo…»", "refs": "Ec 3:11" }
+          ],
+          "cita": { "texto": "Y vio Dios todo lo que había hecho, y he aquí que era bueno en gran manera. Y fue la tarde y la mañana el día sexto.", "ref": "Gn 1:31" }
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "La Trinidad en la creación",
+      "titulo": "¿Quién participó de la creación?",
+      "columnas": 3,
+      "tarjetas": [
+        { "icono": "fa-compass-drafting", "titulo": "El Padre planificó", "texto": "«En el principio creó Dios los cielos y la tierra.» El verbo hebreo **“bara”** indica que Dios creó la materia que antes nunca existía.", "refs": "Gn 1:1; Ap 4:11; Sal 33:6" },
+        { "icono": "fa-comment", "titulo": "El Hijo ordenó su existencia", "texto": "Jesús es la Palabra de Dios: “Y dijo Dios” se repite una y otra vez. «Todas las cosas por él fueron hechas, y sin él nada de lo que ha sido hecho, fue hecho.»", "refs": "Gn 1; Ap 19:13; Jn 1:1, 3; He 1:2; Col 1:16" },
+        { "icono": "fa-dove", "oscura": true, "titulo": "El Espíritu preparó", "texto": "Preservó los elementos y los preparó para la obra creadora. La palabra **“se movía”** en hebreo da la idea de una gallina que protege e incuba sus huevos.", "refs": "Gn 1:2" }
+      ],
+      "cita": { "texto": "Entonces dijo Dios: Hagamos al hombre a nuestra imagen, conforme a nuestra semejanza…", "ref": "Gn 1:26" }
+    },
+    {
+      "tipo": "tabla",
+      "eyebrow": "Lea Gn 1:1-31 y 2:1-3",
+      "titulo": "El orden de la creación",
+      "intro": "Lectura: [[Gn 1:1-31; 2:1-3]]",
+      "encabezados": ["Día", "Creación", "Descripción"],
+      "filas": [
+        ["1", "La luz", "Ondas iniciales de energía luminosa (hebreo: “Or” = luz)."],
+        ["2", "El firmamento", "La atmósfera separando las nubes de los océanos."],
+        ["3", "La tierra seca y los vegetales", "Formó los continentes y los cubrió de vegetación."],
+        ["4", "Las luminarias", "Sol, luna y estrellas: luz permanente y demarcadores del tiempo."],
+        ["5", "Los peces y las aves", "Inicio del reino animal."],
+        ["6", "Los animales y el hombre", "Animales terrestres, y el hombre y la mujer como **corona de la creación**."],
+        ["7", "El descanso", "Día separado para descanso y memorial del término de la creación."]
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Imagen y semejanza",
+      "titulo": "¿Qué es ser imagen y semejanza de Dios?",
+      "intro": "Dios formó al hombre del polvo y le dio aliento de vida [[Gn 2:7]]; la mujer fue formada para complementarlo [[Gn 2:18, 21-25]]. Ambos recibieron cualidades del propio Dios:",
+      "columnas": 4,
+      "tarjetas": [
+        { "icono": "fa-circle-nodes", "titulo": "Tri-unidad y unidad", "texto": "Cuerpo (acción), alma (emoción) y espíritu (mente), con un carácter único." },
+        { "icono": "fa-brain", "titulo": "Pensar y actuar", "texto": "Auto-reflexión y auto-determinación; razonar y conocer." },
+        { "icono": "fa-scale-balanced", "titulo": "Moral", "texto": "Reconocer y entender el bien y el mal; ir más allá de su propia experiencia." },
+        { "icono": "fa-people-group", "oscura": true, "titulo": "Social y creativo", "texto": "Necesidad de compañerismo y comunidad; imaginar cosas nuevas y dar significado a las antiguas." }
+      ],
+      "cita": { "texto": "Y creó Dios al hombre a su imagen, a imagen de Dios lo creó; varón y hembra los creó.", "ref": "Gn 1:27" }
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "El propósito de Dios en la creación • Parte 1",
+      "titulo": "¿Para qué me creó Dios?",
+      "intro": "Dios creó al hombre «para alabanza de la gloria de su gracia» [[Ef 1:5-6]]. Lo ama, tiene un plan maravilloso para él y un propósito para su existencia [[Gn 1:26-31; Sal 8:5-6]].",
+      "columnas": 2,
+      "tarjetas": [
+        { "icono": "fa-house-chimney", "titulo": "Una gran familia", "texto": "Dios sería Padre de una familia de hijos e hijas amorosos y fieles.", "refs": "Ro 8:29; 2 Co 6:18" },
+        { "icono": "fa-hand-holding-heart", "titulo": "Bendecido", "texto": "Con gloria, honra, fecundidad, dominio, sustento, trabajo, responsabilidad, libertad y orientación.", "refs": "Gn 1:28" },
+        { "icono": "fa-comments", "titulo": "Comunicación libre", "texto": "Hecho a su imagen para una comunicación amorosa y personal de pensamientos y sentimientos.", "refs": "Gn 1:26-27" },
+        { "icono": "fa-share-nodes", "oscura": true, "titulo": "Compartir Su vida", "texto": "Dios compartiría con ellos todo lo que Él es y todo aquello en lo que estaría involucrado.", "refs": "Gn 2:19" }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "El propósito de Dios en la creación • Parte 2",
+      "titulo": "La corona de la creación",
+      "columnas": 2,
+      "tarjetas": [
+        { "icono": "fa-crown", "titulo": "Dominio y autoridad", "texto": "En Su nombre, sobre toda la tierra y todo lo que hay en ella.", "refs": "Gn 1:26-27; Sal 8:6" },
+        { "icono": "fa-ring", "titulo": "Matrimonio y familia", "texto": "La primera y más importante institución humana en la tierra.", "refs": "Gn 2:18, 24" },
+        { "icono": "fa-tree", "titulo": "Vida eterna", "texto": "Podían vivir para siempre alimentándose del árbol de la vida; la muerte les era desconocida.", "refs": "Gn 2:9" },
+        { "icono": "fa-face-smile", "oscura": true, "titulo": "Plenitud", "texto": "Estaban llenos de satisfacción y felicidad por conocer su propósito. Todo lo creado fue hecho **para el hombre y la mujer**, el punto más elevado de la obra de Dios." }
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "Consideraciones",
+      "titulo": "1ª Ley espiritual",
+      "intro": "El amor de Dios por la humanidad es evidente. Él deseó desde el comienzo una vida plena, en intimidad con Él y libre del mal. Y como Dios no cambia [[Stg 1:17]], usted puede concluir que:",
+      "citas": [
+        { "texto": "Le has hecho poco menor que los ángeles, y lo coronaste de gloria y de honra. Le hiciste señorear sobre las obras de tus manos; todo lo pusiste debajo de sus pies.", "ref": "Sal 8:5-6" }
+      ],
+      "destacado": { "titulo": "Dios le ama y tiene un plan maravilloso para su vida", "texto": "Usted es creación de Dios, único, hecho para disfrutar de una relación personal con Él. Este deseo de Dios no cambia [[Jn 3:16; Jn 10:10]]." }
+    },
+    {
+      "tipo": "cierre",
+      "eyebrow": "Para el próximo tema",
+      "titulo": "¿Entonces, cuál es el problema?",
+      "texto": "¿Qué sucedió para que el mundo esté como está ahora? ¿Por qué el mal está presente trayendo tanta tristeza a nuestros corazones? ¿Por qué el plan de Dios no se cumplió?",
+      "buen_perfil": { "texto": "Y vio Dios todo lo que había hecho, y he aquí que era bueno en gran manera…", "ref": "Gn 1:31" }
+    }
+  ]
+}
