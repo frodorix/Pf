@@ -1,0 +1,204 @@
+{
+  "libro": "guia-pequenas-familias",
+  "libro_titulo": "Guía para Pequeñas Familias",
+  "tema": "tema-02",
+  "numero": 2,
+  "titulo": "Odres Nuevos",
+  "insignia": "Guía para Pequeñas Familias • Rudimentos de la doctrina de Cristo — ICF «La Hermosa»",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "Odres Nuevos",
+      "resaltar": "Odres Nuevos",
+      "texto": "**Objetivo:** comprender que en Cristo somos hechos nuevos por completo, y que para andar en la visión de Dios necesitamos renovar continuamente nuestro odre —nuestra vida— en la Palabra y en la unción del Espíritu, sin atarnos al pasado ni a la mera tradición.",
+      "nota": "Texto base: [[Marcos 2:18-22]] · Versículos en **Bible.com (RVR1960)**"
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Para empezar",
+      "intro": "Rompehielos: una pregunta para conectar la vida diaria con el tema.",
+      "pasos": [
+        "Pregunta: ¿qué costumbre buena puede, con el tiempo, volverse una simple tradición sin vida? Da un ejemplo.",
+        "Para abrir: ¿qué cosas viejas te cuesta más soltar para vivir lo nuevo que Dios te da?"
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "Versículo central",
+      "titulo": "Leamos juntos en voz alta",
+      "citas": [
+        {
+          "texto": "Nadie echa vino nuevo en odres viejos; de otra manera, el vino nuevo rompe los odres… pero el vino nuevo en odres nuevos se ha de echar.",
+          "ref": "Marcos 2:18-22"
+        }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Desarrollo del tema • Parte 1",
+      "titulo": "Libres del pasado y de la tradición sin vida",
+      "columnas": [
+        {
+          "etiqueta": "1. Libres del pasado, no atados a él",
+          "texto": "Muchos son perdonados, pero les cuesta creer que todo puede ser renovado y se quedan amarrados al pasado. No hay nada que podamos hacer por el pasado, pero sí mucho por el futuro. Las ataduras y maldiciones generacionales **han sido rotas en el nombre de Jesús**: no son excusa para seguir haciendo lo malo.",
+          "cita": {
+            "texto": "Si vivimos por el Espíritu, andemos también por el Espíritu.",
+            "ref": "Gálatas 5:25"
+          }
+        },
+        {
+          "etiqueta": "2. Cuando lo bueno se vuelve tradición",
+          "texto": "Los discípulos de Juan y de los fariseos ayunaban y cuestionaban a los de Jesús. El ayuno es bueno, pero lo habían convertido en un rito. Allí había **adoctrinamiento, no discipulado**: dar doctrina no es necesariamente discipular.",
+          "items": [
+            {
+              "icono": "fa-fish",
+              "texto": "Nuestro deber es hacer discípulos como Jesús los haría, pescadores de hombres. Quienes lleguen a tu pequeña familia deben llegar a ser odres nuevos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Desarrollo del tema • Parte 2",
+      "titulo": "Renovar el odre con autoridad",
+      "columnas": [
+        {
+          "etiqueta": "3. El odre y su renovación continua",
+          "texto": "El odre se hacía de cuero de cabrito y debía renovarse: vaciarlo, lavarlo, remojarlo, lubricarlo con aceite, sellarlo, revisar sus costuras y volver a usarlo. **Ese odre somos nosotros.**",
+          "items": [
+            {
+              "icono": "fa-droplet",
+              "texto": "La Palabra es el agua que nos limpia; remojados en ella y en el aceite de la unción, tendremos un odre nuevo cada día."
+            }
+          ]
+        },
+        {
+          "etiqueta": "4. La autoridad es parte de la sana doctrina",
+          "texto": "Jesús enseñaba como quien tiene autoridad, y no como los escribas. Cualquiera puede enseñar la Palabra como geografía; la autoridad se nota cuando quien habla **conoce al Espíritu que inspiró la Escritura**.",
+          "cita": {
+            "texto": "Pero Jesús le reprendió, diciendo: ¡Cállate, y sal de él!… ¿Qué nueva doctrina es esta, que con autoridad manda aun a los espíritus inmundos, y le obedecen?",
+            "ref": "Marcos 1:25-27"
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Desarrollo del tema • Parte 3",
+      "titulo": "Dios no cabe en un sistema",
+      "columnas": [
+        {
+          "etiqueta": "5. A Dios no se le conoce sistemáticamente",
+          "texto": "Jesús recordó a David comiendo los panes de la proposición y sanó en día de reposo al hombre de la mano seca: es lícito hacer el bien [[Marcos 3:1-6]]. La creación fue hecha para nosotros, no nosotros para las cosas. **A Dios no se le puede encerrar en un sistema.**",
+          "cita": {
+            "texto": "El día de reposo fue hecho por causa del hombre, y no el hombre por causa del día de reposo. Por tanto, el Hijo del Hombre es Señor aun del día de reposo.",
+            "ref": "Marcos 2:27-28"
+          }
+        },
+        {
+          "etiqueta": "6. El peligro de no renovar el odre",
+          "texto": "Cuando no renovamos nuestro odre podemos poner en peligro algo que Dios quiere hacer. **La visión no puede echarse a andar con odres viejos.** Cuidemos de ser odres nuevos, y que los miembros de la pequeña familia también lo sean."
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Desarrollo del tema • Parte 4",
+      "titulo": "7. Discipular, delegar y confiar",
+      "intro": "Jesús estableció a doce para que estuviesen con Él y para enviarlos a predicar [[Marcos 3:14]]. Quería que más personas compartieran la unción que el Padre le había dado.",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "icono": "fa-people-group",
+          "titulo": "Tomar e instruir",
+          "texto": "A los discípulos se los toma, se los instruye, se les delega y se les envía."
+        },
+        {
+          "icono": "fa-handshake",
+          "titulo": "Delegar y confiar",
+          "texto": "Aun siendo Dios, el cuerpo de Jesús no podía estar en dos lugares: delegó y confió. Como líderes, no lo hacemos todo."
+        },
+        {
+          "icono": "fa-heart",
+          "oscura": true,
+          "titulo": "Cuidar el corazón",
+          "texto": "El odre nuevo aprende de los de arriba y de los de abajo. La condición del corazón determina la actitud: cuídate de no volverte un odre viejo."
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Conclusiones",
+      "titulo": "Lo que aprendimos",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "icono": "fa-arrows-rotate",
+          "titulo": "Hechos nuevos",
+          "texto": "En Cristo somos hechos nuevos por completo; el pasado no es excusa para seguir igual."
+        },
+        {
+          "icono": "fa-droplet",
+          "titulo": "Renovación diaria",
+          "texto": "El odre se renueva cada día en la Palabra y en el aceite de la unción del Espíritu."
+        },
+        {
+          "icono": "fa-people-arrows",
+          "titulo": "La visión avanza",
+          "texto": "Con odres nuevos: discipular, delegar y confiar, cuidando la condición del corazón.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Preguntas para conversar",
+      "intro": "Abran el diálogo; no hace falta usarlas todas.",
+      "pasos": [],
+      "preguntas": [
+        "¿Qué diferencia hay entre adoctrinar (dar enseñanza) y discipular como lo hacía Jesús?",
+        "¿Qué tradiciones buenas podrían habernos quitado la vida del Espíritu?",
+        "¿Cómo remojas tu vida en la Palabra y en la unción para renovar tu odre cada día?",
+        "¿En qué área te cuesta delegar y confiar en otros?",
+        "¿De qué manera la condición de tu corazón está afectando hoy tu actitud?"
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Aplicación para la semana",
+      "titulo": "Para practicar esta semana",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "marca": "1",
+          "titulo": "Renuncia a la excusa",
+          "texto": "Identifica una atadura del pasado que estás usando como excusa y renúnciala en el nombre de Jesús."
+        },
+        {
+          "marca": "2",
+          "titulo": "Remójate en la Palabra",
+          "texto": "Dedica un tiempo diario a la Palabra para mantener tu odre nuevo."
+        },
+        {
+          "marca": "3",
+          "titulo": "Delega y confía",
+          "texto": "Delega una responsabilidad en alguien y confía, en lugar de hacerlo todo tú.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "eyebrow": "Oración de cierre",
+      "titulo": "Oremos juntos",
+      "texto": "Señor, gracias porque me haces nuevo. Renueva mi odre cada día en tu Palabra y en tu unción; líbrame de atarme al pasado y de la tradición sin vida, y dame un corazón dispuesto a discipular, delegar y confiar. En el nombre de Jesús, amén.",
+      "buen_perfil": {
+        "texto": "Nadie echa vino nuevo en odres viejos; de otra manera, el vino nuevo rompe los odres… pero el vino nuevo en odres nuevos se ha de echar.",
+        "ref": "Marcos 2:18-22",
+        "etiqueta": "Versículo central",
+        "icono": "fa-book-bible"
+      }
+    }
+  ]
+}
