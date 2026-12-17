@@ -6,59 +6,70 @@ Sitio estático (HTML + Tailwind por CDN + JavaScript sin build) para proyectar 
 - Flujo de uso: **Inicio** (lista de libros) → **Libro** (lista de temas) → **Tema** (diapositivas).
 - Cada `push` o merge a `main` republica el sitio solo, en uno o dos minutos (se ve en la pestaña *Actions*).
 
+## Estado del libro Camino
+
+Los 13 temas están publicados (`libros/camino/tema-01.html` … `tema-13.html`). El Tema 3 se hizo a mano; los demás se generan desde `temas/camino/tema-NN.json`. Cada tema tiene en la barra superior un ícono de PDF que abre el libro original en Drive (`fuente` en el catálogo) con el número de página del PDF (`pagina`). Drive no salta siempre a esa página, pero el número queda visible.
+
 ## Estructura
 
 ```
 index.html                  Inicio: lista de libros (se dibuja desde el catálogo)
 libro.html                  Página genérica de libro: libro.html?id=<id> lista sus temas
 assets/
-  css/estilos.css           Estilos compartidos (tema crema/azul marino/ámbar, enlaces de versículos, modo diapositivas)
+  css/estilos.css           Estilos compartidos (crema/azul marino/ámbar, enlaces de versículos, modo diapositivas)
   js/catalog.js             CATÁLOGO: única fuente de verdad de libros y temas
-  js/portal.js              Dibuja Inicio y Libro a partir del catálogo
-  js/slides.js              Motor de diapositivas (barra superior, controles, índice de citas, teclado y deslizar)
+  js/portal.js              Dibuja Inicio y Libro a partir del catálogo ("Próximamente" si un tema no tiene archivo)
+  js/slides.js              Motor de diapositivas (barra superior, ícono del libro original, controles, índice de citas, teclado y deslizar)
+temas/
+  camino/tema-NN.json       Contenido de cada tema (fuente editable)
 libros/
-  camino/
-    tema-03.html            Tema 3: ¿Quién es Dios?
-  plantilla/
-    tema-plantilla.html     Plantilla para crear temas nuevos
+  camino/tema-NN.html       Páginas generadas (tema-03.html hecho a mano)
+  plantilla/tema-plantilla.html   Plantilla HTML mínima (alternativa al generador)
+scripts/
+  generar_tema.py           JSON → HTML; convierte citas ("Jn 3:16") en enlaces a Bible.com
+  validar_tema.py           Revisa temas contra el catálogo
+.claude/skills/presentacion-tema/SKILL.md   Skill para crear temas nuevos con Claude
+CLAUDE.md                   Reglas clave del repo para Claude
 ```
 
-Los temas solo contienen sus diapositivas (`<section class="slide">`). La barra superior, los botones, los puntos de navegación, el contador y el índice de citas los agrega `assets/js/slides.js`, así que un cambio de diseño se hace una sola vez.
+La barra superior, los botones, los puntos, el contador y el índice de citas los agrega `assets/js/slides.js`, así que un cambio de diseño se hace una sola vez.
 
-## Agregar un tema nuevo a un libro existente
+## Agregar un tema nuevo (recomendado: con el generador)
 
-1. Copia `libros/plantilla/tema-plantilla.html` a `libros/<id-del-libro>/tema-NN.html` (por ejemplo `libros/camino/tema-04.html`).
-2. En el `<body>` cambia los dos datos:
-   - `data-libro="camino"` (el `id` del libro en el catálogo)
-   - `data-tema="tema-04"` (el `id` del tema en el catálogo)
-3. En `<title>` pon el título del tema.
-4. Reemplaza las diapositivas de ejemplo por las reales. Cada `<section class="slide">` es una diapositiva. **La primera debe llevar además la clase `active`.**
-5. Registra el tema en `assets/js/catalog.js`, dentro de `temas` del libro:
-   ```js
-   {
-     id: 'tema-04',
-     numero: 4,
-     titulo: 'Título del tema',
-     resumen: 'Una frase que aparece en la lista de temas.',
-     archivo: 'tema-04.html'
-   }
-   ```
-6. Haz commit y push a `main`. El tema aparece solo en la lista del libro.
+1. Copia un JSON existente, por ejemplo `temas/camino/tema-01.json`, a `temas/<libro>/tema-NN.json`.
+2. Cambia `libro`, `tema`, `numero`, `titulo` y escribe las diapositivas. Los tipos disponibles (`portada`, `tarjetas`, `columnas`, `citas`, `tabla`, `dinamica`, `abismo`, `centro`, `cierre`) y sus campos están en `.claude/skills/presentacion-tema/SKILL.md`.
+   - Citas: escribe `"refs": "Jn 3:16; Ro 1:19-20"` o en cualquier texto `[[Jn 3:16]]`; se vuelven enlaces solos.
+   - `**negrita**` en cualquier texto.
+3. Genera: `python3 scripts/generar_tema.py temas/<libro>/tema-NN.json`
+4. En `assets/js/catalog.js` agrega `archivo: 'tema-NN.html'` al tema (sin `archivo` aparece como "Próximamente").
+5. Valida: `python3 scripts/validar_tema.py`
+6. Commit y push a `main`.
+
+Para cambiar un tema ya generado, **edita su JSON y vuelve a generar**; no edites el HTML a mano (se sobrescribe).
+
+Con Claude: pide "crea el tema N del libro X con el skill presentacion-tema" y pásale el texto o el enlace al libro.
+
+### Sin generador (a mano)
+
+Copia `libros/plantilla/tema-plantilla.html`, cambia `data-libro`, `data-tema` y `<title>`, y reemplaza las diapositivas (`<section class="slide">`, la primera con `active`). Regístralo en el catálogo igual que arriba.
 
 ## Agregar un libro nuevo
 
-1. Crea la carpeta `libros/<id>/` (el `id` va en minúsculas, sin espacios ni tildes, por ejemplo `fundamentos`).
-2. Agrega el libro en `assets/js/catalog.js`, dentro de `libros`:
+1. Agrega el libro en `assets/js/catalog.js`, dentro de `libros`:
    ```js
    {
-     id: 'fundamentos',
+     id: 'fundamentos',                 // carpeta en libros/ y temas/
      titulo: 'Fundamentos',
      subtitulo: 'Subtítulo opcional',
      descripcion: 'Descripción corta que sale en la tarjeta.',
-     temas: []
+     credito: 'Autorización de uso del material.',
+     fuente: 'https://drive.google.com/file/d/.../view',   // libro original (opcional)
+     temas: [
+       { id: 'tema-01', numero: 1, titulo: '…', clave: 'Palabra clave', pagina: 5, resumen: '…' }
+     ]
    }
    ```
-3. Agrega sus temas siguiendo los pasos de arriba. No hace falta crear ninguna página de libro: `libro.html?id=fundamentos` la dibuja el catálogo.
+2. Crea `temas/fundamentos/` y genera sus temas como arriba. `libro.html?id=fundamentos` se dibuja solo.
 
 ## Reglas del catálogo (lo que más se rompe)
 
@@ -69,9 +80,9 @@ Los temas solo contienen sus diapositivas (`<section class="slide">`). La barra 
 - Los temas se ordenan por `numero` en la lista del libro.
 - Si algo no coincide, el tema abre igual pero sin título ni enlace correcto de regreso.
 
-## Patrones de diapositiva ya usados en el Tema 3
+## Patrones de diapositiva del Tema 3 (referencia de estilo)
 
-Para mantener el mismo estilo, copia el HTML de estas diapositivas de `libros/camino/tema-03.html`:
+El generador reproduce estos patrones. Si haces un tema a mano, copia el HTML de `libros/camino/tema-03.html`:
 
 - **Portada** (diapositiva 1): fondo azul marino, insignia, título grande y recuadro con la idea central.
 - **Tres tarjetas** (diapositiva 2): rejilla `md:grid-cols-3` con una tarjeta oscura destacada.
@@ -133,7 +144,8 @@ Se necesita internet para cargar Tailwind, Google Fonts y Font Awesome (CDN).
 
 ## Pendientes e ideas para continuar
 
-- [ ] Integrar el siguiente tema y los demás libros.
-- [ ] Revisar y ajustar `descripcion` del libro Camino y el `subtitulo` del sitio en `assets/js/catalog.js`.
+- [x] Libro Camino completo (13 temas).
+- [ ] Integrar los demás libros.
+- [ ] Revisar `descripcion` del libro Camino y el `subtitulo` del sitio en `assets/js/catalog.js`.
 - [ ] Idea: botones "Tema anterior / siguiente" al final de cada tema, usando el orden del catálogo.
 - [ ] Idea: dominio propio (Settings → Pages → Custom domain).
