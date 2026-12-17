@@ -54,8 +54,17 @@ def es_indice(texto):
     return bool(re.search(r"(?im)^\s*(Í|I)NDICE\b|^\s*CONTENIDO\b", texto))
 
 
+PREFIJOS = r"(?:Tema|Lecci[oó]n|Cap[ií]tulo|Estudio|Unidad)"
+
+
 def buscar_temas(textos):
-    """Encabezados 'N. Título' en orden creciente, uno por página, después del índice."""
+    """Primero busca encabezados con prefijo ('Tema 1. Título'); si no hay, 'N. Título'."""
+    con_prefijo = _buscar(textos, prefijo=True)
+    return con_prefijo if len(con_prefijo) >= 2 else _buscar(textos, prefijo=False)
+
+
+def _buscar(textos, prefijo):
+    """Encabezados numerados en orden creciente, uno por página, después del índice."""
     inicio = 0
     for i, t in enumerate(textos[:15]):
         if es_indice(t):
@@ -64,12 +73,15 @@ def buscar_temas(textos):
     pregunta = None   # si el primer título es una pregunta (¿…?), los demás también deben serlo
     while pagina < len(textos):
         inicio_titulo = "¿" if pregunta else "¿?[A-ZÁÉÍÓÚÑ¿]"
-        patron = re.compile(r"^\s*(?:[^\d\n]{0,40}\s)?%d\.\s+(%s[^\n]{2,90}?)\s*$" % (n, inicio_titulo), re.M)
+        if prefijo:
+            patron = re.compile(r"^\s*%s\s+%d\s*[.:\-–]\s*(%s[^\n]{2,90}?)\s*$" % (PREFIJOS, n, inicio_titulo), re.M)
+        else:
+            patron = re.compile(r"^\s*(?:[^\d\n]{0,40}\s)?%d\.\s+(%s[^\n]{2,90}?)\s*$" % (n, inicio_titulo), re.M)
         encontrado = None
         for j in range(pagina, len(textos)):
             m = patron.search(textos[j])
             # Un encabezado de tema suele estar en las primeras líneas de la página.
-            if m and textos[j][:m.start()].count("\n") <= 8:
+            if m and "...." not in m.group(0) and textos[j][:m.start()].count("\n") <= 8:
                 encontrado = (j, m.group(1).strip())
                 break
         if not encontrado:
