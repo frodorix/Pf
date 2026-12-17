@@ -1,0 +1,89 @@
+{
+  "libro": "camino",
+  "libro_titulo": "Camino",
+  "tema": "tema-07",
+  "numero": 7,
+  "titulo": "¿Existe una solución?",
+  "insignia": "Camino • Grupo de Estudio Personal — Iglesia Cristiana de la Familia",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "¿Existe una solución?",
+      "resaltar": "solución",
+      "texto": "La humanidad, creada para la comunión con Dios, sufre la crisis de su ausencia. Unos dicen que Dios abandonó la creación; otros, que está en animales, árboles y piedras; otros, que no existe, que hay infinitos dioses o que el hombre mismo es un dios. Lejos de Dios, la humanidad vive **un caos espiritual**. ¿Qué piensa Dios de esto?",
+      "nota": "Todos los versículos abren directamente en **Bible.com (Reina-Valera 1960)** sin cambiar de diapositiva."
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "¿Existe una solución humana?",
+      "titulo": "Ninguna obra humana basta",
+      "intro": "El propósito de Dios fue interrumpido. Ninguna obra humana puede cambiar nuestra naturaleza pecaminosa ni cancelar la pena por nuestros pecados. «No hay justo, ni aun uno» [[Ro 3:10]]; «todos pecaron» [[Ro 3:23]].",
+      "citas": [
+        { "texto": "Si bien todos nosotros somos como suciedad, y todas nuestras justicias como trapo de inmundicia; y caímos todos nosotros como la hoja, y nuestras maldades nos llevaron como viento.", "ref": "Is 64:6" },
+        { "texto": "…sabiendo que el hombre no es justificado por las obras de la ley, sino por la fe de Jesucristo… por cuanto por las obras de la ley nadie será justificado.", "ref": "Gá 2:16" }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "¿Cuál es el sentido de mi vida?",
+      "titulo": "La búsqueda material: las cuatro P",
+      "intro": "Al perder la satisfacción y la felicidad, el hombre buscó llenar el vacío con lo material o con lo espiritual. Algunos se lanzan a una búsqueda frenética de:",
+      "columnas": 4,
+      "tarjetas": [
+        { "icono": "fa-sack-dollar", "titulo": "Posesión", "texto": "Bienes y dinero." },
+        { "icono": "fa-champagne-glasses", "titulo": "Placer", "texto": "A toda costa." },
+        { "icono": "fa-medal", "titulo": "Prestigio", "texto": "Reconocimiento." },
+        { "icono": "fa-chess-king", "oscura": true, "titulo": "Poder", "texto": "Ninguna de estas búsquedas suple la carencia de Dios." }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "¿Las religiones revelan a Dios?",
+      "titulo": "La búsqueda espiritual",
+      "columnas": [
+        {
+          "etiqueta": "Miles de religiones",
+          "texto": "Entre las principales: hinduismo, jainismo, budismo, sijismo, confucianismo, taoísmo, sintoísmo, judaísmo, zoroastrismo e islamismo, además del cristianismo; y más de diez mil sectas. Todas buscan con rituales y sacrificios la superación, el perfeccionamiento: **la salvación**.",
+          "cita": { "texto": "Sacrificaron a los demonios, y no a Dios; a dioses que no habían conocido, a nuevos dioses venidos de cerca, que no habían temido vuestros padres.", "ref": "Dt 32:17" }
+        },
+        {
+          "etiqueta": "Latín: religare = volver a ligar",
+          "texto": "Separado de Dios desde el Edén, el hombre se volvió un ser religioso. Cada religión presenta a Dios de forma distinta: muestra el **ansia del corazón humano** por conocerlo. Pero todas se basan en el esfuerzo humano para salvarse.",
+          "items": [
+            { "icono": "fa-circle-exclamation", "texto": "**Religión es el esfuerzo humano para religarse a Dios:** puede ser noble, pero es completamente inútil para alcanzar su meta.", "nota": true }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "¿Mi esfuerzo personal me puede llevar a Dios?",
+      "titulo": "¿Yo necesito de Dios?",
+      "intro": "Cada persona tiene dentro de sí, consciente o no, una fuerte necesidad de Dios [[Ro 3:23]]. **Todas las personas necesitan de Dios.**",
+      "citas": [
+        { "texto": "Mi alma tiene sed de Dios, del Dios vivo.", "ref": "Sal 42:2" },
+        { "texto": "Extendí mis manos a ti, mi alma a ti como la tierra sedienta.", "ref": "Sal 143:6" },
+        { "texto": "Dios, Dios mío eres tú; de madrugada te buscaré; mi alma tiene sed de ti, mi carne te anhela, en tierra seca y árida donde no hay aguas.", "ref": "Sal 63:1" }
+      ],
+      "destacado": { "titulo": "Dos testimonios", "texto": "«Hay un vacío con la forma de Dios en el corazón de todo hombre» — **Pascal**. «Nuestros corazones no descansan hasta que encuentran reposo en Ti» — **San Agustín**." }
+    },
+    {
+      "tipo": "abismo",
+      "eyebrow": "La solución humana",
+      "titulo": "Religión: el esfuerzo humano para religarse con Dios",
+      "intro": "Muchos, en su ansiedad religiosa, desprecian el medio que Dios planificó para salvarnos. Ningún esfuerzo u obra humana puede llevar al hombre de vuelta a Dios.",
+      "izquierda": "Hombre pecador",
+      "derecha": "Dios santo",
+      "etiqueta_intentos": "Religiones · buenas obras · vida recta",
+      "intentos": ["Ritos", "Obras", "Moral"],
+      "pregunta": "¿Quién tiene la condición total para cruzar el abismo y llegar a Dios?"
+    },
+    {
+      "tipo": "cierre",
+      "eyebrow": "En resumen",
+      "titulo": "No hay solución humana",
+      "texto": "Ni la búsqueda material ni la religión pueden cruzar el abismo que el pecado abrió. El esfuerzo humano muestra nuestra necesidad de Dios, pero no puede salvarnos.",
+      "buen_perfil": { "texto": "…mas los impíos perecen en tinieblas; porque nadie será fuerte por su propia fuerza.", "ref": "1 S 2:9" }
+    }
+  ]
+}

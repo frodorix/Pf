@@ -348,7 +348,52 @@ def d_tabla(s, ctx):
     </section>'''
 
 
-TIPOS = {"tabla": d_tabla, "portada": d_portada, "tarjetas": d_tarjetas, "columnas": d_columnas,
+def d_abismo(s, ctx):
+    """Dos acantilados (hombre / Dios) separados por un abismo; con 'puente' se dibuja la cruz que los une."""
+    izq = html.escape(s.get("izquierda", "Hombre pecador"))
+    der = html.escape(s.get("derecha", "Dios santo"))
+    puente = s.get("puente")
+    if puente:
+        medio = f'''
+            <rect x="250" y="150" width="300" height="16" rx="3" fill="#B45309"/>
+            <rect x="388" y="40" width="24" height="190" rx="3" fill="#B45309"/>
+            <rect x="345" y="82" width="110" height="22" rx="3" fill="#B45309"/>
+            <text x="400" y="30" text-anchor="middle" font-family="Playfair Display, serif" font-weight="700" font-size="22" fill="#0F172A">{html.escape(puente)}</text>'''
+    else:
+        intentos = s.get("intentos", [])
+        medio = ""
+        n = max(len(intentos), 1)
+        for i, it in enumerate(intentos):
+            fin = 300 + (i + 1) * (200 / (n + 1))          # dónde cae dentro del abismo
+            pico = fin - 45
+            medio += f'''
+            <path d="M250 138 Q {pico:.0f} {60 + i * 12} {fin:.0f} 270" fill="none" stroke="#94A3B8" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#cae)"/>
+            <text x="{pico:.0f}" y="{92 + i * 12}" text-anchor="middle" font-family="Inter, sans-serif" font-size="15" font-weight="600" fill="#64748B">{html.escape(it)}</text>'''
+        if s.get("etiqueta_intentos"):
+            medio += f'<text x="400" y="40" text-anchor="middle" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#92400E">{html.escape(s["etiqueta_intentos"])}</text>'
+    svg = f'''
+          <svg viewBox="0 10 800 290" class="w-full max-w-3xl mx-auto" role="img" aria-label="{izq} separado de {der} por un abismo">
+            <defs><marker id="cae" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94A3B8"/></marker></defs>
+            <path d="M0 140 L250 140 L250 300 L0 300 Z" fill="#334155"/>
+            <path d="M550 140 L800 140 L800 300 L550 300 Z" fill="#334155"/>
+            <path d="M250 300 L265 240 L290 300 Z M510 300 L535 250 L550 300 Z" fill="#1E293B"/>
+            <text x="125" y="125" text-anchor="middle" font-family="Playfair Display, serif" font-weight="700" font-size="24" fill="#0F172A">{izq}</text>
+            <text x="675" y="125" text-anchor="middle" font-family="Playfair Display, serif" font-weight="700" font-size="24" fill="#B45309">{der}</text>
+            <text x="400" y="290" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" letter-spacing="3" fill="#94A3B8">{html.escape(s.get("abismo", "PECADO"))}</text>{medio}
+          </svg>'''
+    pie = f'<p class="text-center font-serif-title text-xl sm:text-2xl font-bold text-slate-900 mt-6">{t(s["pregunta"])}</p>' if s.get("pregunta") else ""
+    cita = f'<div class="mt-6 max-w-3xl mx-auto">{cita_bloque(s["cita"])}</div>' if s.get("cita") else ""
+    return f'''
+    <section class="slide justify-center px-6 sm:px-14 py-6">
+      <div class="max-w-5xl mx-auto w-full">
+        {encabezado(s)}
+        <div class="bg-white rounded-2xl border border-amber-900/15 shadow-sm p-4 sm:p-8">{svg}
+        </div>{pie}{cita}
+      </div>
+    </section>'''
+
+
+TIPOS = {"abismo": d_abismo, "tabla": d_tabla, "portada": d_portada, "tarjetas": d_tarjetas, "columnas": d_columnas,
          "citas": d_citas, "dinamica": d_dinamica, "cierre": d_cierre}
 
 PLANTILLA = '''<!DOCTYPE html>
