@@ -52,7 +52,7 @@
       ${libro && libro.fuente ? `<a href="${esc(libro.fuente)}${tema && tema.pagina ? '#page=' + encodeURIComponent(tema.pagina) : ''}" target="_blank" rel="noopener noreferrer"
          title="Ver en el libro original${tema && tema.pagina ? ' (pág. ' + esc(tema.pagina) + ' del PDF)' : ''}" aria-label="Ver en el libro original${tema && tema.pagina ? ', página ' + esc(tema.pagina) : ''}"
          class="text-xs sm:text-sm text-slate-400 hover:text-amber-300 px-2 py-1.5 rounded-lg transition flex items-center gap-1">
-        <i class="fa-regular fa-file-pdf"></i>${tema && tema.pagina ? `<span class="text-[11px] hidden sm:inline">p. ${esc(tema.pagina)}</span>` : ''}
+        <i class="fa-regular ${/docs\.google\.com\/document|\.docx?(\?|$)/i.test(libro.fuente) ? 'fa-file-lines' : 'fa-file-pdf'}"></i>${tema && tema.pagina ? `<span class="text-[11px] hidden sm:inline">p. ${esc(tema.pagina)}</span>` : ''}
       </a>` : ''}
       <button type="button" id="btn-indice" title="Abrir índice de todas las citas bíblicas" aria-label="Índice de citas"
         class="text-xs sm:text-sm bg-slate-800 hover:bg-slate-700 text-amber-200 border border-slate-700 px-3 py-1.5 rounded-lg flex items-center gap-1.5 transition cursor-pointer">

@@ -10,6 +10,10 @@ Sitio estático (HTML + Tailwind por CDN + JavaScript sin build) para proyectar 
 
 Los 13 temas están publicados (`libros/camino/tema-01.html` … `tema-13.html`). Todos se generan desde `temas/camino/tema-NN.json` (el Tema 3, hecho a mano al principio, también se pasó al generador sin cambiar su contenido). Cada tema tiene en la barra superior un ícono de PDF que abre el libro original en Drive (`fuente` en el catálogo) con el número de página del PDF (`pagina`). Drive no salta siempre a esa página, pero el número queda visible.
 
+## Estado de la Guía para Pequeñas Familias
+
+Los 10 temas están publicados (`libros/guia-pequenas-familias/`), importados desde un documento Word en Drive con el skill `importar-libro`. Los temas no llevan número de página porque el original no es un PDF. Los puntos pendientes de revisar están en `temas/guia-pequenas-familias/REVISAR.md`.
+
 ## Estructura
 
 ```
