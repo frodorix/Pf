@@ -1,11 +1,11 @@
 ---
 name: importar-libro
-description: Importa un libro de estudio completo desde la URL de su PDF (Google Drive u otra) al sitio Biblioteca de Estudio (repo frodorix/Pf), creando el libro, su índice y una presentación con citas enlazadas por cada tema. Úsalo cuando te pasen una URL de un libro para agregarlo al sitio.
+description: Importa un libro de estudio completo desde la URL de su PDF, Google Doc o Word (Google Drive u otra) al sitio Biblioteca de Estudio (repo frodorix/Pf), creando el libro, su índice y una presentación con citas enlazadas por cada tema. Úsalo cuando te pasen una URL de un libro para agregarlo al sitio.
 ---
 
 # Importar un libro completo a la Biblioteca de Estudio
 
-Entrada: **solo la URL del PDF**. Haz todo el proceso sin pedir más detalles. Pregunta únicamente en los tres casos de "Cuándo detenerse".
+Entrada: **solo la URL del libro**: un PDF, un Google Doc o un Word (.docx), en Google Drive u otro sitio. Haz todo el proceso sin pedir más detalles. Pregunta únicamente en los tres casos de "Cuándo detenerse".
 
 El sitio es `frodorix/Pf` (GitHub Pages, rama `main`). Las reglas de cada presentación están en el skill **`presentacion-tema`** (`.claude/skills/presentacion-tema/SKILL.md` del repo). Léelo antes del paso 5 y síguelo en cada tema.
 
@@ -14,17 +14,28 @@ El sitio es `frodorix/Pf` (GitHub Pages, rama `main`). Las reglas de cada presen
 - Si el repo no está en la sesión, agrégalo con acceso de escritura (`frodorix/Pf`) y clónalo. Lee `CLAUDE.md` y `README.md`.
 - Crea una lista de tareas: una por paso, y una por tema cuando sepas cuántos son.
 
-## 1. Conseguir el PDF
+## 1. Conseguir el archivo
 
-- **URL de Google Drive** (`drive.google.com/file/d/<ID>/...`): usa el conector de Google Drive. Pide primero los metadatos con `get_file_metadata`, luego descarga con `download_file_content` y guarda el PDF en `trabajo/<id>/libro.pdf`.
-- **Otra URL:** intenta descargarlo. Si la red lo bloquea, ver "Cuándo detenerse".
-- Usa la URL que te pasaron, en su forma `…/view`, como `fuente` del libro en el catálogo.
+Saca el `<ID>` de la URL y usa el conector de Google Drive. Primero pide los metadatos con `get_file_metadata`: el `mimeType` dice qué es el archivo.
+
+| URL / mimeType | Cómo descargarlo | Guardar como |
+|---|---|---|
+| **Google Doc** (`docs.google.com/document/d/<ID>/…`, `application/vnd.google-apps.document`) | `download_file_content` con `exportMimeType: "application/pdf"` (Drive lo exporta a PDF) | `trabajo/<id>/libro.pdf` |
+| **PDF en Drive** (`drive.google.com/file/d/<ID>/…`, `application/pdf`) | `download_file_content` | `trabajo/<id>/libro.pdf` |
+| **Word en Drive** (`…wordprocessingml.document` o `application/msword`) | `download_file_content` (sin `exportMimeType`) | `trabajo/<id>/libro.docx` (o `.doc`) |
+
+- La descarga llega en base64 o como un archivo guardado. Decodifícala a binario antes de seguir.
+- Si el archivo es otra cosa (una hoja de cálculo o una presentación de Google, por ejemplo), dilo y detente.
+- **Otra URL** (fuera de Drive): intenta descargarla. Si la red la bloquea, ver "Cuándo detenerse".
+- Guarda la URL que te pasaron como `fuente` del libro en el catálogo: la de un PDF en su forma `…/view`, y la de un Google Doc tal como vino.
 
 ## 2. Dividir en temas
 
 ```bash
-python3 scripts/extraer_libro.py trabajo/<id>/libro.pdf <id>
+python3 scripts/extraer_libro.py trabajo/<id>/libro.pdf <id>      # o libro.docx
 ```
+
+- Los archivos Word (`.docx`, `.doc`, `.odt`, `.rtf`) se convierten solos a PDF con LibreOffice.
 
 - Elige el `<id>` así: el título en minúsculas, sin tildes ni espacios. Por ejemplo, "Camino" da `camino` y "Vida Nueva" da `vida-nueva`. No puede repetirse con un libro que ya esté en `assets/js/catalog.js`.
 - El script escribe `trabajo/<id>/`:
@@ -44,7 +55,7 @@ python3 scripts/extraer_libro.py trabajo/<id>/libro.pdf <id>
 - Para cada tema:
   - `clave`: la palabra clave, si el índice la trae. Si no, una palabra del tema.
   - `resumen`: una frase basada en el primer párrafo del tema.
-  - `pagina`: la página del PDF donde empieza el tema.
+  - `pagina`: la página del PDF donde empieza el tema. **Solo si el original es un PDF.** Si es un Google Doc o un Word, `libro.json` lo indica con `"origen": "documento"`, o lo sabrás por el paso 1. En ese caso **no pongas `pagina`**: las páginas del PDF exportado no coinciden con lo que ve quien abre el original. Sin `pagina`, el ícono de la barra igual abre el documento original.
 
 ## 4. Registrar el libro y publicar el índice
 
@@ -93,6 +104,6 @@ Sé breve:
 
 ## Cuándo detenerse
 
-1. **No puedes leer el PDF.** Pasa si no hay conector de Google Drive, si el archivo es privado o si la red bloquea la descarga. Pide que adjunten el PDF o que conecten Google Drive.
+1. **No puedes leer el archivo.** Pasa si no hay conector de Google Drive, si el archivo es privado o no está compartido contigo, o si la red bloquea la descarga. Pide que adjunten el archivo (PDF o Word) o que conecten Google Drive.
 2. **El libro no autoriza su uso o no lo dice.** El sitio es público. Si los créditos no traen una autorización de uso, o la prohíben ("todos los derechos reservados" sin excepción), explica lo que encontraste y pregunta antes de publicar.
-3. **El texto no se puede extraer.** Pasa con un PDF escaneado sin texto. Dilo y ofrece hacer OCR (`pdftoppm` + `tesseract -l spa`).
+3. **El texto no se puede extraer.** Pasa con un PDF escaneado sin texto, o con un documento hecho solo de imágenes. Dilo y ofrece hacer OCR (`pdftoppm` + `tesseract -l spa`).

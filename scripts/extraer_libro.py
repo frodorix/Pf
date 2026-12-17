@@ -3,7 +3,11 @@
 Divide el PDF de un libro de estudio en temas, como primer paso para importarlo.
 
 Uso:
-    python3 scripts/extraer_libro.py <libro.pdf> <id-libro> [--salida trabajo/<id-libro>]
+    python3 scripts/extraer_libro.py <libro.pdf|.docx|.odt|.doc|.rtf> <id-libro> [--salida trabajo/<id-libro>]
+
+Acepta PDF y documentos de texto (Word, LibreOffice). Los documentos se convierten antes a
+PDF con LibreOffice (trabajo/<id>/libro-convertido.pdf). Un Google Doc se exporta a PDF al
+descargarlo de Drive (ver skill importar-libro), así que llega aquí como PDF.
 
 Escribe en la carpeta de salida (no se sube al repo; 'trabajo/' está en .gitignore):
     paginas/pNNN.txt     texto de cada página del PDF (numeración del PDF, desde 1)
@@ -20,6 +24,19 @@ import json
 import re
 import subprocess
 from pathlib import Path
+
+
+FORMATOS_DOCUMENTO = {".docx", ".doc", ".odt", ".rtf"}
+
+
+def a_pdf(archivo, salida):
+    """Convierte un documento de texto a PDF con LibreOffice y devuelve la ruta del PDF."""
+    subprocess.run(["soffice", "--headless", "--convert-to", "pdf", "--outdir", str(salida), str(archivo)],
+                   capture_output=True, text=True, check=True)
+    convertido = salida / (Path(archivo).stem + ".pdf")
+    destino = salida / "libro-convertido.pdf"
+    convertido.replace(destino)
+    return destino
 
 
 def paginas_pdf(pdf):
@@ -80,7 +97,17 @@ def main():
     salida = Path(a.salida or f"trabajo/{a.libro}")
     (salida / "paginas").mkdir(parents=True, exist_ok=True)
 
-    textos = paginas_pdf(a.pdf)
+    origen = Path(a.pdf)
+    if origen.suffix.lower() in FORMATOS_DOCUMENTO:
+        pdf = a_pdf(origen, salida)
+        print(f"Documento convertido a PDF: {pdf}")
+        tipo = "documento"
+    elif origen.suffix.lower() == ".pdf":
+        pdf, tipo = origen, "pdf"
+    else:
+        raise SystemExit(f"Formato no soportado: {origen.suffix} (usa PDF, DOCX, DOC, ODT o RTF)")
+
+    textos = paginas_pdf(pdf)
     for i, t in enumerate(textos, 1):
         (salida / "paginas" / f"p{i:03d}.txt").write_text(t, encoding="utf-8")
 
@@ -99,7 +126,9 @@ def main():
         tm["paginas"] = f"{tm['pagina']}–{fin}"
 
     titulo = next((l.strip() for l in textos[0].splitlines() if l.strip()), a.libro) if textos else a.libro
-    resumen = {"libro": a.libro, "titulo_probable": titulo, "paginas_pdf": len(textos),
+    resumen = {"libro": a.libro, "origen": tipo,
+               "nota_paginas": ("páginas del PDF original" if tipo == "pdf" else
+                                "páginas del PDF convertido: no corresponden al documento original; no uses 'pagina' en el catálogo"), "titulo_probable": titulo, "paginas_pdf": len(textos),
                "indice_encontrado": any(es_indice(t) for t in textos[:15]), "temas": temas}
     (salida / "libro.json").write_text(json.dumps(resumen, ensure_ascii=False, indent=2), encoding="utf-8")
 

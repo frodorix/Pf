@@ -28,7 +28,7 @@ libros/
 scripts/
   generar_tema.py           JSON → HTML; convierte citas ("Jn 3:16") en enlaces a Bible.com
   validar_tema.py           Revisa temas contra el catálogo
-  extraer_libro.py          Divide el PDF de un libro en temas (para importar libros)
+  extraer_libro.py          Divide un libro (PDF, Word u ODT) en temas, para importarlo
 .claude/skills/presentacion-tema/SKILL.md   Skill para crear un tema
 .claude/skills/importar-libro/SKILL.md      Skill para importar un libro completo desde la URL del PDF
 CLAUDE.md                   Reglas clave del repo para Claude
@@ -57,7 +57,7 @@ Copia `libros/plantilla/tema-plantilla.html`, cambia `data-libro`, `data-tema` y
 
 ## Importar un libro completo con Claude
 
-Pídele "importa este libro con el skill importar-libro: <URL del PDF>". Hará todo: descargar el PDF, detectar los temas y sus páginas, registrar el libro, crear cada presentación (un commit por tema) y verificar. Las citas o datos dudosos del libro no los cambia: los anota en `temas/<libro>/REVISAR.md` para que decidas.
+Pídele "importa este libro con el skill importar-libro: <URL>". La URL puede ser de un PDF, un Google Doc o un Word (en Drive u otro sitio). Hará todo: descargar el documento (los Google Docs y Word se pasan a PDF), detectar los temas y sus páginas, registrar el libro, crear cada presentación (un commit por tema) y verificar. Las citas o datos dudosos del libro no los cambia: los anota en `temas/<libro>/REVISAR.md` para que decidas.
 
 ## Agregar un libro nuevo (a mano)
 
