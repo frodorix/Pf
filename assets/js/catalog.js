@@ -101,6 +101,53 @@ window.CATALOG = {
           resumen: 'La autoridad del creyente en el nombre de Jesús, con discernimiento y consagración.',
           archivo: 'tema-10.html' }
       ]
+    },
+    {
+      id: 'un-mensaje-a-la-conciencia',
+      titulo: 'Un mensaje a la conciencia',
+      subtitulo: 'Guía para Pequeñas Familias · Volumen 2',
+      descripcion: 'Reflexiones pastorales para conducir las reuniones de grupos pequeños — Iglesia Cristiana de la Familia «La Hermosa». 12 temas en 3 bloques.',
+      credito: 'Material de la Iglesia Cristiana de la Familia «La Hermosa» — “Formando a Jesús en nosotros”. Publicado con autorización.',
+      fuente: 'https://docs.google.com/document/d/1oAqb0H6z1GjB_3pNr8MlB9Mi1IGw4BegYsJVnj7GStk/edit?usp=drivesdk',
+      // Google Doc: los temas no llevan "pagina" (no coincide con el original).
+      temas: [
+        { id: 'tema-01', numero: 1, titulo: 'De las pruebas, al borde del abismo', clave: 'Bloque I · Pruebas y perseverancia',
+          resumen: 'Las pruebas están hechas a nuestra medida y, resistidas con fe, producen paciencia.',
+          archivo: 'tema-01.html' },
+        { id: 'tema-02', numero: 2, titulo: 'La parábola del sembrador', clave: 'Bloque I · Pruebas y perseverancia',
+          resumen: 'En qué tierra cae la Palabra en nuestra vida y cómo desarrollar raíz para dar fruto.',
+          archivo: 'tema-02.html' },
+        { id: 'tema-03', numero: 3, titulo: 'Sin reservas: la obediencia de Jonás', clave: 'Bloque I · Pruebas y perseverancia',
+          resumen: 'De Dios no se puede huir, y la obediencia sencilla puede salvar a muchos.',
+          archivo: 'tema-03.html' },
+        { id: 'tema-04', numero: 4, titulo: 'La sal de la tierra', clave: 'Bloque II · Llamado, santidad y servicio',
+          resumen: 'Hacer discípulos, servir sin buscar nuestra gloria y tomar la cruz cada día.',
+          archivo: 'tema-04.html' },
+        { id: 'tema-05', numero: 5, titulo: 'Bástate mi gracia', clave: 'Bloque II · Llamado, santidad y servicio',
+          resumen: 'El aguijón en la carne y la gracia de Dios que se perfecciona en la debilidad.',
+          archivo: 'tema-05.html' },
+        { id: 'tema-06', numero: 6, titulo: 'Dos reyes: Saúl y David', clave: 'Bloque II · Llamado, santidad y servicio',
+          resumen: 'Mismo llamado, distinto final: velar, obedecer en lo pequeño y levantarse con arrepentimiento.',
+          archivo: 'tema-06.html' },
+        { id: 'tema-07', numero: 7, titulo: 'Llamamiento a una vida santa', clave: 'Bloque II · Llamado, santidad y servicio',
+          resumen: 'Ser santos en toda nuestra manera de vivir, conscientes del precio de nuestro rescate.',
+          archivo: 'tema-07.html' },
+        { id: 'tema-08', numero: 8, titulo: 'El pueblo se pierde por falta de conocimiento', clave: 'Bloque III · Vida en el Espíritu',
+          resumen: 'Conocer la Palabra y correr la carrera como atletas, con la mirada en Cristo.',
+          archivo: 'tema-08.html' },
+        { id: 'tema-09', numero: 9, titulo: 'Conflicto espiritual: no apagues el Espíritu', clave: 'Bloque III · Vida en el Espíritu',
+          resumen: 'No saltar el proceso, escuchar la Palabra y ocupar nuestro lugar en el cuerpo.',
+          archivo: 'tema-09.html' },
+        { id: 'tema-10', numero: 10, titulo: 'Recuperando la visión', clave: 'Bloque III · Vida en el Espíritu',
+          resumen: 'Recuperar la visión cuando la comodidad o las pruebas nos enfrían.',
+          archivo: 'tema-10.html' },
+        { id: 'tema-11', numero: 11, titulo: 'Resistiendo al amigo fiel: déjate usar', clave: 'Bloque III · Vida en el Espíritu',
+          resumen: 'Dejarnos afinar y usar por el Señor hasta dar el fruto del Espíritu.',
+          archivo: 'tema-11.html' },
+        { id: 'tema-12', numero: 12, titulo: 'Jesucristo basta', clave: 'Bloque III · Vida en el Espíritu',
+          resumen: 'Dios usa lo poco que tenemos cuando respondemos a su llamado.',
+          archivo: 'tema-12.html' }
+      ]
     }
     // Siguiente libro: copia el bloque del libro, cambia id/título y crea /libros/<id>/
   ]
