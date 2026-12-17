@@ -71,7 +71,7 @@ Esto aplica porque trabajas sin consultar:
 
 - **No cambies citas ni datos del libro.** Si una cita parece equivocada, enlaza la que trae el libro y anótala en `temas/<id>/REVISAR.md`. Por ejemplo: el versículo no tiene relación con la frase y otro casi igual sí la tiene.
 - Lo mismo para fechas, nombres o cifras dudosas de las ilustraciones.
-- Solo corrige solo el **formato** de una cita, cuando no cambia el versículo: `Mt 27.12` → `Mt 27:12`, `Zc 11:13b` → `Zc 11:13`, `I 53:7` → `Is 53:7` porque "I" no es un libro. También estos van a `REVISAR.md`.
+- Corrige solo el **formato** de una cita, cuando no cambia el versículo: `Mt 27.12` → `Mt 27:12`, `Zc 11:13b` → `Zc 11:13`, `I 53:7` → `Is 53:7` porque "I" no es un libro. También estos van a `REVISAR.md`.
 - Formato de cada entrada de `REVISAR.md`: tema y diapositiva, lo que dice el libro, qué dice ese versículo, la alternativa probable y qué dice. Si buscaste una fuente para un dato histórico, agrega su enlace y elige fuentes confiables: revistas o instituciones reconocidas y archivos, antes que Wikipedia.
 
 ## 7. Verificar al final
