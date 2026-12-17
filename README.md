@@ -14,6 +14,10 @@ Los 13 temas están publicados (`libros/camino/tema-01.html` … `tema-13.html`)
 
 Los 10 temas están publicados (`libros/guia-pequenas-familias/`), importados desde un documento Word en Drive con el skill `importar-libro`. Los temas no llevan número de página porque el original no es un PDF. Los puntos pendientes de revisar están en `temas/guia-pequenas-familias/REVISAR.md`.
 
+## Estado de Un mensaje a la conciencia
+
+Los 12 temas están publicados (`libros/un-mensaje-a-la-conciencia/`), importados desde un Google Doc (Drive lo exporta a PDF) con el skill `importar-libro`. Pendientes en `temas/un-mensaje-a-la-conciencia/REVISAR.md`.
+
 ## Estructura
 
 ```

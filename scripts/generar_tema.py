@@ -25,7 +25,7 @@ SIGLA = "RVR1960"
 # Abreviatura en español -> código USFM de Bible.com
 LIBROS = {
     "Gn": "GEN", "Gén": "GEN", "Ex": "EXO", "Éx": "EXO", "Lv": "LEV", "Nm": "NUM", "Dt": "DEU",
-    "Jos": "JOS", "Jue": "JDG", "Rt": "RUT", "1 S": "1SA", "2 S": "2SA", "1 R": "1KI", "2 R": "2KI",
+    "Jos": "JOS", "Jue": "JDG", "Rt": "RUT", "1 S": "1SA", "2 S": "2SA", "1 Sm": "1SA", "2 Sm": "2SA", "1 R": "1KI", "2 R": "2KI",
     "1 Cr": "1CH", "2 Cr": "2CH", "Esd": "EZR", "Neh": "NEH", "Est": "EST", "Job": "JOB",
     "Sal": "PSA", "Pr": "PRO", "Ec": "ECC", "Cnt": "SNG", "Is": "ISA", "Jer": "JER", "Lm": "LAM",
     "Ez": "EZK", "Dn": "DAN", "Os": "HOS", "Jl": "JOL", "Am": "AMO", "Abd": "OBA", "Jon": "JON",
@@ -84,6 +84,11 @@ def parsear_citas(texto):
                 resto, etiqueta = f"{cap}:{parte}", f"{abrev} {cap}:{parte}"
             else:
                 raise ErrorCita(f"No entiendo la cita: '{parte}' (en '{texto}')")
+            rango = re.fullmatch(r"(\d+)-\d+", resto) if m else None
+            if rango:   # rango de capítulos ("Jonás 1-4"): Bible.com abre el primero
+                cap = rango.group(1)
+                salida.append((etiqueta, f"https://www.bible.com/es/bible/{VERSION}/{libro}.{cap}.{SIGLA}"))
+                continue
             mm = re.fullmatch(r"(\d+)(?::(\d+(?:-\d+)?))?", resto)
             if not mm:
                 raise ErrorCita(f"Cita mal formada: '{parte}' (en '{texto}')")
