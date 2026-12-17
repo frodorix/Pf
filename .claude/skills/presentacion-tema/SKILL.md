@@ -28,9 +28,10 @@ El sitio es estático (GitHub Pages, rama `main` de `frodorix/Pf`). Cada tema se
 - **Leyes espirituales** (1ª–4ª) van en `citas` con `destacado` = el enunciado de la ley.
 - **Preguntas puente** al final del tema (“¿Entonces, cuál es el problema?”) van en el `texto` del `cierre`.
 - **Cierre** (siempre la última): resumen en 1–2 frases + `buen_perfil` con el versículo de “Cristiano de Buen Perfil”.
-- **Diagramas:** si el libro dibuja algo, úsalo como diapositiva visual: el abismo hombre–Dios (`abismo`, con o sin `puente`), el círculo de la vida (`centro`), cuadros comparativos (`tabla`).
+- **Diagramas:** si el libro dibuja algo, úsalo como diapositiva visual: el abismo hombre–Dios (`abismo`, con o sin `puente`), el círculo de la vida (`centro`), cuadros comparativos (`tabla`), analogías con dibujo (`ilustracion`).
+- **No corrijas citas por tu cuenta.** Si una cita parece errónea (el versículo no tiene relación con la frase y otro casi igual sí la tiene), consulta al usuario antes de cambiarla, explicando qué dice cada versículo. Lo mismo para datos históricos de las ilustraciones.
 - Entre 7 y 14 diapositivas. Texto **resumido con tus palabras**, no párrafos copiados: se proyecta en una TV.
-- Si el libro tiene una errata evidente en una cita (p. ej. `Mt 5:7` por `Mt 5:17`, `I 53:7` por `Is 53:7`, `1 Co 6:2` por `2 Co 6:2`), corrígela y avísalo al usuario.
+- Correcciones ya aprobadas o hechas en Camino: `Mt 5:7`→`Mt 5:17`, `I 53:7`→`Is 53:7`, `Jn 6:14`→`Jn 14:6`, `1 Co 6:2`→`2 Co 6:2`, `Jn 5:14-15`→`1 Jn 5:14-15`, `Ap 22:7`→`Ap 22:17`; `Jn 20:3` (tema 13) quitada. Pendiente de consultar: `Is 57:12` (tema 3, ¿`Is 57:15`?).
 
 ## Formato del JSON
 
@@ -59,6 +60,7 @@ En cualquier texto: `**negrita**` y `[[Jn 3:16; Ro 1:19-20]]` (enlaces en línea
 | `dinamica` | `titulo`, `intro`?, `pasos[]`, `preguntas[]`?, `nota`? | dinámicas e ilustraciones para el líder (fondo oscuro) |
 | `abismo` | `izquierda`, `derecha`, `intentos[]` + `etiqueta_intentos`, o `puente` (p. ej. "Jesús"); `pregunta`?, `cita`? | hombre separado de Dios / Jesús como puente |
 | `centro` | `paneles[]`: `titulo`, `centro`, `anillo[]`, `fuera`?, `texto` | quién gobierna la vida (incrédulo / religioso / cristiano) |
+| `ilustracion` | `dibujo` (dibujo predefinido en `ILUSTRACIONES`, p. ej. `sol`), `subtitulo`, `texto`, `partes[]` (`etiqueta`, `nombre`, `texto`), `citas[]` | una analogía con dibujo (la Trinidad y el sol) |
 | `cierre` | `texto`, `citas[]`?, `buen_perfil` (`texto`, `ref`) | última diapositiva |
 
 Si el contenido necesita una forma que ningún tipo cubre, agrega una función `d_<tipo>` en `scripts/generar_tema.py` siguiendo las existentes (Tailwind por CDN, colores slate/ámbar) y regístrala en `TIPOS`; documenta el tipo en esta tabla.

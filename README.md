@@ -8,7 +8,7 @@ Sitio estático (HTML + Tailwind por CDN + JavaScript sin build) para proyectar 
 
 ## Estado del libro Camino
 
-Los 13 temas están publicados (`libros/camino/tema-01.html` … `tema-13.html`). El Tema 3 se hizo a mano; los demás se generan desde `temas/camino/tema-NN.json`. Cada tema tiene en la barra superior un ícono de PDF que abre el libro original en Drive (`fuente` en el catálogo) con el número de página del PDF (`pagina`). Drive no salta siempre a esa página, pero el número queda visible.
+Los 13 temas están publicados (`libros/camino/tema-01.html` … `tema-13.html`). Todos se generan desde `temas/camino/tema-NN.json` (el Tema 3, hecho a mano al principio, también se pasó al generador sin cambiar su contenido). Cada tema tiene en la barra superior un ícono de PDF que abre el libro original en Drive (`fuente` en el catálogo) con el número de página del PDF (`pagina`). Drive no salta siempre a esa página, pero el número queda visible.
 
 ## Estructura
 
@@ -23,7 +23,7 @@ assets/
 temas/
   camino/tema-NN.json       Contenido de cada tema (fuente editable)
 libros/
-  camino/tema-NN.html       Páginas generadas (tema-03.html hecho a mano)
+  camino/tema-NN.html       Páginas generadas
   plantilla/tema-plantilla.html   Plantilla HTML mínima (alternativa al generador)
 scripts/
   generar_tema.py           JSON → HTML; convierte citas ("Jn 3:16") en enlaces a Bible.com
@@ -37,7 +37,7 @@ La barra superior, los botones, los puntos, el contador y el índice de citas lo
 ## Agregar un tema nuevo (recomendado: con el generador)
 
 1. Copia un JSON existente, por ejemplo `temas/camino/tema-01.json`, a `temas/<libro>/tema-NN.json`.
-2. Cambia `libro`, `tema`, `numero`, `titulo` y escribe las diapositivas. Los tipos disponibles (`portada`, `tarjetas`, `columnas`, `citas`, `tabla`, `dinamica`, `abismo`, `centro`, `cierre`) y sus campos están en `.claude/skills/presentacion-tema/SKILL.md`.
+2. Cambia `libro`, `tema`, `numero`, `titulo` y escribe las diapositivas. Los tipos disponibles (`portada`, `tarjetas`, `columnas`, `citas`, `tabla`, `dinamica`, `abismo`, `centro`, `ilustracion`, `cierre`) y sus campos están en `.claude/skills/presentacion-tema/SKILL.md`.
    - Citas: escribe `"refs": "Jn 3:16; Ro 1:19-20"` o en cualquier texto `[[Jn 3:16]]`; se vuelven enlaces solos.
    - `**negrita**` en cualquier texto.
 3. Genera: `python3 scripts/generar_tema.py temas/<libro>/tema-NN.json`
@@ -82,7 +82,7 @@ Copia `libros/plantilla/tema-plantilla.html`, cambia `data-libro`, `data-tema` y
 
 ## Patrones de diapositiva del Tema 3 (referencia de estilo)
 
-El generador reproduce estos patrones. Si haces un tema a mano, copia el HTML de `libros/camino/tema-03.html`:
+El generador reproduce estos patrones (ver `temas/camino/tema-03.json`). Como referencia visual, en `libros/camino/tema-03.html`:
 
 - **Portada** (diapositiva 1): fondo azul marino, insignia, título grande y recuadro con la idea central.
 - **Tres tarjetas** (diapositiva 2): rejilla `md:grid-cols-3` con una tarjeta oscura destacada.

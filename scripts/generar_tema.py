@@ -435,7 +435,55 @@ def d_centro(s, ctx):
     </section>'''
 
 
-TIPOS = {"centro": d_centro, "abismo": d_abismo, "tabla": d_tabla, "portada": d_portada, "tarjetas": d_tarjetas, "columnas": d_columnas,
+ILUSTRACIONES = {
+    # Dibujos disponibles para la diapositiva "ilustracion" (campo "dibujo").
+    "sol": '''<svg width="110" height="110" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Ilustración del sol">
+                  <circle cx="60" cy="60" r="52" fill="#F59E0B" fill-opacity="0.18"/>
+                  <circle cx="60" cy="60" r="38" fill="#F59E0B" fill-opacity="0.35"/>
+                  <circle cx="60" cy="60" r="24" fill="#FBBF24"/>
+                  <path d="M60 6V18M60 102V114M6 60H18M102 60H114M21.8 21.8L30.3 30.3M89.7 89.7L98.2 98.2M98.2 21.8L89.7 30.3M30.3 89.7L21.8 98.2" stroke="#FCD34D" stroke-width="3.5" stroke-linecap="round"/>
+                </svg>''',
+}
+
+
+def d_ilustracion(s, ctx):
+    """Tarjeta oscura con un dibujo, un título y sus partes; a la derecha, citas."""
+    dibujo = ILUSTRACIONES.get(s.get("dibujo", ""), "")
+    partes = "".join(f'''
+              <div class="bg-slate-800/90 border border-slate-700 rounded-xl p-3.5">
+                <p class="text-xs font-bold uppercase text-amber-400">{t(p["etiqueta"], True)}</p>
+                <p class="font-serif-title font-bold text-lg text-white mt-0.5">{t(p["nombre"], True)}</p>
+                <p class="text-xs text-slate-300 mt-1">{t(p.get("texto", ""), True)}</p>
+              </div>''' for p in s.get("partes", []))
+    citas = "".join(f'''
+            <blockquote class="bg-white border-l-4 {"border-amber-600" if i % 2 == 0 else "border-slate-800"} p-5 rounded-r-2xl shadow-sm">
+              <p class="font-serif-title italic text-slate-900 text-base sm:text-lg leading-relaxed mb-2">«{t(c["texto"])}»</p>
+              {enlaces(c["ref"])}
+            </blockquote>''' for i, c in enumerate(s.get("citas", [])))
+    return f'''
+    <section class="slide justify-center px-6 sm:px-14 py-6">
+      <div class="max-w-6xl mx-auto w-full">
+        {encabezado(s)}
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-7 bg-slate-900 text-amber-50 rounded-2xl p-6 sm:p-7 shadow-lg">
+            <div class="flex flex-col sm:flex-row items-center gap-6 mb-5">
+              <div class="shrink-0">{dibujo}</div>
+              <div>
+                <h3 class="font-serif-title text-2xl font-bold text-amber-300 mb-2">{t(s["subtitulo"], True)}</h3>
+                <p class="text-sm text-slate-300 leading-relaxed">{t(s.get("texto", ""), True)}</p>
+              </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-{max(len(s.get("partes", [])), 1)} gap-3">{partes}
+            </div>
+          </div>
+          <div class="lg:col-span-5 space-y-4">{citas}
+          </div>
+        </div>
+      </div>
+    </section>'''
+
+
+TIPOS = {"ilustracion": d_ilustracion, "centro": d_centro, "abismo": d_abismo, "tabla": d_tabla, "portada": d_portada, "tarjetas": d_tarjetas, "columnas": d_columnas,
          "citas": d_citas, "dinamica": d_dinamica, "cierre": d_cierre}
 
 PLANTILLA = '''<!DOCTYPE html>

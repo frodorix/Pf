@@ -1,0 +1,177 @@
+{
+  "libro": "camino",
+  "libro_titulo": "Camino",
+  "tema": "tema-03",
+  "numero": 3,
+  "titulo": "¿Quién es Dios?",
+  "insignia": "Camino • Grupo de Estudio Personal — Iglesia Cristiana de la Familia",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "¿Quién es Dios?",
+      "resaltar": "Dios",
+      "texto": "La Biblia no procura presentar argumentos para comprobar la existencia de Dios, sino que **declara que Él existe** presentando sus atributos, sus acciones y su auto-revelación.",
+      "nota": "Todos los versículos abren directamente en **Bible.com (Reina-Valera 1960)** sin cambiar de diapositiva."
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Fundamento inicial",
+      "titulo": "¿Existe Dios?",
+      "columnas": 3,
+      "tarjetas": [
+        { "marca": "a", "titulo": "Necesidad natural", "texto": "La humanidad finita no puede comprender la grandeza del Dios infinito, pero reconocer su existencia es una necesidad natural presente en todas las culturas." },
+        { "marca": "b", "titulo": "Lenguaje comprensible", "texto": "A través de la Biblia, Dios se reveló bondadosamente en un lenguaje comprensible para que podamos organizar nuestros pensamientos acerca de Él." },
+        { "marca": "c", "oscura": true, "titulo": "Iniciativa divina", "texto": "Si Dios no se hubiese revelado al hombre, este no podría conocerlo. El conocimiento de Dios depende de Su propia revelación." }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Auto-revelación divina • Parte 1",
+      "titulo": "¿De qué manera se revela Dios?",
+      "columnas": [
+        {
+          "etiqueta": "a) A través de las cosas creadas",
+          "items": [
+            { "icono": "fa-sun", "texto": "Los cielos proclaman Su gloria:", "refs": "Sal 19:1-2" },
+            { "icono": "fa-mountain", "texto": "La creación muestra Su poder eterno:", "refs": "Is 40; Ro 1:19-20" },
+            { "icono": "fa-scale-balanced", "texto": "La conciencia humana demuestra conocer la ley de Dios:", "refs": "Ro 2:14-15" },
+            { "icono": "fa-circle-exclamation", "nota": true, "texto": "Es insuficiente porque la naturaleza fue corrompida por el pecado:", "refs": "Ro 8:21-22" }
+          ],
+          "cita": { "texto": "Los cielos cuentan la gloria de Dios, y el firmamento anuncia la obra de sus manos. Un día emite palabra a otro día, y una noche a otra noche declara sabiduría.", "ref": "Sal 19:1-2" }
+        },
+        {
+          "etiqueta": "b) A través de la historia y hechos notables en los pueblos",
+          "items": [
+            { "icono": "fa-landmark", "texto": "Israel:", "refs": "Sal 78" },
+            { "icono": "fa-crown", "texto": "Soberanía sobre los reinos:", "refs": "Dn 2:21; Job 12:23; Sal 22:27-28; Sal 33:10" },
+            { "icono": "fa-scroll", "texto": "Ciro rey de Persia:", "refs": "Is 44:28; Is 45:1; 2 Cr 36:22-23" },
+            { "icono": "fa-chess-king", "texto": "Nabucodonosor:", "refs": "Dn 4:34-37" }
+          ],
+          "cita": { "texto": "No las encubriremos a sus hijos, contando a la generación venidera las alabanzas de Jehová, y su potencia, y las maravillas que hizo.", "ref": "Sal 78:4" }
+        }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Auto-revelación divina • Parte 2",
+      "titulo": "¿De qué manera se revela Dios?",
+      "columnas": [
+        {
+          "etiqueta": "c) A través de la persona de Su Hijo",
+          "items": [
+            { "icono": "fa-cross", "texto": "El Padre está en el Hijo:", "refs": "Jn 8:19; Jn 10:38; Col 2:9" },
+            { "icono": "fa-heart", "texto": "Carácter de amor:", "refs": "Jn 3:16; Mr 2:3-12; Mr 2:17; Mr 10:21; Mr 10:45" },
+            { "icono": "fa-eye", "texto": "Quien ve al Hijo ve al Padre:", "refs": "Jn 14:7-11; 1 Jn 5:20" }
+          ],
+          "cita": { "texto": "El que me ha visto a mí, ha visto al Padre; ¿cómo, pues, dices tú: Muéstranos el Padre? ¿No crees que yo soy en el Padre, y el Padre en mí?", "ref": "Jn 14:9-10" }
+        },
+        {
+          "etiqueta": "d) A través de las Escrituras",
+          "items": [
+            { "icono": "fa-book-bible", "texto": "La Biblia es el documento que Dios determinó para hacerse conocido por los hombres:", "refs": "Ro 16:25-26" },
+            { "icono": "fa-clock-rotate-left", "texto": "A través de su registro fiel, todas las generaciones pueden conocer la revelación de Dios en la Naturaleza, la Historia y en Jesucristo." }
+          ],
+          "cita": { "texto": "…y que desde la niñez has sabido las Sagradas Escrituras, las cuales te pueden hacer sabio para la salvación que es en Cristo Jesús. Toda la Escritura es inspirada por Dios…", "ref": "2 Ti 3:15-16" }
+        }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Naturaleza de Dios",
+      "titulo": "¿Cómo es Dios?",
+      "columnas": [
+        {
+          "etiqueta": "Dios es Espíritu",
+          "texto": "No está sujeto a las limitaciones de un cuerpo físico ni está compuesto de ningún elemento material. Por tanto, no puede ser visto con ojos naturales ni aprehendido por los sentidos físicos.",
+          "cita": { "texto": "Dios es Espíritu; y los que le adoran, en espíritu y en verdad es necesario que adoren.", "ref": "Jn 4:24" }
+        },
+        {
+          "etiqueta": "Dios es una Persona",
+          "texto": "No es una simple fuerza o energía; tiene sentimientos, voluntad y personalidad, y puede ser conocido personalmente.",
+          "items": [
+            { "icono": "fa-user-check", "texto": "**Auto-reflexión:** es autoconsciente; sabe quién es Él propiamente." },
+            { "icono": "fa-hand-pointer", "texto": "**Autodeterminación:** posee la capacidad libre de pensar y actuar." },
+            { "icono": "fa-quote-left", "texto": "«Y conoceremos, y proseguiremos en conocer a Jehová…»", "refs": "Os 6:3" },
+            { "icono": "fa-quote-left", "texto": "«Acercaos a Dios, y él se acercará a vosotros.»", "refs": "Stg 4:8" }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Cualidades personales • Parte 1",
+      "titulo": "Atributos exclusivos de Dios (1 al 4)",
+      "columnas": 2,
+      "tarjetas": [
+        { "icono": "fa-earth-americas", "titulo": "1. Omnipresente", "texto": "Está presente en todos los lugares al mismo tiempo y observa todo cuanto hacemos.", "refs": "Sal 139:7-12; Jer 23:23-24; Hch 17:27-28" },
+        { "icono": "fa-eye", "titulo": "2. Omnisciente", "texto": "Conoce todas las cosas, nuestro proceder y nuestros pensamientos.", "refs": "Sal 139:1-6; 147:5; 44:21" },
+        { "icono": "fa-bolt", "titulo": "3. Omnipotente", "texto": "Es Todopoderoso y detenta la autoridad total sobre todas las cosas y criaturas.", "refs": "Sal 147:13-18; Jer 32:17; Mt 19:26" },
+        { "icono": "fa-crown", "titulo": "4. Trascendente", "texto": "Elevado y sublime, por encima del orden creado, a pesar de sustentar todas las cosas.", "refs": "He 1:3; 1 R 8:27; Is 66:1-2" }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Cualidades personales • Parte 2",
+      "titulo": "Atributos exclusivos de Dios (5 al 8)",
+      "columnas": 2,
+      "tarjetas": [
+        { "icono": "fa-infinity", "titulo": "5. Eterno / Infinito — YO SOY", "texto": "Desde la eternidad y hasta la eternidad, sin límite de tiempo.", "refs": "Sal 90:1-2, 4; 102:12; Is 57:12; 2 P 3:8; Ex 3:14; Jn 8:58" },
+        { "icono": "fa-anchor", "titulo": "6. Inmutable", "texto": "No cambia en sus atributos, perfecciones ni propósitos para la humanidad.", "refs": "Nm 23:19; Mal 3:6; Is 41:4; He 1:11-12; Stg 1:17" },
+        { "icono": "fa-star", "titulo": "7. Perfecto y Santo", "texto": "Exento de pecado y perfectamente justo en todo su ser.", "refs": "Mt 5:48; Lv 11:44-45; Sal 85:13" },
+        { "icono": "fa-circle-nodes", "titulo": "8. Triuno y Uno", "texto": "Padre, Hijo y Espíritu Santo: co-iguales y co-eternos en plena unidad.", "refs": "Dt 6:4; Is 45:21; 1 Jn 5:7; 1 Co 8:5-6; 1 Ti 2:5; Mt 28:19; 2 Co 13:14" }
+      ]
+    },
+    {
+      "tipo": "ilustracion",
+      "eyebrow": "Misterio de la Divinidad",
+      "titulo": "La Trinidad — El ejemplo del sol",
+      "dibujo": "sol",
+      "subtitulo": "Un solo Dios en tres Personas",
+      "texto": "Padre, Hijo y Espíritu Santo en plena unidad de pensamiento y propósito, compartiendo la misma esencia divina.",
+      "partes": [
+        { "etiqueta": "1. Cuerpo material", "nombre": "El Padre", "texto": "El astro solar que contemplamos en el cielo." },
+        { "etiqueta": "2. La luz", "nombre": "Jesús (Hijo)", "texto": "La luz que nos alcanza y espanta las tinieblas." },
+        { "etiqueta": "3. El calor", "nombre": "Espíritu Santo", "texto": "El calor que sentimos y nos abriga." }
+      ],
+      "citas": [
+        { "texto": "Oye, Israel: Jehová nuestro Dios, Jehová uno es.", "ref": "Dt 6:4" },
+        { "texto": "E indiscutiblemente, grande es el misterio de la piedad: Dios fue manifestado en carne, justificado en el Espíritu, visto de los ángeles, predicado a los gentiles, creído en el mundo, recibido arriba en gloria.", "ref": "1 Ti 3:16" }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Carácter divino • Parte 1",
+      "titulo": "Atributos morales de Dios (1 al 4)",
+      "columnas": 2,
+      "tarjetas": [
+        { "titulo": "1. Bueno", "texto": "Es bueno para con todos, principalmente para con los suyos.", "refs": "Sal 25:8; 106:1; Mr 10:18" },
+        { "titulo": "2. Amor", "texto": "Su amor altruista abraza al mundo entero, manifestado al enviar a Su Hijo Jesús a morir por los pecadores.", "refs": "1 Jn 4:8; Jn 3:16; Ro 5:8; 1 Jn 4:9-10" },
+        { "titulo": "3. Misericordioso y Clemente", "texto": "Otorga perdón como don gratuito recibido por la fe en Jesucristo; no nos da conforme merecemos.", "refs": "Ex 34:6; Dt 4:31; Sal 103:8, 10" },
+        { "titulo": "4. Compasivo", "texto": "Siente tristeza por el sufrimiento de las personas y está siempre dispuesto a ayudar.", "refs": "2 R 13:23; Sal 78:38; 86:15; 111:4" }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Carácter divino • Parte 2",
+      "titulo": "Atributos morales de Dios (5 al 8)",
+      "columnas": 2,
+      "tarjetas": [
+        { "titulo": "5. Paciente y lento para la ira", "texto": "En su paciencia concede a todos la oportunidad de arrepentimiento y salvación.", "refs": "Ex 34:6; Ro 2:4; 1 Ti 1:16" },
+        { "titulo": "6. Verdad", "texto": "Es fidedigno y verdadero en todo lo que dice y hace, así como Jesús, el Espíritu Santo y Su Palabra.", "refs": "Jn 14:6; Jn 14:17; 1 Jn 5:6; Jn 17:17" },
+        { "titulo": "7. Fiel", "texto": "Cumple sus promesas y hará todo lo que tiene revelado en Su Palabra.", "refs": "Ex 34:6; Is 49:7; He 10:23" },
+        { "titulo": "8. Justo", "texto": "Mantiene el orden moral del universo; es recto y sin pecado al tratar a la humanidad.", "refs": "Dt 32:4; 1 Jn 1:9; Neh 9:33" }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "eyebrow": "Relación íntima y personal",
+      "titulo": "¿Puedo conocer a Dios?",
+      "texto": "Siendo Dios un ser personal, podemos relacionarnos con Él íntimamente, como a un hermano o mejor aún, **como a nuestro propio Padre**.",
+      "citas": [
+        { "texto": "Ellos le dijeron: ¿Dónde está tu Padre? Respondió Jesús: Ni a mí me conocéis, ni a mi Padre; si a mí me conocieseis, también a mi Padre conoceríais.", "ref": "Jn 8:19" },
+        { "texto": "Mas alábese en esto el que se hubiere de alabar: en entenderme y conocerme, que yo soy Jehová, que hago misericordia, juicio y justicia en la tierra; porque estas cosas quiero, dice Jehová.", "ref": "Jer 9:24" }
+      ],
+      "buen_perfil": { "texto": "…el único que tiene inmortalidad, que habita en luz inaccesible; a quien ninguno de los hombres ha visto ni puede ver, al cual sea la honra y el imperio sempiterno. Amén.", "ref": "1 Ti 6:16" }
+    }
+  ]
+}
