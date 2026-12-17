@@ -1,0 +1,195 @@
+{
+  "libro": "guia-pequenas-familias",
+  "libro_titulo": "Guía para Pequeñas Familias",
+  "tema": "tema-03",
+  "numero": 3,
+  "titulo": "El Arrepentimiento de Obras Muertas",
+  "insignia": "Guía para Pequeñas Familias • Rudimentos de la doctrina de Cristo — ICF «La Hermosa»",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "El Arrepentimiento de Obras Muertas",
+      "resaltar": "Arrepentimiento",
+      "texto": "**Objetivo:** entender que el arrepentimiento es un cambio de mentalidad que lleva a la conversión, y que la salvación es un don de la gracia de Dios, no el resultado de nuestras obras.",
+      "nota": "Texto base: [[Hebreos 6:1-3; Efesios 2:8-10]] · Versículos en **Bible.com (RVR1960)**"
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Para empezar",
+      "intro": "Rompehielos: una pregunta para conectar la vida diaria con el tema.",
+      "pasos": [
+        "Pregunta: ¿qué diferencia hay entre sentir remordimiento y cambiar de verdad? Da un ejemplo.",
+        "Idea para abrir: muchos piden perdón por lo mismo una y otra vez. ¿Por qué crees que pasa?"
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "Versículo central",
+      "titulo": "Leamos juntos en voz alta",
+      "citas": [
+        {
+          "texto": "…dejando ya los rudimentos de la doctrina de Cristo, vamos adelante a la perfección; no echando otra vez el fundamento del arrepentimiento de obras muertas, de la fe en Dios…",
+          "ref": "Hebreos 6:1-3"
+        }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Desarrollo del tema • Parte 1",
+      "titulo": "Madurez y arrepentimiento",
+      "columnas": [
+        {
+          "etiqueta": "1. Llamados a la madurez",
+          "texto": "Después de un tiempo, el creyente debe dejar de ser niño espiritual. El alimento sólido —la palabra de justicia— es para quienes ejercitan sus sentidos para discernir. **Dios espera que todo nacido de nuevo crezca.**",
+          "cita": {
+            "texto": "…el alimento sólido es para los que han alcanzado madurez, para los que por el uso tienen los sentidos ejercitados en el discernimiento del bien y del mal.",
+            "ref": "Hebreos 5:13-14"
+          }
+        },
+        {
+          "etiqueta": "2. Qué es el arrepentimiento",
+          "texto": "En griego, **metanoeo: cambio de mentalidad**. No es remordimiento (una acusación interna que no cambia la vida) ni simple tristeza. El hijo pródigo: «me levantaré e iré a mi padre» es cambio de mente; volver es la acción; «hazme…» es la disposición a ser cambiado.",
+          "items": [
+            {
+              "icono": "fa-person-walking-arrow-right",
+              "texto": "Sin arrepentimiento, perecemos; para caminar juntos hay que estar de acuerdo con Dios, enderezando nuestros caminos.",
+              "refs": "Lucas 13:5; Amós 3:3; Isaías 59:2"
+            }
+          ],
+          "cita": {
+            "texto": "Arrepentíos, y bautícese cada uno de vosotros en el nombre de Jesucristo para perdón de los pecados; y recibiréis el don del Espíritu Santo.",
+            "ref": "Hechos 2:38"
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Desarrollo del tema • Parte 2",
+      "titulo": "Obras muertas y gracia",
+      "columnas": [
+        {
+          "etiqueta": "3. Qué son las obras muertas",
+          "texto": "Obras sin la vida de Dios, que hacemos creyendo que con ellas ganaremos la salvación. **Arrepentirse de obras muertas es renunciar a la idea de que el esfuerzo humano puede salvarnos.**",
+          "items": [
+            {
+              "icono": "fa-hands-praying",
+              "texto": "Cornelio era piadoso, daba limosnas y oraba siempre, pero necesitaba que Pedro le dijera lo necesario para ser salvo.",
+              "refs": "Hechos 10:1-6"
+            }
+          ],
+          "cita": {
+            "texto": "…todas nuestras justicias como trapo de inmundicia…",
+            "ref": "Isaías 64:6"
+          }
+        },
+        {
+          "etiqueta": "4. La salvación es por gracia",
+          "texto": "Todos pecaron y son justificados gratuitamente por su gracia, mediante la fe en Cristo. La única obra que Dios pide es **creer en Aquel que Él envió** [[Juan 6:28-29]]. La salvación es tan cara que solo gratis se puede recibir: ya la pagó Jesucristo.",
+          "cita": {
+            "texto": "Porque por gracia sois salvos por medio de la fe; y esto no de vosotros, pues es don de Dios; no por obras, para que nadie se gloríe.",
+            "ref": "Efesios 2:8-9"
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Desarrollo del tema • Parte 3",
+      "titulo": "5. Buenas obras: fruto, no causa",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "icono": "fa-tree",
+          "titulo": "Salvos para hacerlas",
+          "texto": "No somos salvos por las buenas obras, pero sí somos salvos para hacerlas.",
+          "refs": "Efesios 2:10"
+        },
+        {
+          "icono": "fa-eye",
+          "titulo": "Evidencia de la fe",
+          "texto": "Las obras demuestran la fe que nos salvó."
+        },
+        {
+          "icono": "fa-hand-holding-heart",
+          "oscura": true,
+          "titulo": "Confesar y apartarse",
+          "texto": "Si confesamos, Él es fiel y justo para perdonar; el que confiesa y se aparta alcanzará misericordia.",
+          "refs": "1 Juan 1:9; Proverbios 28:13"
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Conclusiones",
+      "titulo": "Lo que aprendimos",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "icono": "fa-brain",
+          "titulo": "Cambio de mente",
+          "texto": "El arrepentimiento es un cambio de mentalidad que lleva a la conversión, no solo remordimiento ni tristeza."
+        },
+        {
+          "icono": "fa-gift",
+          "titulo": "Don de la gracia",
+          "texto": "La salvación es un don recibido por fe; la única obra que Dios pide es creer."
+        },
+        {
+          "icono": "fa-tree",
+          "titulo": "Fruto, no causa",
+          "texto": "Las buenas obras son el fruto y la evidencia de la salvación, no su causa.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Preguntas para conversar",
+      "intro": "Abran el diálogo; no hace falta usarlas todas.",
+      "pasos": [],
+      "preguntas": [
+        "¿En qué se diferencia el arrepentimiento del simple remordimiento?",
+        "¿Por qué la salvación no puede ganarse con buenas obras?",
+        "¿Qué «obras muertas» podríamos estar haciendo para sentirnos aceptados por Dios?",
+        "Si las obras no nos salvan, ¿qué lugar ocupan en la vida del creyente?"
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Aplicación para la semana",
+      "titulo": "Para practicar esta semana",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "marca": "1",
+          "titulo": "Decide convertirte",
+          "texto": "Examina si hay un pecado por el que pides perdón sin cambiar; toma una decisión concreta de conversión."
+        },
+        {
+          "marca": "2",
+          "titulo": "Descansa en la gracia",
+          "texto": "Renuncia a la idea de «ganarte» la salvación y descansa en la gracia de Cristo."
+        },
+        {
+          "marca": "3",
+          "titulo": "Da fruto visible",
+          "texto": "Da un fruto visible de arrepentimiento: reconciliación, restitución o un cambio de hábito.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "eyebrow": "Oración de cierre",
+      "titulo": "Oremos juntos",
+      "texto": "Señor, cambia mi mente y mi corazón. Renuncio a confiar en mis propias obras y descanso en tu gracia. Ayúdame a mostrar frutos de un arrepentimiento verdadero. En el nombre de Jesús, amén.",
+      "buen_perfil": {
+        "texto": "…dejando ya los rudimentos de la doctrina de Cristo, vamos adelante a la perfección; no echando otra vez el fundamento del arrepentimiento de obras muertas, de la fe en Dios…",
+        "ref": "Hebreos 6:1-3",
+        "etiqueta": "Versículo central",
+        "icono": "fa-book-bible"
+      }
+    }
+  ]
+}
