@@ -1,0 +1,163 @@
+{
+  "libro": "guia-pequenas-familias",
+  "libro_titulo": "Guía para Pequeñas Familias",
+  "tema": "tema-10",
+  "numero": 10,
+  "titulo": "Echando Fuera Demonios",
+  "insignia": "Guía para Pequeñas Familias • Rudimentos de la doctrina de Cristo — ICF «La Hermosa»",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "Echando Fuera Demonios",
+      "resaltar": "Demonios",
+      "texto": "**Objetivo:** comprender la autoridad que el creyente tiene en el nombre de Jesús para echar fuera demonios, ejercida con discernimiento y consagración, como señal del Reino de Dios.",
+      "nota": "Texto base: [[Lucas 11:14-20; Marcos 16:15-17]] · Versículos en **Bible.com (RVR1960)**"
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Para empezar",
+      "intro": "Rompehielos: una pregunta para conectar la vida diaria con el tema.",
+      "pasos": [
+        "Pregunta: ¿qué ideas o miedos tenemos sobre el tema de la liberación? Compartámoslos con sinceridad.",
+        "Para abrir: ¿en qué se basa nuestra autoridad como creyentes: en nosotros mismos o en otra cosa?"
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "Versículo central",
+      "titulo": "Leamos juntos en voz alta",
+      "citas": [
+        {
+          "texto": "Mas si por el dedo de Dios echo yo fuera los demonios, ciertamente el reino de Dios ha llegado a vosotros.",
+          "ref": "Lucas 11:14-20"
+        }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Desarrollo del tema • Parte 1",
+      "titulo": "El Reino y la autoridad de Cristo",
+      "columnas": [
+        {
+          "etiqueta": "1. El Reino de Dios contra el reino de Satanás",
+          "texto": "Un reino dividido contra sí mismo es asolado: si Jesús echara demonios por Beelzebú, el reino de Satanás no permanecería. La liberación, «por el dedo de Dios», **es evidencia de que el Reino ha llegado**. Esta tarea compete a los creyentes, que tenemos el Espíritu Santo: somos enemigos del diablo, no al revés."
+        },
+        {
+          "etiqueta": "2. La autoridad está en Cristo, no en supersticiones",
+          "texto": "El Reino es justicia, paz y gozo en el Espíritu Santo [[Romanos 14:17]]. Los métodos supersticiosos (vasos de agua, trapitos rojos) no tienen poder: **la liberación se logra en el nombre de Jesús**, que delegó esta autoridad a sus discípulos.",
+          "cita": {
+            "texto": "…estas señales seguirán a los que creen: En mi nombre echarán fuera demonios; hablarán nuevas lenguas…",
+            "ref": "Marcos 16:15-17"
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "Desarrollo del tema • Parte 2",
+      "titulo": "Se le ordena, no se le pide",
+      "intro": "No se le pide nada a un demonio: se le ordena. Los espíritus se sujetan a la palabra de Jesucristo, sea uno o una legión [[Lucas 8:30-33]].",
+      "citas": [
+        {
+          "texto": "Pero Jesús le reprendió, diciendo: ¡Cállate, y sal de él!… ¿Qué nueva doctrina es esta, que con autoridad manda aun a los espíritus inmundos, y le obedecen?",
+          "ref": "Marcos 1:25-27"
+        }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Desarrollo del tema • Parte 3",
+      "titulo": "Discernimiento, consagración y gozo",
+      "columnas": [
+        {
+          "etiqueta": "3. Discernimiento y consagración",
+          "texto": "Hay que discernir si es un demonio o algo carnal: **lo espiritual se sujeta a la autoridad de Cristo; la carne no se sujeta, debe hacerse morir.** Si la casa queda limpia pero vacía, el espíritu vuelve con otros siete peores. La liberación no es el fin, sino el comienzo de una vida llena del Espíritu.",
+          "cita": {
+            "texto": "…la halla desocupada, barrida y adornada. Entonces va, y toma consigo otros siete espíritus peores que él…",
+            "ref": "Mateo 12:43-45"
+          }
+        },
+        {
+          "etiqueta": "4. La verdadera fuente de gozo",
+          "texto": "Los setenta [[Lucas 10]] se regocijaron porque los demonios se les sujetaban, pero Jesús los corrigió: **la mayor alegría es que nuestros nombres están escritos en los cielos**. La autoridad es «en el nombre» —como representantes y ministros de Jesús—, no por solo mencionarlo.",
+          "cita": {
+            "texto": "Pero no os regocijéis de que los espíritus se os sujetan, sino regocijaos de que vuestros nombres están escritos en los cielos.",
+            "ref": "Lucas 10:20"
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Conclusiones",
+      "titulo": "Lo que aprendimos",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "icono": "fa-crown",
+          "titulo": "Señal del Reino",
+          "texto": "Echar fuera demonios es señal del Reino de Dios y autoridad delegada por Cristo a los creyentes."
+        },
+        {
+          "icono": "fa-scale-balanced",
+          "titulo": "Con discernimiento",
+          "texto": "Se ejerce en el nombre de Jesús, con discernimiento y consagración, no con supersticiones."
+        },
+        {
+          "icono": "fa-book-open",
+          "titulo": "Nombres en el cielo",
+          "texto": "La liberación es el comienzo de una vida llena del Espíritu; la mayor alegría es tener el nombre escrito en los cielos.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Preguntas para conversar",
+      "intro": "Abran el diálogo; no hace falta usarlas todas.",
+      "pasos": [],
+      "preguntas": [
+        "¿En qué se basa realmente la autoridad del creyente frente al enemigo?",
+        "¿Por qué los métodos supersticiosos no tienen poder?",
+        "¿Qué significa que la liberación es «el comienzo» y no «el fin»?",
+        "¿Por qué Jesús dice que la mayor alegría es tener el nombre escrito en los cielos?"
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Aplicación para la semana",
+      "titulo": "Para practicar esta semana",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "marca": "1",
+          "titulo": "Casa llena",
+          "texto": "Mantén tu «casa» llena del Espíritu mediante la Palabra, la oración y la comunión."
+        },
+        {
+          "marca": "2",
+          "titulo": "Renuncia a supersticiones",
+          "texto": "Renuncia a cualquier práctica supersticiosa y confía solo en el nombre de Jesús."
+        },
+        {
+          "marca": "3",
+          "titulo": "Busca acompañamiento",
+          "texto": "Si necesitas liberación o acompañamiento, búscalo con tu líder con humildad y fe.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "eyebrow": "Oración de cierre",
+      "titulo": "Oremos juntos",
+      "texto": "Señor Jesús, gracias por la autoridad que nos diste en tu nombre. Ayúdanos a ejercerla con fe, discernimiento y consagración, y a gozarnos sobre todo porque nuestros nombres están escritos en los cielos. Amén.",
+      "buen_perfil": {
+        "texto": "Mas si por el dedo de Dios echo yo fuera los demonios, ciertamente el reino de Dios ha llegado a vosotros.",
+        "ref": "Lucas 11:14-20",
+        "etiqueta": "Versículo central",
+        "icono": "fa-book-bible"
+      }
+    }
+  ]
+}
