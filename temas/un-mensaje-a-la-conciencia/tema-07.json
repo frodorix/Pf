@@ -1,0 +1,139 @@
+{
+  "libro": "un-mensaje-a-la-conciencia",
+  "libro_titulo": "Un mensaje a la conciencia",
+  "tema": "tema-07",
+  "numero": 7,
+  "titulo": "Llamamiento a una vida santa",
+  "insignia": "Un mensaje a la conciencia • Guía para Pequeñas Familias · Vol. 2 — ICF «La Hermosa»",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "Llamamiento a una vida santa",
+      "resaltar": "santa",
+      "texto": "**Objetivo:** responder al llamado a ser santos en toda nuestra manera de vivir, conscientes del precio con que fuimos rescatados.",
+      "nota": "Texto base: [[1 Pedro 1:13-21]] · Versículos en **Bible.com (RVR1960)**"
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Para empezar",
+      "intro": "Rompehielos: una pregunta para conectar la vida diaria con el tema.",
+      "pasos": [
+        "Pregunta: cuando escuchas la palabra santidad, ¿qué te viene a la mente?",
+        "Para abrir: ¿qué costumbres heredadas te ha ayudado Dios a dejar?"
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "Versículo central",
+      "titulo": "Leamos juntos en voz alta",
+      "citas": [
+        {
+          "texto": "…como aquel que os llamó es santo, sed también vosotros santos en toda vuestra manera de vivir; porque escrito está: Sed santos, porque yo soy santo.",
+          "ref": "1 Pedro 1:15-16"
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Desarrollo del tema",
+      "titulo": "Llamados a ser santos",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "marca": "1",
+          "titulo": "Un llamado que es compromiso",
+          "texto": "Con la primera venida de Cristo se estableció un nuevo pacto en su sangre. Al recibirlo no solo recibimos un regalo: **aceptamos un compromiso**. Dios, que es fiel, no olvida nuestros compromisos; lo que requiere es que busquemos la santidad."
+        },
+        {
+          "marca": "2",
+          "titulo": "Ceñid los lomos del entendimiento",
+          "texto": "Estar sobrios y esperar por completo en la gracia, como hijos obedientes que no se conforman a sus antiguos deseos. **La santidad abarca toda nuestra manera de vivir**, no solo un área.",
+          "refs": "1 Pedro 1:13-14"
+        },
+        {
+          "marca": "3",
+          "oscura": true,
+          "titulo": "Rescatados con sangre preciosa",
+          "texto": "No con oro o plata, sino con la sangre preciosa de Cristo, cordero sin mancha. **Esa es la medida del valor de nuestra santidad.**",
+          "refs": "1 Pedro 1:18-19"
+        }
+      ],
+      "cita": {
+        "texto": "…sabiendo que fuisteis rescatados de vuestra vana manera de vivir… no con cosas corruptibles, como oro o plata, sino con la sangre preciosa de Cristo, como de un cordero sin mancha y sin contaminación.",
+        "ref": "1 Pedro 1:18-19"
+      }
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Conclusiones",
+      "titulo": "Lo que aprendimos",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "icono": "fa-handshake",
+          "titulo": "Regalo y compromiso",
+          "texto": "La salvación es un regalo que trae consigo un compromiso: buscar la santidad."
+        },
+        {
+          "icono": "fa-circle",
+          "titulo": "Toda la vida",
+          "texto": "La santidad abarca toda nuestra manera de vivir, no solo una parte."
+        },
+        {
+          "icono": "fa-droplet",
+          "titulo": "Comprados con sangre",
+          "texto": "Fuimos comprados con la sangre de Cristo; ese precio dignifica nuestro llamado a ser santos.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Preguntas para conversar",
+      "intro": "Abran el diálogo; no hace falta usarlas todas.",
+      "pasos": [],
+      "preguntas": [
+        "¿Qué área de tu manera de vivir te está pidiendo Dios consagrar?",
+        "¿Qué deseos de tu antigua ignorancia te cuesta más dejar?",
+        "¿Cómo te ayuda recordar el precio con que fuiste rescatado?",
+        "¿Qué significa para ti vivir como hijo obediente?"
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Aplicación para la semana",
+      "titulo": "Para practicar esta semana",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "marca": "1",
+          "titulo": "Consagra un área",
+          "texto": "Escoge un área concreta de tu vida para consagrar a Dios esta semana."
+        },
+        {
+          "marca": "2",
+          "titulo": "Cambia una costumbre",
+          "texto": "Reemplaza una costumbre heredada que no honra a Dios por una nueva."
+        },
+        {
+          "marca": "3",
+          "titulo": "Agradece la sangre",
+          "texto": "Agradece cada día por la sangre de Cristo que te rescató.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "eyebrow": "Oración de cierre",
+      "titulo": "Oremos juntos",
+      "texto": "Padre santo, gracias por rescatarme con la sangre de Cristo. Ayúdame a ser santo en toda mi manera de vivir, como hijo obediente que espera en tu gracia. En el nombre de Jesús, amén.",
+      "buen_perfil": {
+        "texto": "…como aquel que os llamó es santo, sed también vosotros santos en toda vuestra manera de vivir; porque escrito está: Sed santos, porque yo soy santo.",
+        "ref": "1 Pedro 1:15-16",
+        "etiqueta": "Versículo central",
+        "icono": "fa-book-bible"
+      }
+    }
+  ]
+}
