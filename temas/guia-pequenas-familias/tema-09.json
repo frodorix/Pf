@@ -1,0 +1,174 @@
+{
+  "libro": "guia-pequenas-familias",
+  "libro_titulo": "Guía para Pequeñas Familias",
+  "tema": "tema-09",
+  "numero": 9,
+  "titulo": "Seis cosas en que pensar",
+  "insignia": "Guía para Pequeñas Familias • Rudimentos de la doctrina de Cristo — ICF «La Hermosa»",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "Seis cosas en que pensar",
+      "resaltar": "Seis cosas",
+      "texto": "**Objetivo:** reconocer, a la luz de la gracia, las actitudes que Dios aborrece, para guardar el corazón y vivir en santidad práctica.",
+      "nota": "Texto base: [[Proverbios 6:16-19]] · Versículos en **Bible.com (RVR1960)**"
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Para empezar",
+      "intro": "Rompehielos: una pregunta para conectar la vida diaria con el tema.",
+      "pasos": [
+        "Pregunta: cuando alguien nos hace algo que detestamos, ¿cómo reaccionamos? Conéctalo con lo que Dios aborrece.",
+        "Para abrir: ¿por qué crees que Dios «aborrece» ciertas cosas? ¿Qué nos dice eso de su carácter?"
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "Versículo central",
+      "titulo": "Leamos juntos en voz alta",
+      "citas": [
+        {
+          "texto": "Seis cosas aborrece Jehová, y aun siete abomina su alma: los ojos altivos, la lengua mentirosa, las manos derramadoras de sangre inocente, el corazón que maquina pensamientos inicuos, los pies presurosos para correr al mal, el testigo falso que habla mentiras, y el que siembra discordia entre hermanos.",
+          "ref": "Proverbios 6:16-19"
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Desarrollo del tema • Parte 1",
+      "titulo": "Lo que Dios aborrece (1 al 4)",
+      "intro": "Primero, el contexto de la gracia: Dios envió a su Hijo para redimirnos de estos mismos comportamientos. **Aborrecer** es detestar enormemente; **abominar** es aborrecer y condenar enérgicamente.",
+      "columnas": 2,
+      "tarjetas": [
+        {
+          "marca": "1",
+          "titulo": "Los ojos altivos",
+          "texto": "La altivez desprecia a los demás. Aun Jesús, siendo el Verbo, se humilló para honrar a su madre y cumplir la ley. Honrar es valorar, aceptar la autoridad, respetar y cuidar.",
+          "refs": "Juan 1:1; Éxodo 20:12; Lucas 2:51; Colosenses 3:20"
+        },
+        {
+          "marca": "2",
+          "titulo": "La lengua mentirosa",
+          "texto": "Mentir es fácil cuando tenemos miedo, pero no es excusa. Pedro lloró amargamente al darse cuenta de que había negado al Señor. «Sea vuestro hablar: Sí, sí; no, no.»",
+          "refs": "Mateo 5:37"
+        },
+        {
+          "marca": "3",
+          "titulo": "Las manos que derraman sangre inocente",
+          "texto": "Estos tiempos nos endurecen ante la violencia. «No matarás.» También cabe el desprecio por la vida inocente: el libro menciona el aborto como un claro ejemplo.",
+          "refs": "Éxodo 20:13"
+        },
+        {
+          "marca": "4",
+          "oscura": true,
+          "titulo": "El corazón que maquina maldad",
+          "texto": "La tecnología da acceso a mucho bien, pero también a contenido que siembra malos pensamientos, como la pornografía, que enseña mentiras y crea adicción. Hay que guardar el corazón.",
+          "refs": "Proverbios 4:23; 2 Corintios 10:4-5"
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Desarrollo del tema • Parte 2",
+      "titulo": "Lo que Dios aborrece (5 al 7)",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "marca": "5",
+          "titulo": "Los pies presurosos para el mal",
+          "texto": "Si sabes que es malo, no vayas. José huyó de la mujer de Potifar aunque le era fácil ceder. Corre, pero hacia el otro lado.",
+          "refs": "Génesis 39; Mateo 5:29"
+        },
+        {
+          "marca": "6",
+          "titulo": "El testigo falso",
+          "texto": "Si no viste algo, no digas que sí: la honestidad como testigo refleja la verdad de Dios.",
+          "refs": "Deuteronomio 5:20"
+        },
+        {
+          "marca": "7",
+          "oscura": true,
+          "titulo": "El que siembra discordia",
+          "texto": "Dios aborrece la división entre hermanos: rompe la comunión que Él ama. «Al que sabe hacer lo bueno, y no lo hace, le es pecado.»",
+          "refs": "Santiago 4:17"
+        }
+      ],
+      "cita": {
+        "texto": "Sobre toda cosa guardada, guarda tu corazón; porque de él mana la vida.",
+        "ref": "Proverbios 4:23"
+      }
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Conclusiones",
+      "titulo": "Lo que aprendimos",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "icono": "fa-gift",
+          "titulo": "Bajo la gracia",
+          "texto": "La gracia que nos redime nos enseña a guardar el corazón de lo que Dios aborrece."
+        },
+        {
+          "icono": "fa-user-shield",
+          "titulo": "Todo el ser",
+          "texto": "Ojos, lengua, manos, pensamientos y pasos deben sujetarse a la verdad y a la santidad."
+        },
+        {
+          "icono": "fa-dove",
+          "titulo": "Sembrar paz",
+          "texto": "Dios ama la unidad entre hermanos; sembrar paz, y no discordia, refleja su carácter.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Preguntas para conversar",
+      "intro": "Abran el diálogo; no hace falta usarlas todas.",
+      "pasos": [],
+      "preguntas": [
+        "De estas siete actitudes, ¿cuál ves más presente en nuestra cultura hoy?",
+        "¿Por qué crees que Dios pone tanto énfasis en guardar el corazón y los pensamientos?",
+        "¿Cómo podemos huir activamente del mal, como hizo José?",
+        "¿De qué manera la discordia entre hermanos daña a toda la familia de la fe?"
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Aplicación para la semana",
+      "titulo": "Para practicar esta semana",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "marca": "1",
+          "titulo": "Vence un área",
+          "texto": "Escoge una de las siete áreas y pide a Dios que te ayude a vencerla esta semana."
+        },
+        {
+          "marca": "2",
+          "titulo": "Pon un límite",
+          "texto": "Pon un límite concreto a lo que ves y consumes, para guardar tu corazón."
+        },
+        {
+          "marca": "3",
+          "titulo": "Siembra paz",
+          "texto": "Busca sembrar paz donde haya tensión, en lugar de discordia.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "eyebrow": "Oración de cierre",
+      "titulo": "Oremos juntos",
+      "texto": "Señor, gracias por tu gracia que me redime. Ayúdame a guardar mi corazón, mis ojos, mi lengua y mis pasos, y a sembrar paz entre los hermanos. Que mi vida te agrade. En el nombre de Jesús, amén.",
+      "buen_perfil": {
+        "texto": "Seis cosas aborrece Jehová, y aun siete abomina su alma: los ojos altivos, la lengua mentirosa, las manos derramadoras de sangre inocente, el corazón que maquina pensamientos inicuos, los pies presurosos para correr al mal, el testigo falso que habla mentiras, y el que siembra discordia entre hermanos.",
+        "ref": "Proverbios 6:16-19",
+        "etiqueta": "Versículo central",
+        "icono": "fa-book-bible"
+      }
+    }
+  ]
+}
