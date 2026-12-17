@@ -60,6 +60,37 @@ window.CATALOG = {
           resumen: 'Una comunidad de personas transformadas por Jesús que se mantienen encendidas juntas.',
           archivo: 'tema-13.html' }
       ]
+    },
+    {
+      id: 'guia-pequenas-familias',
+      titulo: 'Guía para Pequeñas Familias',
+      subtitulo: 'Rudimentos de la doctrina de Cristo',
+      descripcion: 'Guía para conducir las reuniones de grupos pequeños en casa — Iglesia Cristiana de la Familia «La Hermosa». 10 temas en 5 bloques.',
+      credito: 'Material de la Iglesia Cristiana de la Familia «La Hermosa» — “Formando a Jesús en nosotros”. Publicado con autorización.',
+      fuente: 'https://docs.google.com/document/d/1tvMLbPW8nVYiyhbCpIV_2G7eE2W8pZwg/edit?usp=drivesdk&ouid=104993686308772258440&rtpof=true&sd=true',
+      // Documento Word: los temas no llevan "pagina" (no coincide con el original).
+      temas: [
+        { id: 'tema-01', numero: 1, titulo: 'Nueva Criatura', clave: 'Bloque I · Fundamentos',
+          resumen: 'Al arrepentirnos y creer en Jesús, Dios obra en nosotros un nuevo nacimiento.' },
+        { id: 'tema-02', numero: 2, titulo: 'Odres Nuevos', clave: 'Bloque I · Fundamentos',
+          resumen: 'Renovar cada día nuestra vida en la Palabra y la unción, sin atarnos al pasado ni a la tradición.' },
+        { id: 'tema-03', numero: 3, titulo: 'El Arrepentimiento de Obras Muertas', clave: 'Bloque I · Fundamentos',
+          resumen: 'El arrepentimiento es un cambio de mentalidad, y la salvación es un don de la gracia.' },
+        { id: 'tema-04', numero: 4, titulo: 'Mi Posición en Cristo', clave: 'Bloque I · Fundamentos',
+          resumen: 'La nueva identidad y la autoridad que tenemos en Cristo.' },
+        { id: 'tema-05', numero: 5, titulo: 'Fe en Dios I', clave: 'Bloque II · La vida de fe',
+          resumen: 'Qué es la fe y por qué sin ella es imposible agradar a Dios.' },
+        { id: 'tema-06', numero: 6, titulo: 'Fe en Dios II', clave: 'Bloque II · La vida de fe',
+          resumen: 'Confesar la fe, ejercerla en la oración y aplicarla a la vida diaria y al ministerio.' },
+        { id: 'tema-07', numero: 7, titulo: 'La Oración Transformadora', clave: 'Bloque III · Intimidad con Dios',
+          resumen: 'El encuentro íntimo y secreto con Dios que nos escudriña, limpia y transforma.' },
+        { id: 'tema-08', numero: 8, titulo: 'Convicción, Compromiso y Carácter', clave: 'Bloque IV · Carácter y santidad',
+          resumen: 'La convicción lleva al compromiso, y el compromiso forja el carácter para perseverar.' },
+        { id: 'tema-09', numero: 9, titulo: 'Seis cosas en que pensar', clave: 'Bloque IV · Carácter y santidad',
+          resumen: 'Las actitudes que Dios aborrece, para guardar el corazón y vivir en santidad.' },
+        { id: 'tema-10', numero: 10, titulo: 'Echando Fuera Demonios', clave: 'Bloque V · Autoridad y servicio',
+          resumen: 'La autoridad del creyente en el nombre de Jesús, con discernimiento y consagración.' }
+      ]
     }
     // Siguiente libro: copia el bloque del libro, cambia id/título y crea /libros/<id>/
   ]

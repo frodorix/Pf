@@ -61,7 +61,7 @@ En cualquier texto: `**negrita**`, `[[Jn 3:16; Ro 1:19-20]]` (enlaces a versícu
 | `abismo` | `izquierda`, `derecha`, `intentos[]` + `etiqueta_intentos`, o `puente` (p. ej. "Jesús"); `pregunta`?, `cita`? | hombre separado de Dios / Jesús como puente |
 | `centro` | `paneles[]`: `titulo`, `centro`, `anillo[]`, `fuera`?, `texto` | quién gobierna la vida (incrédulo / religioso / cristiano) |
 | `ilustracion` | `dibujo` (dibujo predefinido en `ILUSTRACIONES`, p. ej. `sol`), `subtitulo`, `texto`, `partes[]` (`etiqueta`, `nombre`, `texto`), `citas[]` | una analogía con dibujo (la Trinidad y el sol) |
-| `cierre` | `texto`, `citas[]`?, `buen_perfil` (`texto`, `ref`) | última diapositiva |
+| `cierre` | `texto`, `citas[]`?, `buen_perfil` (`texto`, `ref`, `etiqueta`? = "Cristiano de Buen Perfil" por defecto, `icono`?) | última diapositiva; en libros sin ese recuadro usa otra `etiqueta` (p. ej. "Versículo central") |
 
 Si el contenido necesita una forma que ningún tipo cubre, agrega una función `d_<tipo>` en `scripts/generar_tema.py` siguiendo las existentes (Tailwind por CDN, colores slate/ámbar) y regístrala en `TIPOS`; documenta el tipo en esta tabla.
 

@@ -335,8 +335,8 @@ def d_cierre(s, ctx):
         {citas}
         <div class="bg-gradient-to-r from-slate-900 to-slate-800 text-amber-50 rounded-2xl p-6 sm:p-7 shadow-lg border border-amber-500/30">
           <div class="flex items-center gap-2 text-amber-400 text-xs font-bold uppercase tracking-widest mb-2">
-            <i class="fa-solid fa-award"></i>
-            <span>Cristiano de Buen Perfil</span>
+            <i class="fa-solid {html.escape(bp.get("icono", "fa-award"))}"></i>
+            <span>{html.escape(bp.get("etiqueta", "Cristiano de Buen Perfil"))}</span>
           </div>
           <blockquote class="font-serif-title italic text-lg sm:text-xl text-white leading-relaxed mb-3">«{t(bp["texto"])}»</blockquote>
           {ref_link}
