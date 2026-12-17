@@ -1,0 +1,179 @@
+{
+  "libro": "un-mensaje-a-la-conciencia",
+  "libro_titulo": "Un mensaje a la conciencia",
+  "tema": "tema-04",
+  "numero": 4,
+  "titulo": "La sal de la tierra",
+  "insignia": "Un mensaje a la conciencia • Guía para Pequeñas Familias · Vol. 2 — ICF «La Hermosa»",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "La sal de la tierra",
+      "resaltar": "sal",
+      "texto": "**Objetivo:** asumir la tarea general de hacer discípulos y la tarea particular que Dios nos asignó, dejando de buscar nuestra gloria y tomando la cruz cada día.",
+      "nota": "Texto base: [[Mateo 28:19-20; Lucas 9:23]] · Versículos en **Bible.com (RVR1960)**"
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Para empezar",
+      "intro": "Rompehielos: una pregunta para conectar la vida diaria con el tema.",
+      "pasos": [
+        "Pregunta: ¿qué sabor crees que tu vida le aporta a quienes te rodean?",
+        "Para abrir: ¿qué te impide a veces compartir tu fe con otros?"
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "Versículo central",
+      "titulo": "Leamos juntos en voz alta",
+      "citas": [
+        {
+          "texto": "Por tanto, id, y haced discípulos a todas las naciones… enseñándoles que guarden todas las cosas que os he mandado; y he aquí yo estoy con vosotros todos los días, hasta el fin del mundo.",
+          "ref": "Mateo 28:19-20"
+        }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Desarrollo del tema • Parte 1",
+      "titulo": "Una tarea para todos",
+      "columnas": [
+        {
+          "etiqueta": "1. Una tarea general: hacer discípulos",
+          "texto": "Como a Jonás, Dios nos dio un mensaje ya redactado en la Biblia. **La tarea general de cada hijo de Dios es ir y hacer discípulos.** En esta iglesia lo hacemos por medio de las Pequeñas Familias, comenzando por nuestra propia familia.",
+          "cita": {
+            "texto": "Id por todo el mundo y predicad el evangelio a toda criatura.",
+            "ref": "Marcos 16:15"
+          }
+        },
+        {
+          "etiqueta": "2. Dejar de buscar nuestra gloria",
+          "texto": "Muchas veces no servimos porque pensamos en nosotros: no sé hacerlo bien, no estoy a la altura. Pero **Dios nos pone donde debemos estar** para hacer la obra que planeó.",
+          "cita": {
+            "texto": "Mira que te mando que te esfuerces y seas valiente; no temas ni desmayes, porque Jehová tu Dios estará contigo en dondequiera que vayas.",
+            "ref": "Josué 1:9"
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Desarrollo del tema • Parte 2",
+      "titulo": "Sal con un propósito",
+      "columnas": [
+        {
+          "etiqueta": "3. Eres la sal de la tierra",
+          "texto": "Tenemos un llamado a compartir el evangelio y darle a Cristo la gloria. Somos como la sal que da sabor: **no debemos perder nuestro sabor ni ocultarlo**. ¿Cuántos podrían depender del mensaje que tendríamos que llevar?",
+          "cita": {
+            "texto": "Vosotros sois la sal de la tierra; pero si la sal se desvaneciere, ¿con qué será salada? No sirve más para nada, sino para ser echada fuera y hollada por los hombres.",
+            "ref": "Mateo 5:13-16"
+          }
+        },
+        {
+          "etiqueta": "4. Una tarea particular para cada uno",
+          "texto": "Dios dio a cada uno una función en el cuerpo. No todos son apóstoles, profetas o maestros, pero **a cada padre le toca ser maestro en casa** y enseñar sobre Cristo. Cada uno pasa por un proceso hacia la voluntad de Dios.",
+          "items": [
+            {
+              "icono": "fa-puzzle-piece",
+              "texto": "«Vosotros, pues, sois el cuerpo de Cristo, y miembros cada uno en particular.»",
+              "refs": "1 Corintios 12:27"
+            }
+          ],
+          "cita": {
+            "texto": "Y sabemos que a los que aman a Dios, todas las cosas les ayudan a bien, esto es, a los que conforme a su propósito son llamados.",
+            "ref": "Romanos 8:28"
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "Desarrollo del tema • Parte 3",
+      "titulo": "5. El bautismo y la cruz de cada día",
+      "intro": "El primer acto de obediencia tras creer es el bautismo, necesario para entrar al reino [[Juan 3:5]]. El peligro es mirar atrás, como la mujer de Lot, y quedarse estancados. Como Felipe explicó al etíope, quien cree puede bautizarse; y ya bautizado, **toma su cruz cada día**.",
+      "citas": [
+        {
+          "texto": "Si alguno quiere venir en pos de mí, niéguese a sí mismo, tome su cruz cada día, y sígame.",
+          "ref": "Lucas 9:23"
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Conclusiones",
+      "titulo": "Lo que aprendimos",
+      "columnas": 2,
+      "tarjetas": [
+        {
+          "icono": "fa-people-roof",
+          "titulo": "Hacer discípulos",
+          "texto": "Todo hijo de Dios tiene la tarea general de hacer discípulos, empezando por su familia."
+        },
+        {
+          "icono": "fa-hands",
+          "titulo": "Para su gloria",
+          "texto": "Dios nos coloca y capacita; el servicio no busca nuestra gloria sino la de Él."
+        },
+        {
+          "icono": "fa-cross",
+          "titulo": "La cruz diaria",
+          "texto": "El bautismo es el inicio; seguir a Cristo es tomar la cruz cada día, sin mirar atrás."
+        },
+        {
+          "icono": "fa-jar",
+          "titulo": "Sal de la tierra",
+          "texto": "Somos la sal de la tierra y tenemos un propósito.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Preguntas para conversar",
+      "intro": "Abran el diálogo; no hace falta usarlas todas.",
+      "pasos": [],
+      "preguntas": [
+        "¿Qué te impide hoy asumir la tarea de hacer discípulos en tu entorno?",
+        "¿Cuál crees que es tu tarea particular dentro del cuerpo de Cristo?",
+        "¿De qué forma buscamos a veces nuestra propia gloria en el servicio?",
+        "¿Qué significa, en lo concreto, tomar la cruz cada día?"
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Aplicación para la semana",
+      "titulo": "Para practicar esta semana",
+      "columnas": 3,
+      "tarjetas": [
+        {
+          "marca": "1",
+          "titulo": "Reúne a tu familia",
+          "texto": "Define un día y hora para reunir a tu pequeña familia y establécelo como hábito."
+        },
+        {
+          "marca": "2",
+          "titulo": "Sirve en lo tuyo",
+          "texto": "Sirve esta semana en tu tarea particular, por pequeña que parezca."
+        },
+        {
+          "marca": "3",
+          "titulo": "Bautismo",
+          "texto": "Si aún no te has bautizado, da ese paso de obediencia.",
+          "oscura": true
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "eyebrow": "Oración de cierre",
+      "titulo": "Oremos juntos",
+      "texto": "Señor, hazme sal que dé sabor. Ayúdame a hacer discípulos comenzando por mi familia, a servir sin buscar mi gloria y a tomar mi cruz cada día siguiéndote. En el nombre de Jesús, amén.",
+      "buen_perfil": {
+        "texto": "Por tanto, id, y haced discípulos a todas las naciones… enseñándoles que guarden todas las cosas que os he mandado; y he aquí yo estoy con vosotros todos los días, hasta el fin del mundo.",
+        "ref": "Mateo 28:19-20",
+        "etiqueta": "Versículo central",
+        "icono": "fa-book-bible"
+      }
+    }
+  ]
+}
