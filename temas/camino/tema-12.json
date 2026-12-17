@@ -1,0 +1,176 @@
+{
+  "libro": "camino",
+  "libro_titulo": "Camino",
+  "tema": "tema-12",
+  "numero": 12,
+  "titulo": "¿Qué es la comunión del cuerpo?",
+  "insignia": "Camino • Grupo de Estudio Personal — Iglesia Cristiana de la Familia",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "¿Qué es la comunión del cuerpo?",
+      "resaltar": "comunión",
+      "texto": "Jesús enseñó que sus discípulos debían participar de la comunión plena de su cuerpo y de su sangre: obtener vida eterna y actuar en la vida, poder y obra de Su Iglesia [[1 Jn 1:1-4; Mr 12:28-34; Mt 28:18-20]]. **En la Cena, Cristo está presente para encontrarse con Su pueblo y fortalecerlo.**",
+      "nota": "Todos los versículos abren directamente en **Bible.com (Reina-Valera 1960)** sin cambiar de diapositiva."
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "La Cena del Señor",
+      "titulo": "¿Qué es la Cena del Señor?",
+      "columnas": [
+        {
+          "etiqueta": "Un memorial eterno",
+          "texto": "Un acontecimiento que debe recordarse de generación en generación: la historia de la **vida, muerte y resurrección de Jesús**. Es una ordenanza de Jesús para la Iglesia, como el bautismo.",
+          "cita": { "texto": "…tomó Jesús el pan, y bendijo, y lo partió, y dio a sus discípulos, y dijo: Tomad, comed; esto es mi cuerpo. Y tomando la copa… les dio, diciendo: Bebed de ella todos; porque esto es mi sangre del nuevo pacto, que por muchos es derramada para remisión de los pecados.", "ref": "Mt 26:26-29" }
+        },
+        {
+          "etiqueta": "Vida eterna",
+          "texto": "Quien come de la carne y bebe de la sangre de Cristo tiene vida eterna; quien no participa de la comunión de Su cuerpo y Su sangre no la tiene.",
+          "cita": { "texto": "El que come mi carne y bebe mi sangre, tiene vida eterna; y yo le resucitaré en el día postrero.", "ref": "Jn 6:54" }
+        }
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "¿Cómo debo tomar la Cena?",
+      "titulo": "En memoria de Él, hasta que venga",
+      "intro": "Al recordar la muerte del Señor y anunciar su regreso, los cristianos también se examinan para perfeccionarse en la comunión [[1 Co 10:16; 11:26, 30-32]].",
+      "citas": [
+        { "texto": "…el Señor Jesús, la noche que fue entregado, tomó pan; y habiendo dado gracias, lo partió, y dijo: Tomad, comed; esto es mi cuerpo que por vosotros es partido; haced esto en memoria de mí. Asimismo tomó también la copa… diciendo: Esta copa es el nuevo pacto en mi sangre… Así, pues, todas las veces que comiereis este pan, y bebiereis esta copa, la muerte del Señor anunciáis hasta que él venga.", "ref": "1 Co 11:23-26" }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Elementos y figuras",
+      "titulo": "La Pascua y el Cordero",
+      "columnas": [
+        {
+          "etiqueta": "La Pascua judía: liberación",
+          "texto": "La primera Pascua se narra en Éxodo 12: los hebreos recordarían que el Señor los libró del faraón por medio de Moisés. Pascua significa **“pasar por encima”**: la sangre del cordero en las puertas libró a los primogénitos de la muerte.",
+          "items": [ { "icono": "fa-book-open", "texto": "Lectura:", "refs": "Ex 12" } ]
+        },
+        {
+          "etiqueta": "El Cordero de Dios",
+          "texto": "Jesús es el Cordero anunciado por Juan, cuya sangre nos libra de la muerte [[Ef 1:7; 1 P 1:18-19]]. La nueva Pascua es Su ofrenda en lugar del pecador y Su victoria sobre el pecado y la muerte [[Jn 6:48-63; 13:1-17]].",
+          "cita": { "texto": "El siguiente día vio Juan a Jesús que venía a él, y dijo: He aquí el Cordero de Dios, que quita el pecado del mundo.", "ref": "Jn 1:29" }
+        }
+      ]
+    },
+    {
+      "tipo": "tabla",
+      "eyebrow": "La Pascua es la Cena",
+      "titulo": "El cordero de la Pascua y Jesús",
+      "encabezados": ["En la Pascua (Éxodo 12)", "Ref.", "En Jesús", "Ref."],
+      "filas": [
+        ["Un cordero sacrificado para salvar a los hijos", "[[Ex 12:3-30]]", "Jesús es el Cordero dado en sacrificio por nosotros", "[[Jn 1:29, 36; 1 Co 5:7]]"],
+        ["Escogido de antemano", "[[Ex 12:3]]", "Jesús fue escogido por Dios", "[[1 P 2:4]]"],
+        ["Sin defecto", "[[Ex 12:5]]", "Jesús no tenía pecado", "[[1 P 1:19]]"],
+        ["Muerto en la tarde", "[[Ex 12:6]]", "Jesús murió en la tarde", "[[Mr 15:33-37]]"],
+        ["Su sangre en los postes y dinteles", "[[Ex 12:7, 22]]", "Su sangre sobre la puerta de nuestra vida", "[[He 9:13-14; 1 P 1:2; Ap 3:20]]"]
+      ]
+    },
+    {
+      "tipo": "tabla",
+      "eyebrow": "La Pascua es la Cena",
+      "titulo": "El cordero de la Pascua y Jesús (cont.)",
+      "encabezados": ["En la Pascua (Éxodo 12)", "Ref.", "En Jesús", "Ref."],
+      "filas": [
+        ["Comido con pan sin levadura", "[[Ex 12:8]]", "Nos santifica y libra del pecado (levadura)", "[[1 Co 5:7-8]]"],
+        ["Asado con hierbas amargas", "[[Ex 12:8]]", "Sacrificado entre un pueblo amargado por la esclavitud del pecado", "[[1 P 2:4; Is 40:6-8]]"],
+        ["Los marcados por la sangre no serían juzgados", "[[Ex 12:12-13]]", "Los cubiertos por Su sangre son salvos y justificados", "[[Ro 5:9]]"],
+        ["Debían permanecer en casa hasta la mañana", "[[Ex 12:22]]", "Debemos permanecer en la gracia hasta Su venida", "[[Hch 13:43; 14:22; Ro 11:22]]"]
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "La nueva alianza",
+      "titulo": "Una alianza de sangre",
+      "columnas": [
+        {
+          "etiqueta": "Antigua y nueva alianza",
+          "texto": "La vida eterna está ligada a la comunión del Cuerpo de Cristo [[Jn 6:53-58; He 9:15; Ro 5:8-9]].",
+          "items": [
+            { "icono": "fa-door-open", "texto": "Nos permite entrar en la presencia de Dios por la sangre y la carne de Jesús.", "refs": "He 10:10-20; 9:11-15" },
+            { "icono": "fa-scroll", "texto": "La antigua revelaba la santidad de Dios en la ley y prometía al Redentor." },
+            { "icono": "fa-cross", "texto": "La nueva la revela en su Hijo justo, un ejemplo de vida para seguir." },
+            { "icono": "fa-handshake", "texto": "Es una alianza íntima y personal.", "refs": "Ap 3:20" }
+          ]
+        },
+        {
+          "etiqueta": "Pacto entre Dios y el hombre",
+          "texto": "**Alianza de sangre** es el pacto entre Dios y el hombre por el sacrificio de Cristo.",
+          "cita": { "texto": "…a Jesús el Mediador del nuevo pacto, y a la sangre rociada que habla mejor que la de Abel.", "ref": "He 12:24" }
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "¿Qué es comer la carne y beber la sangre de Jesús?",
+      "titulo": "El pan y el vino",
+      "columnas": 2,
+      "tarjetas": [
+        { "icono": "fa-bread-slice", "titulo": "El pan es el cuerpo de Jesús", "items": ["Pan sin levadura: sin pecado. La Iglesia también es un pan y debe guardarse en santidad. [[Ex 12:8; 1 Co 10:17; 1 Co 5:7-8]]", "El maná es figura de Su carne: el sustento de Dios. [[Ex 16:15-36; Jn 6:31-35, 48-51]]"], "refs": "Lc 22:19" },
+        { "icono": "fa-wine-glass", "oscura": true, "titulo": "El vino es la sangre de Jesús", "items": ["Su sangre nos lava de todos los pecados. [[Ap 1:5; 1 Jn 1:7]]", "Alude a su muerte en la cruz y a la comunión del cuerpo. [[1 Co 10:16-17]]", "Entender la Cena evita idolatrar el pan y el vino.", "Es un error creer que basta participar para tener paz o salud, sin fe, arrepentimiento ni amor al prójimo."], "refs": "Lc 22:20" }
+      ],
+      "cita": { "texto": "Y mientras comían, Jesús tomó pan y bendijo, y lo partió y les dio, diciendo: Tomad, esto es mi cuerpo. Y tomando la copa… Esto es mi sangre del nuevo pacto, que por muchos es derramada.", "ref": "Mr 14:22-24" }
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Nos alimentamos de Cristo por la fe",
+      "titulo": "Un acontecimiento espiritual, no un rito sin vida",
+      "intro": "La Palabra es alimento [[Dt 8:3; Jer 15:16]]: al leerla y practicarla nos alimentamos por la fe. Así, en la Cena nos alimentamos del cuerpo y la sangre de Jesús por la fe [[Ro 1:17]]. En la Cena **se unen tres cuerpos**:",
+      "columnas": 3,
+      "tarjetas": [
+        { "icono": "fa-user", "titulo": "El cuerpo del cristiano", "texto": "Templo del Espíritu Santo.", "refs": "1 Co 6:17-20" },
+        { "icono": "fa-church", "titulo": "La Iglesia", "texto": "El cuerpo de Cristo.", "refs": "Ef 5:23" },
+        { "icono": "fa-bread-slice", "oscura": true, "titulo": "La Cena", "texto": "Su carne y su sangre en el pan y el vino." }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Bendición y comunión [[1 Co 10:16]]",
+      "titulo": "Bendición en la sangre, comunión en el cuerpo",
+      "columnas": [
+        {
+          "etiqueta": "Bendición y “koinonía”",
+          "items": [
+            { "icono": "fa-gift", "texto": "**Bendición:** en la Cena el creyente se apropia de los beneficios que la muerte del Señor trajo al mundo: el perdón de los pecados.", "refs": "1 Jn 2:2" },
+            { "icono": "fa-people-group", "texto": "**Comunión (koinonía):** unidad; muchos que participan formando uno solo, el cuerpo de Cristo." }
+          ],
+          "cita": { "texto": "La copa de bendición que bendecimos, ¿no es la comunión de la sangre de Cristo? El pan que partimos, ¿no es la comunión del cuerpo de Cristo?", "ref": "1 Co 10:16" }
+        },
+        {
+          "etiqueta": "¿Canibalismo?",
+          "texto": "Los primeros cristianos fueron acusados por los paganos de devorar niños en la Cena, porque no entendían su significado. El canibalismo es un hecho físico; **la Cena es un acontecimiento espiritual**: nos alimentamos de Cristo en figura, por el pan y el vino."
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "¿Cuál es la condición para participar de la Cena? [[1 Co 11:26-30]]",
+      "titulo": "Examinarse, discernir y dar gracias",
+      "columnas": 3,
+      "tarjetas": [
+        { "marca": "a", "titulo": "Examinarse", "texto": "Examen de conciencia, arrepentimiento y confesión. Si hace falta, ponerse a cuentas con Dios y prepararse para la próxima Cena.", "refs": "1 Co 11:27-34" },
+        { "marca": "b", "titulo": "Discernir el cuerpo", "texto": "Abierta a los creyentes bautizados e instruidos. Quien no considera su significado sagrado participa indignamente, para su propio juicio.", "refs": "1 Co 11:27" },
+        { "marca": "c", "oscura": true, "titulo": "Acción de gracias", "texto": "Del griego “eucharistia”: participar con el corazón lleno de gratitud, como lo hizo Jesús.", "refs": "Mt 26:27-28; Mr 14:23; Lc 22:19" }
+      ],
+      "cita": { "texto": "Por tanto, pruébese cada uno a sí mismo, y coma así del pan, y beba de la copa. Porque el que come y bebe indignamente, sin discernir el cuerpo del Señor, juicio come y bebe para sí.", "ref": "1 Co 11:28-29" }
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "Consideración",
+      "titulo": "Donación de sangre, donación de vida",
+      "intro": "En la Cena, cielo y tierra, lo humano y lo divino, se unen por la gracia de Dios para celebrar el Nuevo Pacto hecho posible por Cristo, nuestro Sumo Sacerdote.",
+      "citas": [],
+      "destacado": { "titulo": "Ilustración", "texto": "Cuando no había suero contra la mordedura de una cobra, se salvó a víctimas con sangre de alguien que ya había sobrevivido a esa mordedura: su sangre llevaba la inmunidad. Así, **Jesús nos dio Su sangre**, que nos purifica del veneno del pecado. Cargó nuestros pecados sin pecar y venció a la muerte: por eso puede transmitirnos esa “inmunidad”." }
+    },
+    {
+      "tipo": "cierre",
+      "eyebrow": "En resumen",
+      "titulo": "Un pan, un cuerpo",
+      "texto": "La Cena es memorial, anuncio y comunión: recordamos la muerte de Jesús, anunciamos su regreso y participamos, por la fe, de su cuerpo y su sangre, examinándonos y dando gracias.",
+      "buen_perfil": { "texto": "Siendo uno solo el pan, nosotros, con ser muchos, somos un cuerpo; pues todos participamos de aquel mismo pan.", "ref": "1 Co 10:17" }
+    }
+  ]
+}

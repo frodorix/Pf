@@ -54,7 +54,8 @@ window.CATALOG = {
           resumen: 'El Espíritu Santo habita en el creyente para dirigirlo, capacitarlo y transformarlo.',
           archivo: 'tema-11.html' },
         { id: 'tema-12', numero: 12, titulo: '¿Qué es la comunión del cuerpo?', clave: 'La cena del Señor',     pagina: 68,
-          resumen: 'La comunión plena con el cuerpo y la sangre de Cristo.' },
+          resumen: 'La comunión plena con el cuerpo y la sangre de Cristo.',
+          archivo: 'tema-12.html' },
         { id: 'tema-13', numero: 13, titulo: '¿Qué es la Iglesia?',             clave: 'Iglesia',               pagina: 75,
           resumen: 'Una comunidad de personas transformadas por Jesús que se mantienen encendidas juntas.' }
       ]

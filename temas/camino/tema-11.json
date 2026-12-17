@@ -79,7 +79,7 @@
         { "icono": "fa-heart-circle-check", "titulo": "Hacer la voluntad de Dios", "texto": "Capacitación para cumplirla y transformación a la imagen de Cristo.", "refs": "Ez 36:26-27; 2 Co 3:18" },
         { "icono": "fa-music", "titulo": "Profecía y alabanza", "texto": "Mensajes proféticos, alabanzas y visiones.", "refs": "Hch 2:4, 17; 10:46; 1 Co 14:2, 15" },
         { "icono": "fa-shield", "titulo": "Sensibilidad al pecado", "texto": "Mayor búsqueda de rectitud; una vida que glorifica a Jesús.", "refs": "Jn 16:8; Jn 16:13-14; Hch 4:33" },
-        { "icono": "fa-gifts", "titulo": "Dones, oración y Palabra", "texto": "Dones del Espíritu; más deseo de orar e interceder; más amor por la Palabra y mejor comprensión.", "refs": "1 Co 12:4-10; Hch 2:41-42; 3:1; 4:23-31; 6:4; 10:9; Ro 8:26; Jn 16:13" },
+        { "icono": "fa-gifts", "titulo": "Dones, oración y Palabra", "texto": "Dones del Espíritu; más deseo de orar e interceder; más amor por la Palabra y mejor comprensión.", "refs": "1 Co 12:4-10; Hch 2:41-42; 3:1; 4:23-31; 6:4; 10:9; Ro 8:26; Jn 16:13; Hch 2:42" },
         { "icono": "fa-comment-dots", "oscura": true, "titulo": "Lenguas y filiación", "texto": "Convicción creciente de Dios como Padre, y hablar en lenguas como señal inicial del bautismo.", "refs": "Hch 1:4; Ro 8:15; Gá 4:6; Hch 2:4; 10:45-46; 19:6" }
       ]
     },
