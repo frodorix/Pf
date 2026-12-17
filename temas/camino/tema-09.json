@@ -1,0 +1,130 @@
+{
+  "libro": "camino",
+  "libro_titulo": "Camino",
+  "tema": "tema-09",
+  "numero": 9,
+  "titulo": "¿Qué quiere Dios que yo haga?",
+  "insignia": "Camino • Grupo de Estudio Personal — Iglesia Cristiana de la Familia",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "¿Qué quiere Dios que yo haga?",
+      "resaltar": "yo",
+      "texto": "Intentar salvarse a sí mismo es como querer salir de un charco tirándose de los cordones del zapato: imposible. Todo lo necesario fue provisto por la vida, muerte y resurrección de Jesús. Pero **conocer estos hechos no nos salva: hay que tomar una posición personal**.",
+      "nota": "Todos los versículos abren directamente en **Bible.com (Reina-Valera 1960)** sin cambiar de diapositiva."
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "¿Qué precio debo pagar por mi salvación?",
+      "titulo": "Figuras del sacrificio de Cristo",
+      "intro": "La ley de Moisés mostró que «sin derramamiento de sangre no se hace remisión» [[He 9:22]]: la sangre es la vida, y es el precio de la vida [[Lv 17:11]]. Dios usó figuras para ilustrarlo:",
+      "columnas": 3,
+      "tarjetas": [
+        { "icono": "fa-mountain", "titulo": "Abraham e Isaac", "texto": "Dios pidió a Abraham a su hijo en sacrificio y luego lo impidió. Así enseñó que el Hijo, Jesús, sería entregado para perdón de los pecados.", "refs": "Gn 22:1-19" },
+        { "icono": "fa-fire-flame-simple", "titulo": "Los sacrificios de animales", "texto": "No podían purificar los pecados; eran figura de un Salvador que sufriría la pena. Jesús ofreció un sacrificio santo, único y suficiente.", "refs": "He 10:4, 11" },
+        { "icono": "fa-door-open", "oscura": true, "titulo": "La Pascua", "texto": "La sangre de un cordero sin mancha en los dinteles libró a los hebreos de la muerte. Pascua significa “pasar por encima”. Por eso Jesús es el **Cordero de Dios**.", "refs": "Ex 12" }
+      ],
+      "cita": { "texto": "He aquí el Cordero de Dios, que quita el pecado del mundo.", "ref": "Jn 1:29" }
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "El precio pagado fue la muerte de Jesús [[Jn 10:11]]",
+      "titulo": "¿Yo merezco ser salvo?",
+      "intro": "El orgullo nos hace querer pagar con promesas, penitencias o votos. Pero nadie merece ser salvo por sus obras. **El mérito de nuestra salvación pertenece a Jesús.**",
+      "columnas": 2,
+      "tarjetas": [
+        { "icono": "fa-shield-heart", "titulo": "Misericordia", "texto": "Cuando **no recibo** el castigo que merezco." },
+        { "icono": "fa-gift", "oscura": true, "titulo": "Gracia", "texto": "Cuando **recibo** un regalo que no merezco." }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "Salvación: don de Dios",
+      "titulo": "Un regalo gratuito",
+      "intro": "Jurídicamente, un don requiere tres partes:",
+      "columnas": 3,
+      "tarjetas": [
+        { "marca": "1", "titulo": "Alguien ofrece", "texto": "Dios ofrece vida eterna: dio a su Hijo unigénito.", "refs": "Jn 3:16" },
+        { "marca": "2", "titulo": "Alguien acepta", "texto": "Quien oye Su palabra y cree, pasa de muerte a vida. Creer es un acto de fe: confiar en lo que Dios dice.", "refs": "Jn 5:24; He 11:1" },
+        { "marca": "3", "oscura": true, "titulo": "Sin pagar nada", "texto": "Este favor inmerecido se llama **gracia**: nada que podamos hacer para merecerlo.", "refs": "Ef 2:8-9" }
+      ],
+      "cita": { "texto": "…mas la dádiva de Dios es vida eterna en Cristo Jesús Señor nuestro.", "ref": "Ro 6:23" }
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "¿Qué hago con el regalo de Dios?",
+      "titulo": "Un regalo no es regalo hasta que se recibe",
+      "intro": "Solo quienes reciben a Jesús como Salvador disfrutarán de la vida eterna. Dios quiere que todos sean salvos [[2 P 3:9]], pero no obliga a nadie: **cada uno decide**.",
+      "citas": [
+        { "texto": "…mucho más reinarán en vida por uno solo, Jesucristo, los que reciben la abundancia de la gracia y del don de la justicia.", "ref": "Ro 5:17" },
+        { "texto": "…el cual quiere que todos los hombres sean salvos y vengan al conocimiento de la verdad.", "ref": "1 Ti 2:4" }
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "¿Puedo recibir a Jesús cuando yo quiera?",
+      "titulo": "¡Hoy es el día de salvación!",
+      "intro": "El tiempo de nuestra vida no está en nuestras manos; no sabemos qué nos espera mañana.",
+      "citas": [
+        { "texto": "…He aquí ahora el tiempo aceptable; he aquí ahora el día de salvación.", "ref": "2 Co 6:2" },
+        { "texto": "Así dijo Jehová: En tiempo aceptable te oí, y en el día de salvación te ayudé; y te guardaré…", "ref": "Is 49:8" },
+        { "texto": "Por lo cual, como dice el Espíritu Santo: Si oyereis hoy su voz, no endurezcáis vuestros corazones…", "ref": "He 3:7-8" }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "¿Qué pasos doy para recibir la salvación?",
+      "titulo": "Los cuatro pasos para su salvación",
+      "columnas": 2,
+      "tarjetas": [
+        { "marca": "1", "titulo": "Admita", "texto": "Que Dios no ha estado en primer lugar en su vida, y pídale perdón por sus pecados. «Si confesamos nuestros pecados, él es fiel y justo para perdonar…»", "refs": "1 Jn 1:9; Hch 3:19" },
+        { "marca": "2", "titulo": "Crea", "texto": "Que Jesús murió para pagar por sus pecados, resucitó y está vivo. «…si confesares con tu boca que Jesús es el Señor… serás salvo.»", "refs": "Ro 10:9; Ap 1:17-18" },
+        { "marca": "3", "titulo": "Acepte", "texto": "Que el don de la salvación es por gracia: usted no necesita pagar.", "refs": "Ef 2:8-9; Ro 3:24" },
+        { "marca": "4", "oscura": true, "titulo": "Invite", "texto": "A Jesucristo a entrar en su corazón para ser el Señor de su vida. «He aquí, yo estoy a la puerta y llamo…»", "refs": "Jn 1:12-13; Ap 3:20" }
+      ]
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "¿Es esta su actitud en relación a Dios?",
+      "titulo": "4ª Ley espiritual",
+      "intro": "Es necesario recibir a Jesús [[Jn 1:12]], por la fe [[Ef 2:8-9]], por medio de una invitación personal [[Ap 3:20]]. Esto implica arrepentimiento: dejar de confiar en nuestros esfuerzos y entregarle el gobierno de nuestra vida.",
+      "citas": [
+        { "texto": "He aquí, yo estoy a la puerta y llamo; si alguno oye mi voz y abre la puerta, entraré a él, y cenaré con él, y él conmigo.", "ref": "Ap 3:20" }
+      ],
+      "destacado": { "titulo": "Necesitamos recibir a Jesucristo como Señor y Salvador", "texto": "Por medio de una invitación personal. Solo entonces podremos conocer y experimentar el amor y el plan de Dios para nuestra vida." }
+    },
+    {
+      "tipo": "dinamica",
+      "titulo": "Rehusando el perdón",
+      "intro": "Ilustración para contar al grupo.",
+      "pasos": [
+        "Un joven del oeste norteamericano mató a un compañero en un juego de cartas y fue condenado a la horca. Miles firmaron pidiendo su perdón, y el gobernador, cristiano, decidió concedérselo.",
+        "Vestido de clérigo, fue a la prisión con el perdón escrito. El joven lo echó a gritos: «¡Ya me enseñaron bastante religión!». El gobernador se fue con el corazón triste.",
+        "Al saber que era el gobernador, el joven le escribió pidiendo disculpas, pero recibió la respuesta: «Ya no interesado en este caso». Antes de morir dijo: «No muero por mi crimen; el gobernador me perdonó. Muero porque no quise oír su ofrecimiento»."
+      ],
+      "preguntas": [
+        "Si nos perdemos, no será por nuestros pecados, sino por no aceptar el perdón que Dios ofrece en Jesús.",
+        "«El perdón es un documento cuya validez depende de la aceptación del perdonado» — John Marshall, Corte Suprema de EE.UU."
+      ],
+      "nota": "La responsabilidad de elegir es de cada uno: si no aceptamos el perdón, Dios no nos forzará [[He 2:3]]."
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "Los cuatro pasos en una simple oración",
+      "titulo": "¿Le gustaría hacer esta oración?",
+      "intro": "Orar es hablar con Dios, que conoce su corazón y mira su actitud más que sus palabras. Léanla juntos primero; si expresa el deseo de su corazón, repítala frase por frase en voz alta.",
+      "citas": [
+        { "texto": "porque todo aquel que invocare el nombre del Señor, será salvo.", "ref": "Ro 10:13" },
+        { "texto": "…Dios nos ha dado vida eterna; y esta vida está en su Hijo. El que tiene al Hijo, tiene la vida… para que sepáis que tenéis vida eterna.", "ref": "1 Jn 5:11-13" }
+      ],
+      "destacado": { "titulo": "Oración", "texto": "Señor Jesús, gracias por haberme amado y creado, aun cuando yo te ignoraba y andaba en mis propios caminos. Entiendo que te necesito y lamento haber cometido muchos pecados; te pido que me perdones. Gracias porque me aceptas como soy, por morir en la cruz por mí y vencer la muerte. Abro ahora la puerta de mi vida y te recibo como mi Salvador y Señor. Entra en mi vida y hazme una persona nueva. Acepto tu dádiva de salvación; ayúdame a conocerte mejor y a crecer como cristiano. En tu nombre, amén." }
+    },
+    {
+      "tipo": "cierre",
+      "eyebrow": "Para el próximo tema",
+      "titulo": "¿Qué más es necesario?",
+      "texto": "Dios nos dio el camino de regreso, y respeta nuestra decisión: debemos recibir a Jesús como Señor y Salvador. ¿Cuál es el próximo paso? ¿Paro aquí? ¿Eso es todo?",
+      "buen_perfil": { "texto": "Entrad por la puerta estrecha; porque ancha es la puerta, y espacioso el camino que lleva a la perdición, y muchos son los que entran por ella.", "ref": "Mt 7:13" }
+    }
+  ]
+}

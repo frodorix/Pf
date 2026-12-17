@@ -35,7 +35,7 @@
         {
           "etiqueta": "El único Salvador",
           "items": [
-            { "icono": "fa-key", "texto": "La salvación solo es posible a través de Jesucristo.", "refs": "Jn 14:6; Hch 4:12" },
+            { "icono": "fa-key", "texto": "La salvación solo es posible a través de Jesucristo: «de tal manera amó Dios al mundo…»", "refs": "Jn 3:16; Jn 14:6; Hch 4:12" },
             { "icono": "fa-handshake-angle", "texto": "Es el único Mediador entre Dios y los hombres.", "refs": "1 Ti 2:5" },
             { "icono": "fa-crown", "texto": "Es el autor de nuestra eterna salvación.", "refs": "He 5:9" },
             { "icono": "fa-earth-americas", "texto": "Vino hace más de 2000 años, y el cambio que operó en el mundo se siente hasta hoy." }
