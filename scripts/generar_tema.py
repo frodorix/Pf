@@ -393,7 +393,49 @@ def d_abismo(s, ctx):
     </section>'''
 
 
-TIPOS = {"abismo": d_abismo, "tabla": d_tabla, "portada": d_portada, "tarjetas": d_tarjetas, "columnas": d_columnas,
+def d_centro(s, ctx):
+    """Paneles con un círculo: lo que está en el centro gobierna la vida; 'fuera' queda fuera del círculo."""
+    import math
+    paneles = []
+    for p in s["paneles"]:
+        anillo = p.get("anillo", [])
+        destaca = p.get("destacar", "Jesús")
+        piezas = []
+        for i, it in enumerate(anillo):
+            ang = -math.pi / 2 + 2 * math.pi * i / max(len(anillo), 1)
+            x, y = 130 + 78 * math.cos(ang), 130 + 78 * math.sin(ang)
+            color = "#B45309" if it == destaca else "#475569"
+            peso = "700" if it == destaca else "500"
+            piezas.append(f'<text x="{x:.0f}" y="{y + 5:.0f}" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="{peso}" fill="{color}">{html.escape(it)}</text>')
+        c = p["centro"]
+        cc = "#B45309" if c == destaca else "#0F172A"
+        fuera = ""
+        if p.get("fuera"):
+            fuera = f'<text x="250" y="30" text-anchor="end" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#B45309">{html.escape(p["fuera"])}</text><line x1="205" y1="38" x2="190" y2="52" stroke="#B45309" stroke-width="2" stroke-dasharray="4 4"/>'
+        svg = f'''<svg viewBox="0 0 260 260" class="w-full max-w-[240px] mx-auto" role="img" aria-label="{html.escape(p["titulo"])}: en el centro, {html.escape(c)}">
+              <circle cx="130" cy="130" r="112" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2"/>
+              <circle cx="130" cy="130" r="36" fill="{"#B45309" if c == destaca else "#0F172A"}"/>
+              <text x="130" y="136" text-anchor="middle" font-family="Playfair Display, serif" font-size="17" font-weight="700" fill="#FFFFFF">{html.escape(c)}</text>
+              {"".join(piezas)}{fuera}
+            </svg>'''
+        paneles.append(f'''
+          <div class="bg-white rounded-2xl p-5 border border-amber-900/15 shadow-sm text-center">
+            <h3 class="font-serif-title text-2xl font-bold text-slate-900 mb-3">{t(p["titulo"])}</h3>
+            {svg}
+            <p class="text-slate-700 text-sm sm:text-base mt-3">{t(p.get("texto", ""))}</p>
+          </div>''')
+    pie = f'<div class="mt-6">{cita_bloque(s["cita"])}</div>' if s.get("cita") else ""
+    return f'''
+    <section class="slide justify-center px-6 sm:px-14 py-6">
+      <div class="max-w-6xl mx-auto w-full">
+        {encabezado(s)}
+        <div class="grid grid-cols-1 md:grid-cols-{len(paneles)} gap-5">{"".join(paneles)}
+        </div>{pie}
+      </div>
+    </section>'''
+
+
+TIPOS = {"centro": d_centro, "abismo": d_abismo, "tabla": d_tabla, "portada": d_portada, "tarjetas": d_tarjetas, "columnas": d_columnas,
          "citas": d_citas, "dinamica": d_dinamica, "cierre": d_cierre}
 
 PLANTILLA = '''<!DOCTYPE html>

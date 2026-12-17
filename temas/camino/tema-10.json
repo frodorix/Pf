@@ -1,0 +1,145 @@
+{
+  "libro": "camino",
+  "libro_titulo": "Camino",
+  "tema": "tema-10",
+  "numero": 10,
+  "titulo": "¿Cómo iniciar la nueva vida?",
+  "insignia": "Camino • Grupo de Estudio Personal — Iglesia Cristiana de la Familia",
+  "diapositivas": [
+    {
+      "tipo": "portada",
+      "titulo": "¿Cómo iniciar la nueva vida?",
+      "resaltar": "nueva vida",
+      "texto": "¿Recibió a Jesús en su vida? ¡Felicidades! Fue la mejor decisión de su vida. Ahora es **una nueva criatura, hijo de Dios y heredero con Jesús**. Cada paso junto a Cristo lo hará más semejante a Él; habrá desafíos, pero el Señor promete Su compañía y Su victoria.",
+      "nota": "Todos los versículos abren directamente en **Bible.com (Reina-Valera 1960)** sin cambiar de diapositiva."
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Bautismo en las aguas",
+      "titulo": "En el momento en que recibió a Cristo…",
+      "columnas": [
+        {
+          "etiqueta": "Lo que sucedió",
+          "items": [
+            { "icono": "fa-door-open", "texto": "Jesús entró en su vida.", "refs": "Ap 3:20; Col 1:27" },
+            { "icono": "fa-eraser", "texto": "Sus pecados fueron perdonados.", "refs": "Col 1:14; 2:13" },
+            { "icono": "fa-children", "texto": "Se convirtió en hijo de Dios.", "refs": "Jn 1:12" },
+            { "icono": "fa-infinity", "texto": "Recibió la vida eterna.", "refs": "Jn 5:24" },
+            { "icono": "fa-seedling", "texto": "Comenzó la nueva vida para la cual Dios lo creó.", "refs": "Jn 10:10; 2 Co 5:17; 1 Ts 5:18" }
+          ]
+        },
+        {
+          "etiqueta": "Sugerencias para su crecimiento espiritual",
+          "texto": "El crecimiento es resultado de confiar en Jesucristo [[Gá 3:11]]. Practique:",
+          "items": [
+            { "icono": "fa-hands-praying", "texto": "Converse con Dios en oración cada día.", "refs": "Jn 15:7" },
+            { "icono": "fa-book-bible", "texto": "Lea la Biblia cada día; comience por el evangelio de Juan.", "refs": "Hch 17:11" },
+            { "icono": "fa-check-double", "texto": "Obedezca a Dios continuamente.", "refs": "Jn 14:21" },
+            { "icono": "fa-bullhorn", "texto": "Testifique de Cristo con su vida y sus palabras.", "refs": "Mt 4:19" },
+            { "icono": "fa-hand-holding-heart", "texto": "Confíe en Cristo cada detalle de su vida.", "refs": "1 P 5:7" },
+            { "icono": "fa-dove", "texto": "Deje que el Espíritu Santo lo oriente y fortalezca.", "refs": "Hch 1:8; Gá 5:16-17" }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "centro",
+      "eyebrow": "Jesús en el centro de la vida",
+      "titulo": "¿Quién gobierna su vida?",
+      "intro": "El yo debe salir del centro de nuestra vida y Jesús debe asumir el mando de nuestra voluntad. Asegúrese de no volverse un religioso, sino un verdadero cristiano.",
+      "paneles": [
+        { "titulo": "Incrédulo", "centro": "Yo", "anillo": ["Familia", "Estudio", "Dinero", "Trabajo", "Placer"], "fuera": "Jesús", "texto": "Jesús está **fuera** de su vida." },
+        { "titulo": "Religioso", "centro": "Yo", "anillo": ["Familia", "Estudio", "Jesús", "Dinero", "Trabajo", "Placer"], "texto": "Jesús es **apenas uno** de los valores de su vida." },
+        { "titulo": "Cristiano", "centro": "Jesús", "anillo": ["Familia", "Estudio", "Yo", "Dinero", "Trabajo", "Placer"], "texto": "Jesús **gobierna** su vida." }
+      ],
+      "cita": { "texto": "Porque donde esté vuestro tesoro, allí estará también vuestro corazón.", "ref": "Mt 6:21" }
+    },
+    {
+      "tipo": "citas",
+      "eyebrow": "¿Qué fue lo que pidió Jesús que yo hiciera?",
+      "titulo": "El bautismo es una orden de Jesús",
+      "intro": "Jesús mandó que todos los que lo recibieran fueran bautizados. Y dejó el ejemplo: se bautizó «para cumplir toda justicia», aunque no tenía pecado [[Mt 3:13-16]].",
+      "citas": [
+        { "texto": "Por tanto, id, y haced discípulos a todas las naciones, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo.", "ref": "Mt 28:19" },
+        { "texto": "El que creyere y fuere bautizado, será salvo; mas el que no creyere, será condenado.", "ref": "Mr 16:16" }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Griego: “baptisma” = inmersión",
+      "titulo": "¿Qué es el bautismo en las aguas?",
+      "columnas": [
+        {
+          "etiqueta": "Un nuevo pacto",
+          "texto": "Es el pacto de la nueva alianza con Dios por medio de Jesús. Así como la circuncisión representaba el pacto con Israel, el bautismo —la circuncisión de Cristo, en el corazón— es el pacto de cada cristiano con Jesús.",
+          "items": [
+            { "icono": "fa-ring", "texto": "**Ilustración:** los novios se aman, pero oficializan su pacto ante la sociedad y ante Dios. Así, en el bautismo oficializamos públicamente nuestra unión con Jesús.", "refs": "Ef 2:12-13; Ro 6:1-6; He 9:11-15; Col 2:11-15" }
+          ],
+          "cita": { "texto": "…sepultados con él en el bautismo, en el cual fuisteis también resucitados con él, mediante la fe en el poder de Dios que le levantó de los muertos.", "ref": "Col 2:12" }
+        },
+        {
+          "etiqueta": "Sepultura y resurrección",
+          "texto": "Es la demostración pública de lo que ocurrió espiritualmente: **su muerte, sepultura y resurrección con Jesús**.",
+          "cita": { "texto": "¿O no sabéis que todos los que hemos sido bautizados en Cristo Jesús, hemos sido bautizados en su muerte? Porque somos sepultados juntamente con él para muerte por el bautismo, a fin de que como Cristo resucitó de los muertos por la gloria del Padre, así también nosotros andemos en vida nueva.", "ref": "Ro 6:1-4" }
+        }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "¿Qué es lo que el bautismo hace?",
+      "titulo": "Lo que el bautismo hace en el cristiano",
+      "columnas": 3,
+      "tarjetas": [
+        { "icono": "fa-people-roof", "titulo": "Nos introduce en el Cuerpo", "texto": "«Por un solo Espíritu fuimos todos bautizados en un cuerpo…»", "refs": "1 Co 12:13" },
+        { "icono": "fa-droplet", "titulo": "Perdona y lava", "texto": "«…bautícese cada uno… para perdón de los pecados.» «Levántate y bautízate, y lava tus pecados.»", "refs": "Hch 2:38; Hch 22:16" },
+        { "icono": "fa-gifts", "titulo": "Habilita dones y ministerios", "texto": "«…a cada uno de nosotros fue dada la gracia conforme a la medida del don de Cristo.»", "refs": "Ef 4:4-7" },
+        { "icono": "fa-arrows-rotate", "titulo": "Sepulta lo viejo", "texto": "Entierra la vieja criatura y levanta la nueva; da potestad de ser hijos de Dios.", "refs": "Col 2:12; Jn 1:12" },
+        { "icono": "fa-shirt", "titulo": "Nos reviste de Cristo", "texto": "«…todos los que habéis sido bautizados en Cristo, de Cristo estáis revestidos.»", "refs": "Gá 3:27" },
+        { "icono": "fa-scale-balanced", "oscura": true, "titulo": "Cumple toda justicia", "texto": "«Deja ahora, porque así conviene que cumplamos toda justicia.»", "refs": "2 Co 5:21; Mt 3:13-15" }
+      ]
+    },
+    {
+      "tipo": "tarjetas",
+      "eyebrow": "¿Qué debo hacer para bautizarme?",
+      "titulo": "Fe y arrepentimiento",
+      "intro": "Deben bautizarse quienes recibieron a Jesús y se arrepintieron de sus pecados [[Hch 2:38]].",
+      "columnas": 2,
+      "tarjetas": [
+        { "marca": "a", "titulo": "Tener fe (creer, confiar)", "items": ["¿Cree que Jesús es el Hijo de Dios?", "¿Cree que murió por sus pecados?", "¿Cree que Dios lo resucitó de los muertos?", "¿Lo confiesa como su Señor y Salvador?"], "refs": "Mr 16:16; Hch 8:35-38" },
+        { "marca": "b", "oscura": true, "titulo": "Arrepentirse — “metanoia”: cambio de mente", "items": ["¿Cambió de actitud? De rebelión (hago lo que quiero) a sumisión (estoy sujeto a Jesús). [[Mr 1:14-15]]", "¿Renuncia al poder de las tinieblas por el reino de Jesús? [[Col 1:13]]", "¿Se niega a sí mismo? Ahora Jesús me gobierna. [[Mr 8:34-36]]", "¿Renuncia a todo lo que posee? Amar a Jesús más que a todo. [[Lc 14:25-33; Mt 10:37]]"] }
+      ]
+    },
+    {
+      "tipo": "columnas",
+      "eyebrow": "Para bautizarse basta tener fe y arrepentirse",
+      "titulo": "¿Cuándo me debo bautizar?",
+      "columnas": [
+        {
+          "etiqueta": "No demore",
+          "texto": "Si respondió que sí a las preguntas anteriores, puede bautizarse de inmediato. Busque a un líder de la iglesia y cuéntele su decisión.",
+          "items": [
+            { "icono": "fa-circle-exclamation", "texto": "**Arrepentimiento no es remordimiento.** El remordimiento siente dolor por el pecado, pero no decide dejarlo: mira solo el pecado y no el perdón en Jesús.", "nota": true }
+          ],
+          "cita": { "texto": "…dijo el eunuco: Aquí hay agua; ¿qué impide que yo sea bautizado? Felipe dijo: Si crees de todo corazón, bien puedes. Y respondiendo, dijo: Creo que Jesucristo es el Hijo de Dios.", "ref": "Hch 8:35-38" }
+        },
+        {
+          "etiqueta": "La realización del bautismo",
+          "items": [
+            { "icono": "fa-water", "texto": "Por inmersión total en agua.", "refs": "Ro 6:1-4" },
+            { "icono": "fa-circle-nodes", "texto": "En el nombre del Padre, del Hijo y del Espíritu Santo.", "refs": "Mt 28:19" },
+            { "icono": "fa-crown", "texto": "Bajo la autoridad de Jesús.", "refs": "Col 3:17" },
+            { "icono": "fa-user-check", "texto": "En el Nuevo Testamento se bautizaron personas conscientes de su necesidad, por decisión voluntaria." }
+          ],
+          "cita": { "texto": "…el arca, en la cual pocas personas, es decir, ocho, fueron salvadas por agua. El bautismo que corresponde a esto ahora nos salva… como la aspiración de una buena conciencia hacia Dios, por la resurrección de Jesucristo.", "ref": "1 P 3:20-21" }
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "eyebrow": "En resumen",
+      "titulo": "Una nueva vida, un nuevo pacto",
+      "texto": "Quien recibió a Jesús comienza a crecer en oración, Palabra y obediencia, con Jesús en el centro. El bautismo es la orden de Jesús que sella públicamente este pacto: **fe y arrepentimiento** son lo único necesario.",
+      "buen_perfil": { "texto": "Pedro les dijo: Arrepentíos, y bautícese cada uno de vosotros en el nombre de Jesucristo para perdón de los pecados; y recibiréis el don del Espíritu Santo.", "ref": "Hch 2:38" }
+    }
+  ]
+}
